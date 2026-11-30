@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-11-30</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://cyrusjavan.com/posts/solving-with-uniqueness/" target="_blank">Sudoku's Hidden Rule</a></h2><div class="meta"><span class="score">⭐ 292</span><span class="comments">💬 134</span><span class="by">👤 multifasciatus</span></div><div class="summary"><p>The article discusses an unstated Sudoku rule: a valid puzzle has exactly one solution. This uniqueness assumption lets solvers reject deadly patterns such as unique rectangles and bivalue universal graves, which would otherwise allow multiple solutions. By avoiding these patterns, solvers can make additional logical deductions beyond the basic rules.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50695539" target="_blank">HN Discussion (134)</a></div><div class="source">🔗 <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/" target="_blank">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/" target="_blank">The state of Rust allocators in 2026: stabilised</a></h2><div class="meta"><span class="score">⭐ 125</span><span class="comments">💬 43</span><span class="by">👤 fanf2</span></div><div class="summary"><p>Rust's custom allocator API has finally been stabilized, giving developers more control over memory allocation and deallocation. The article highlights practical uses, especially bump allocators for burst allocation patterns such as web requests or database queries, where many objects are created and then freed together. This can reduce allocation overhead and make bulk deallocation faster by avoiding repeated calls to the system allocator.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50676130" target="_blank">HN Discussion (43)</a></div><div class="source">🔗 <a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/" target="_blank">https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://radar.cloudflare.com/post-quantum" target="_blank">Post-quantum encryption adoption</a></h2><div class="meta"><span class="score">⭐ 312</span><span class="comments">💬 167</span><span class="by">👤 mfiguiere</span></div><div class="summary"><p>Post-quantum encryption adoption refers to the transition toward cryptographic methods designed to resist attacks by quantum computers. It is a growing focus for organizations seeking to protect sensitive data against future quantum threats.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50693569" target="_blank">HN Discussion (167)</a></div><div class="source">🔗 <a href="https://radar.cloudflare.com/post-quantum" target="_blank">https://radar.cloudflare.com/post-quantum</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50697631" target="_blank">Ask HN: Apple suspended my dev account 69 days ago and no human will respond</a></h2><div class="meta"><span class="score">⭐ 245</span><span class="comments">💬 99</span><span class="by">👤 spichakovda</span></div><div class="summary"><p>A developer is asking for help after Apple suspended their developer account and they have been unable to reach a human support representative for nearly two months. The post likely seeks advice on escalation options, workarounds, or ways to resolve the suspension.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50697631" target="_blank">HN Discussion (99)</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank">Claude and I found a dwarf planet candidate</a></h2><div class="meta"><span class="score">⭐ 401</span><span class="comments">💬 152</span><span class="by">👤 nhatcher</span></div><div class="summary"><p>A new dwarf planet candidate, about 590 kilometers wide and among the largest known objects in the solar system, was identified using Rubin Observatory data and confirmed in older telescope archives. Its highly eccentric orbit lies far beyond Pluto, with a period of roughly 410 Earth years. The object has been submitted for official designation, and further observations are needed to determine its shape, mass, and whether it has moons.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50693649" target="_blank">HN Discussion (152)</a></div><div class="source">🔗 <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank">If you want failover to work well, use it often</a></h2><div class="meta"><span class="score">⭐ 442</span><span class="comments">💬 118</span><span class="by">👤 madflojo</span></div><div class="summary"><p>Failover systems can appear healthy while still failing in real outages because idle environments develop stale connections, expired credentials, and untested capacity limits. Running active-active does not automatically solve these problems, since a surviving environment may not handle full traffic during a failure. Teams should practice failover regularly, such as during routine deployments, to automate the process, build confidence, and uncover architectural weaknesses before an emergency.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50689816" target="_blank">HN Discussion (118)</a></div><div class="source">🔗 <a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank">https://bencane.com/posts/2026-11-25-failover-often/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank">Self-hosted software development factory</a></h2><div class="meta"><span class="score">⭐ 212</span><span class="comments">💬 99</span><span class="by">👤 ingve</span></div><div class="summary"><p>The author describes building a self-hosted, always-on home development machine using a refurbished Dell Optiplex Micro running Proxmox. It runs isolated virtual machines for individual projects and AI coding agents, with self-hosted services, VPN access, and network segmentation to keep work automated and recoverable. The setup is designed to move development off a laptop while avoiding public services, subscriptions, and third-party agent control panels.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50693617" target="_blank">HN Discussion (99)</a></div><div class="source">🔗 <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/" target="_blank">So, how fast is numerical computation in Lean?</a></h2><div class="meta"><span class="score">⭐ 34</span><span class="comments">💬 2</span><span class="by">👤 matt_d</span></div><div class="summary"><p>FloatLib, a Lean library for verified floating-point arithmetic, was evaluated on eleven external benchmarks from numerical analysis, SMT solving, control theory, and neural-network verification. It solved 281 of 291 LLM2Cert proof obligations with a single interval tactic, proved all 39,994 SMT-LIB Wintersteiger floating-point conformance tests, and showed that 4,096-bit floating-point computation inside Lean's kernel is surprisingly cheap, though some results were mixed.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50675526" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/" target="_blank">https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-be...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://ricar.do/2026/11/26/cloth-sim.html" target="_blank">Cloth Simulation with XBPD</a></h2><div class="meta"><span class="score">⭐ 13</span><span class="comments">💬 3</span><span class="by">👤 ricardobeat</span></div><div class="summary"><p>The article describes a cloth simulation system built into a small 3D engine using an extended position-based dynamics solver that runs in compute shaders. It highlights features such as deterministic behavior, crease preservation, coarse simulation with fine display, two-way collision, aerodynamic drag, and sleeping, while discussing challenges like self-tangling and cloth ripping through thin or sharp geometry. The author explores fixes using spatial hashing and signed distance fields and provides interactive WebGPU demos.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50670668" target="_blank">HN Discussion (3)</a></div><div class="source">🔗 <a href="https://ricar.do/2026/11/26/cloth-sim.html" target="_blank">https://ricar.do/2026/11/26/cloth-sim.html</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://unya.github.io/xl1200-emu/" target="_blank">Emulator for Symbolics XL-1200 Lisp machine</a></h2><div class="meta"><span class="score">⭐ 52</span><span class="comments">💬 6</span><span class="by">👤 p_l</span></div><div class="summary"><p>This article describes a C11 register-level emulator for the Symbolics XL-1200 Lisp machine and its Ivory Rev 4/4A processor. It can boot unmodified Symbolics IFEP kernels and Genera 8.3 using an included open-source Boot PROM or optional original ROM dumps, while emulating key hardware such as SCSI, Ethernet, serial ports, and video. The project also provides a workbench interface, scripting support, and cross-platform builds for Linux and Windows.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50695689" target="_blank">HN Discussion (6)</a></div><div class="source">🔗 <a href="https://unya.github.io/xl1200-emu/" target="_blank">https://unya.github.io/xl1200-emu/</a></div></div></div>
+
+        <footer>
+            <p>2026-11-30</p>
+        </footer>
+    </div>
+</body>
+</html>

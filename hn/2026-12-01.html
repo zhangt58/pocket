@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-01</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank">Bob's Company</a></h2><div class="meta"><span class="score">⭐ 136</span><span class="comments">💬 65</span><span class="by">👤 BerislavLopac</span></div><div class="summary"><p>Bob, a former software engineer, built a small niche company selling software to car enthusiasts and mechanics, but after years of slow decline he has turned to AI coding agents to generate most of the work. He has reduced his team to a few engineers who mainly review AI-produced code, believing this will make the business leaner and more innovative. However, the same AI tools that let him cut staff also threaten to erase the specialized knowledge that protected his niche, leaving the company's future uncertain.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50712373" target="_blank">HN Discussion (65)</a></div><div class="source">🔗 <a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank">https://lucumr.pocoo.org/2026/11/28/bob/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://cirg.org/statements/1/" target="_blank">Initial Assessment of Anthropic's Findings on Lattice Cryptography</a></h2><div class="meta"><span class="score">⭐ 691</span><span class="comments">💬 345</span><span class="by">👤 nwcs</span></div><div class="summary"><p>Anthropic’s lattice-cryptography research presents a new quantum, quasi-polynomial-time attack on certain structured module-lattice problems, but it remains far beyond practical reach against current NIST standards. The findings do not improve classical attacks or quantum attacks on unstructured lattices, and they strengthen confidence in unstructured-lattice post-quantum systems. Experts recommend continuing the post-quantum transition, using higher security levels and hybrid schemes, and standardizing diverse cryptographic alternatives.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50707834" target="_blank">HN Discussion (345)</a></div><div class="source">🔗 <a href="https://cirg.org/statements/1/" target="_blank">https://cirg.org/statements/1/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank">Best Buy Putting 4K UHD Discs Back on Store Shelves</a></h2><div class="meta"><span class="score">⭐ 471</span><span class="comments">💬 320</span><span class="by">👤 kartik147</span></div><div class="summary"><p>After removing movie discs from stores, Best Buy is bringing back 4K Ultra HD Blu-rays, starting with Christopher Nolan's The Odyssey and expanding to a small selection of new and catalog titles. The move reflects renewed collector demand and a more stable 4K disc market, with the chain treating premium physical media as a niche, high-value product rather than a mass-market category.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50707866" target="_blank">HN Discussion (320)</a></div><div class="source">🔗 <a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank">https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://blog.cloudflare.com/open-clairic/" target="_blank">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a></h2><div class="meta"><span class="score">⭐ 191</span><span class="comments">💬 42</span><span class="by">👤 reddmachine</span></div><div class="summary"><p>Cloudflare has released updated open-weight versions of its Clairic extraction model and a lighter Clairic-flash model, both available on Workers AI and Hugging Face. The models improve data extraction from unstructured sources such as text, images, and PDFs, with stronger handling of tables, lists, dates, and grounded answers. Clairic-flash provides a compact 9-billion-parameter option for faster, lower-cost extraction and prediction tasks.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50710269" target="_blank">HN Discussion (42)</a></div><div class="source">🔗 <a href="https://blog.cloudflare.com/open-clairic/" target="_blank">https://blog.cloudflare.com/open-clairic/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.hetzner.com/ai/inference-api/" target="_blank">Hetzner Inference API</a></h2><div class="meta"><span class="score">⭐ 232</span><span class="comments">💬 84</span><span class="by">👤 PaoloBarbolini</span></div><div class="summary"><p>Hetzner offers an OpenAI-compatible inference API for running open-weight AI models with pay-as-you-go usage, no subscriptions, and zero data retention. The service is hosted in EU data centers, supports cost limits and prompt caching, and allows easy migration by changing the base URL and API key.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50712416" target="_blank">HN Discussion (84)</a></div><div class="source">🔗 <a href="https://www.hetzner.com/ai/inference-api/" target="_blank">https://www.hetzner.com/ai/inference-api/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.bagginsend.net/" target="_blank">Baggins End</a></h2><div class="meta"><span class="score">⭐ 3</span><span class="comments">💬 0</span><span class="by">👤 tosh</span></div><div class="summary"><p>Baggins End is a site documenting the history and founding of a community housing project, featuring stories, photos, and profiles of its founders. It celebrates 50 years of the project, including early dome designs, construction details, and reunion events.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50713737" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://www.bagginsend.net/" target="_blank">https://www.bagginsend.net/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia" target="_blank">Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</a></h2><div class="meta"><span class="score">⭐ 195</span><span class="comments">💬 110</span><span class="by">👤 illidan1000</span></div><div class="summary"><p>People with naturally red hair carry a mutation in the MC1R gene, which affects melanin production and may also influence pain sensitivity. Research suggests redheads can require higher doses of local and general anesthesia to achieve the same effect as people with other hair colors. While findings are not fully consistent, anesthesiologists typically adjust dosing based on individual response.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50709211" target="_blank">HN Discussion (110)</a></div><div class="source">🔗 <a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia" target="_blank">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.crowdgpt.net/" target="_blank">CrowdGPT – A Collaboratively Trained AI</a></h2><div class="meta"><span class="score">⭐ 490</span><span class="comments">💬 193</span><span class="by">👤 Vxtzq</span></div><div class="summary"><p>CrowdGPT is a community-driven project that trains a shared AI model using the idle computing power of consumer devices rather than centralized datacenters. Its desktop and terminal clients let users contribute GPU resources while the model improves from a public dataset, with an emphasis on openness, privacy, and lower environmental impact.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50705136" target="_blank">HN Discussion (193)</a></div><div class="source">🔗 <a href="https://www.crowdgpt.net/" target="_blank">https://www.crowdgpt.net/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" target="_blank">Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</a></h2><div class="meta"><span class="score">⭐ 279</span><span class="comments">💬 137</span><span class="by">👤 Skrillor</span></div><div class="summary"><p>This post links to a research paper proposing quantum algorithms that solve certain lattice problems over integral and module lattices in quasi-polynomial time. It likely discusses how these methods extend quantum lattice algorithms to broader algebraic structures.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50707904" target="_blank">HN Discussion (137)</a></div><div class="source">🔗 <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" target="_blank">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html" target="_blank">The Exponential Rise of Agent Instruction Files</a></h2><div class="meta"><span class="score">⭐ 15</span><span class="comments">💬 2</span><span class="by">👤 reshabh</span></div><div class="summary"><p>The article describes the rapid adoption of agent instruction files, especially AGENTS.md, as coding agents take on longer autonomous tasks. Because developers can no longer review every step, projects encode rules in plain Markdown files that agents read before starting. The number of such files on GitHub has grown exponentially, from tens of thousands to over a million in a little more than a year.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50688056" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html" target="_blank">https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-inst...</a></div></div></div>
+
+        <footer>
+            <p>2026-12-01</p>
+        </footer>
+    </div>
+</body>
+</html>

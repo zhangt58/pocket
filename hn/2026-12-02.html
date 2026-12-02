@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-02</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://deepmind.google/models/gemma/cellgemma/" target="_blank">CellGemma – Model built to help accelerate discovery of new cancer therapies</a></h2><div class="meta"><span class="score">⭐ 195</span><span class="comments">💬 46</span><span class="by">👤 estebandalelr</span></div><div class="summary"><p>CellGemma is an AI model designed to support cancer research by helping scientists identify and evaluate potential new cancer therapies. It aims to accelerate the discovery process through advanced computational analysis.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50726701" target="_blank">HN Discussion (46)</a></div><div class="source">🔗 <a href="https://deepmind.google/models/gemma/cellgemma/" target="_blank">https://deepmind.google/models/gemma/cellgemma/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank">Amazon Ergo: A fast, cost-effective open-weights model</a></h2><div class="meta"><span class="score">⭐ 1539</span><span class="comments">💬 606</span><span class="by">👤 mtw14</span></div><div class="summary"><p>Amazon Ergo is a fast, low-cost open-weights model designed for software engineering and agentic workflows. It performs strongly on coding and agentic benchmarks, ranking first among U.S. open-weights models on several tests. On held-out real-world tasks, it outperforms other open-weights models and previous-generation proprietary models.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50718402" target="_blank">HN Discussion (606)</a></div><div class="source">🔗 <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank">https://www.aboutamazon.com/amazon-ergo</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0" target="_blank">TinyGo 0.45.0</a></h2><div class="meta"><span class="score">⭐ 194</span><span class="comments">💬 20</span><span class="by">👤 iaaan</span></div><div class="summary"><p>This post likely announces the TinyGo 0.45.0 release, highlighting new compiler features, performance improvements, and bug fixes. It is probably aimed at developers using TinyGo to build small, efficient Go programs for embedded systems, microcontrollers, and WebAssembly.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50724771" target="_blank">HN Discussion (20)</a></div><div class="source">🔗 <a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0" target="_blank">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank">Code-driven AI illustrations are more useful than images from image models</a></h2><div class="meta"><span class="score">⭐ 265</span><span class="comments">💬 137</span><span class="by">👤 gmays</span></div><div class="summary"><p>Recent large language models are increasingly able to produce useful visual designs by generating code such as SVG, HTML, CSS, canvas, or 3D scripts rather than relying on image-generation models. This code-based approach makes the output directly editable, easier to refine, and less prone to the inconsistencies that arise when iterating with text-to-image systems. As a result, AI can create practical graphics, posters, and game assets that can be adjusted in standard design tools or through further code changes.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50724017" target="_blank">HN Discussion (137)</a></div><div class="source">🔗 <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://openmono.com/" target="_blank">OpenMono: The open-source mono font</a></h2><div class="meta"><span class="score">⭐ 216</span><span class="comments">💬 63</span><span class="by">👤 hn-aarvin</span></div><div class="summary"><p>OpenMono is a free, open-source monospaced font designed for terminals, editors, apps, web pages, and graphics. Created by Anomaly for the OpenCode coding agent and built on Iosevka, it offers nine weights, five widths, code ligatures, optional alternates, and broad character support. It is intended for anyone who uses monospaced type in technical or creative work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50724381" target="_blank">HN Discussion (63)</a></div><div class="source">🔗 <a href="https://openmono.com/" target="_blank">https://openmono.com/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://adventofcode.com/" target="_blank">Advent of Code 2026</a></h2><div class="meta"><span class="score">⭐ 564</span><span class="comments">💬 600</span><span class="by">👤 saisundar</span></div><div class="summary"><p>Advent of Code 2026 is an annual programming challenge that presents participants with daily coding puzzles. The page notes that sponsors support the event, with Jump Trading described as a team of traders, engineers, and researchers working on advanced systems.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50698717" target="_blank">HN Discussion (600)</a></div><div class="source">🔗 <a href="https://adventofcode.com/" target="_blank">https://adventofcode.com/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html" target="_blank">Paprika Powers This Village in Serbia</a></h2><div class="meta"><span class="score">⭐ 70</span><span class="comments">💬 31</span><span class="by">👤 mooreds</span></div><div class="summary"><p>A village in Serbia is closely tied to paprika, which serves as a key crop and source of local livelihood. The story highlights how the spice shapes the community's economy, culture, and daily life.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50690049" target="_blank">HN Discussion (31)</a></div><div class="source">🔗 <a href="https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html" target="_blank">https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank">Bacteria linked to inflammatory bowel disease identified with help from gamers</a></h2><div class="meta"><span class="score">⭐ 290</span><span class="comments">💬 104</span><span class="by">👤 gmays</span></div><div class="summary"><p>Researchers used artificial intelligence trained on citizen-science data from Borderlands 3 players to identify two gut bacteria, Alistipes and Pseudoruminococcus, associated with inflammatory bowel disease. The findings suggest these microbes may help explain the disease's development and progression, while also showing how video games can support large-scale biomedical research.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50720734" target="_blank">HN Discussion (104)</a></div><div class="source">🔗 <a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank">https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-id...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://astral.sh/blog/ty-1.0" target="_blank">Ty 1.0: Fast Python type checker and language server</a></h2><div class="meta"><span class="score">⭐ 616</span><span class="comments">💬 140</span><span class="by">👤 burntsushi</span></div><div class="summary"><p>ty is a Rust-based Python type checker and language server released as 1.0, offering a fast alternative to mypy, Pyright, and Pyrefly. It emphasizes incremental analysis for rapid editor updates and reports significant speed and memory improvements in large codebases. The tool uses a gradual, set-theoretic approach to Python typing and has seen rapid adoption in major projects.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50717444" target="_blank">HN Discussion (140)</a></div><div class="source">🔗 <a href="https://astral.sh/blog/ty-1.0" target="_blank">https://astral.sh/blog/ty-1.0</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/" target="_blank">Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior</a></h2><div class="meta"><span class="score">⭐ 220</span><span class="comments">💬 152</span><span class="by">👤 ivell</span></div><div class="summary"><p>Michael Levin’s Platonic Space Hypothesis proposes that the forms and goal-directed behaviors seen in cells, organisms, and AI agents arise from a nonphysical realm of ideal patterns that enter physical embodiments. The theory aims to explain emergent behavior across natural, synthetic, and hybrid systems, drawing on Levin’s experiments with regenerating and restructured organisms. It has generated strong debate, with enthusiastic support from some thinkers and cautious skepticism from mainstream scientists.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50718594" target="_blank">HN Discussion (152)</a></div><div class="source">🔗 <a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/" target="_blank">https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-...</a></div></div></div>
+
+        <footer>
+            <p>2026-12-02</p>
+        </footer>
+    </div>
+</body>
+</html>

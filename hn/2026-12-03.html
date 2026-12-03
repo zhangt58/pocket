@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-03</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://ai-killchain.airwars.org" target="_blank">Anatomy of an AI Kill Chain</a></h2><div class="meta"><span class="score">⭐ 224</span><span class="comments">💬 138</span><span class="by">👤 tastyface</span></div><div class="summary"><p>The article traces how an AI-driven military decision-support system can escalate a conflict by linking satellite anomaly detection, phone geofencing, automated translation, and social-risk scoring to target selection. It highlights how noisy data, dialect-insensitive language models, and biased risk algorithms can misidentify civilians as imminent threats. Time pressure and automation bias then push analysts to rely on flawed AI outputs, creating a dangerous kill chain.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50742477" target="_blank">HN Discussion (138)</a></div><div class="source">🔗 <a href="https://ai-killchain.airwars.org" target="_blank">https://ai-killchain.airwars.org</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank">NSA advises immediate transition to post-quantum cryptography</a></h2><div class="meta"><span class="score">⭐ 2360</span><span class="comments">💬 1162</span><span class="by">👤 intunderflow</span></div><div class="summary"><p>The NSA is urging national security system owners, operators, and vendors to immediately accelerate adoption of post-quantum cryptography because quantum computing and newly disclosed cryptographic weaknesses threaten secure communications and trusted systems. Delaying modernization could expose sensitive information, increase costs, and create persistent vulnerabilities in critical infrastructure. Organizations should inventory cryptographic dependencies, prioritize quantum-resistant firmware and hardware roots of trust, specify CNSA 2.0 in acquisitions, and develop transition plans for fielded equipment.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50730738" target="_blank">HN Discussion (1162)</a></div><div class="source">🔗 <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/A...</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main" target="_blank">Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios</a></h2><div class="meta"><span class="score">⭐ 79</span><span class="comments">💬 17</span><span class="by">👤 nonadhocproblem</span></div><div class="summary"><p>misa77 is an LZ-based compressor designed for write-once, read-many workloads, prioritizing extremely high single-threaded decompression throughput and constant memory use during compression. Its higher levels (11-13) achieve compression ratios similar to zstd while decompressing roughly 2.5-3x faster, and the decoder is guaranteed to terminate safely on corrupt or malicious input.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50742379" target="_blank">HN Discussion (17)</a></div><div class="source">🔗 <a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main" target="_blank">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://data.yappman.com/shelf-price-index/" target="_blank">Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)</a></h2><div class="meta"><span class="score">⭐ 24</span><span class="comments">💬 12</span><span class="by">👤 yappman</span></div><div class="summary"><p>A free weekly open-data index tracks posted online shelf prices at Tesco, Sainsbury's, Asda and Aldi by matching products week on week and calculating a geometric mean price ratio. It measures listed online prices rather than actual prices paid, excluding loyalty prices, promotions, quantities and in-store-only items.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50743564" target="_blank">HN Discussion (12)</a></div><div class="source">🔗 <a href="https://data.yappman.com/shelf-price-index/" target="_blank">https://data.yappman.com/shelf-price-index/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></h2><div class="meta"><span class="score">⭐ 851</span><span class="comments">💬 190</span><span class="by">👤 cpach</span></div><div class="summary"><p>The WireGuard project is responding to emerging AI-driven cryptographic threats by recommending users employ 256-bit pre-shared keys or post-quantum key exchanges where possible. It is also exploring a WireGuard v2 update that would use versioned cryptography to allow future replacement of broken primitives while preserving the protocol's core strengths.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50736464" target="_blank">HN Discussion (190)</a></div><div class="source">🔗 <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://words.filippo.io/nsa-advisory/" target="_blank">What to Make of the NSA Advisory</a></h2><div class="meta"><span class="score">⭐ 962</span><span class="comments">💬 279</span><span class="by">👤 jvdheyden</span></div><div class="summary"><p>The NSA is urging an immediate shift to post-quantum cryptography, specifically ML-DSA and ML-KEM, because recent discoveries have weakened widely used elliptic-curve systems and adversaries may already be harvesting encrypted data. Traditional algorithms such as RSA and P-384 are only stopgaps, while 256-bit curves are likely compromised. The advisory makes post-quantum key exchange and authentication urgent rather than a future migration.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50734452" target="_blank">HN Discussion (279)</a></div><div class="source">🔗 <a href="https://words.filippo.io/nsa-advisory/" target="_blank">https://words.filippo.io/nsa-advisory/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank">Agent harnesses need their eBPF</a></h2><div class="meta"><span class="score">⭐ 183</span><span class="comments">💬 44</span><span class="by">👤 ronyw7</span></div><div class="summary"><p>The article argues that coding-agent harnesses need a safer way to let agents customize their own execution without risking operator budgets or constraints. It introduces ext, an extensible harness that lets agents write policies through typed, restricted hooks while the harness enforces invariants and verifies each policy with an SMT solver before use. Early results show ext can improve performance while maintaining provable safety across many runs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50740535" target="_blank">HN Discussion (44)</a></div><div class="source">🔗 <a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank">https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me" target="_blank">The end of freelance web development</a></h2><div class="meta"><span class="score">⭐ 531</span><span class="comments">💬 450</span><span class="by">👤 vishnugupta</span></div><div class="summary"><p>A freelance web developer argues that cheap AI coding agents have made traditional web development services unsustainable, turning the work into constant oversight of generated code. The author plans to pivot away from client web development while using LLMs to accelerate personal projects such as learning Japanese and rebuilding macOS dictionary apps.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50732864" target="_blank">HN Discussion (450)</a></div><div class="source">🔗 <a href="https://marcarea.com/weblog/2026/11/04/ai-and-me" target="_blank">https://marcarea.com/weblog/2026/11/04/ai-and-me</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://riddle.press/the-e-ink-computing-challenge/" target="_blank">The E-ink Computing Challenge</a></h2><div class="meta"><span class="score">⭐ 194</span><span class="comments">💬 96</span><span class="by">👤 wilabroard</span></div><div class="summary"><p>The author argues that modern laptops, especially MacBooks, create shallow, distracting work habits that hinder deep thinking. Switching to a high-refresh e-ink tablet with a simple keyboard removed notifications, scrolling, and app-switching, allowing a more meditative and productive writing process. The piece frames this as a small rebellion against attention-grabbing technology.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50705804" target="_blank">HN Discussion (96)</a></div><div class="source">🔗 <a href="https://riddle.press/the-e-ink-computing-challenge/" target="_blank">https://riddle.press/the-e-ink-computing-challenge/</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880" target="_blank">Nvidia partners with SpaceX to launch datacenters into space</a></h2><div class="meta"><span class="score">⭐ 486</span><span class="comments">💬 1344</span><span class="by">👤 jonbaer</span></div><div class="summary"><p>Nvidia has partnered with SpaceX to develop Kyber Galaxy, a compact, space-qualified computing system based on its Vera Rubin architecture for orbital datacenters. The system packs 72 Rubin GPUs and 32 Vera CPUs into a smaller rack designed for launch economics, while maintaining high-density AI performance through NVLink and NVSwitch interconnects. Nvidia says the platform will help meet growing AI demand by providing solar-powered, scalable inference capacity in space and near satellites.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50730556" target="_blank">HN Discussion (1344)</a></div><div class="source">🔗 <a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880" target="_blank">https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-t...</a></div></div></div>
+
+        <footer>
+            <p>2026-12-03</p>
+        </footer>
+    </div>
+</body>
+</html>

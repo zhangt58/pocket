@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-05</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank">Attention Costs $100k</a></h2><div class="meta"><span class="score">⭐ 146</span><span class="comments">💬 55</span><span class="by">👤 tornikeo</span></div><div class="summary"><p>An investigation into viral AI product launches on X, tracing them back to Doomers AI, a marketing agency that charges $100k-$200k per launch. Posts that look like organic breakthroughs from solo builders — TypeSafe AI's Jev, Tavus's Griffin, Tacit, and Truffle — were actually paid, coordinated campaigns. The piece argues the AI industry's hype cycle is increasingly a paid-attention business, with launch buzz itself as the commodity being sold.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50772169" target="_blank">HN Discussion (55)</a></div><div class="source">🔗 <a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank">https://tornikeo.com/your-attention-costs-100k/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank">Google Play Integrity locks out alternative operating systems</a></h2><div class="meta"><span class="score">⭐ 309</span><span class="comments">💬 116</span><span class="by">👤 DeepLogin</span></div><div class="summary"><p>How Google's Play Integrity API is locking out alternative Android operating systems like GrapheneOS and LineageOS. Because apps requiring MEETS_DEVICE_INTEGRITY can only run on Google-certified stock Android 13+ devices, real-world consequences are piling up: Volkswagen's car app stopped working on GrapheneOS, and the EU Digital Identity Wallet enforces the same integrity check. It's a quiet mechanism by which Google consolidates control over what software can run on hardware it doesn't even make.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50770970" target="_blank">HN Discussion (116)</a></div><div class="source">🔗 <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_ope...</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://calmatters.digitaldemocracy.org/bills/b-29278" target="_blank">California to require businesses to provide customers with human support</a></h2><div class="meta"><span class="score">⭐ 102</span><span class="comments">💬 29</span><span class="by">👤 DeepLogin</span></div><div class="summary"><p>California bill B-29278 would require businesses that primarily offer customer service through automated or AI systems to also provide access to human support. The legislation is a direct response to the growing frustration of consumers who are trapped in endless phone and chatbot loops with no way to reach an actual person. It would make human fallback a legal requirement for companies that otherwise hide behind automation.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50771319" target="_blank">HN Discussion (29)</a></div><div class="source">🔗 <a href="https://calmatters.digitaldemocracy.org/bills/b-29278" target="_blank">https://calmatters.digitaldemocracy.org/bills/b-29278</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://echo.ls/dots-cwc/" target="_blank">My OpenAI Dot made a discovery without me asking</a></h2><div class="meta"><span class="score">⭐ 647</span><span class="comments">💬 310</span><span class="by">👤 maplet</span></div><div class="summary"><p>A developer who had treated OpenAI's always-on 'dot' agent as a gimmick was genuinely surprised when it proactively discovered a new best-known constant-weight code — A(32,12,15) with 633 words, three above the previous record of 630 in Brouwer's table. The dot, knowing from their past conversations that they work on this topic, set up and ran the exhaustive search on its hosted compute without being asked. The post is a striking example of an autonomous agent making a real (if verifiable) mathematical contribution unprompted.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50768834" target="_blank">HN Discussion (310)</a></div><div class="source">🔗 <a href="https://echo.ls/dots-cwc/" target="_blank">https://echo.ls/dots-cwc/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://bspicesim.com/" target="_blank">BetterSPICE is a free, open-source SPICE circuit simulator</a></h2><div class="meta"><span class="score">⭐ 133</span><span class="comments">💬 38</span><span class="by">👤 zdw</span></div><div class="summary"><p>BetterSPICE is a free, open-source SPICE circuit simulator that runs the circuit live as you draw it, with wire colors reflecting voltage and current dots animating through components. It passes 5,767 of 5,767 test circuits against ngspice, ships 160,807 vendor component models from 70+ manufacturers, and works in the browser as well as on Windows, macOS, and Linux. It positions itself as a tool for engineers who want to see a circuit behave before building it, with full transient, AC, and DC analysis via F5.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50770393" target="_blank">HN Discussion (38)</a></div><div class="source">🔗 <a href="https://bspicesim.com/" target="_blank">https://bspicesim.com/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f" target="_blank">What broke when I enabled PQC for Git and SSH</a></h2><div class="meta"><span class="score">⭐ 136</span><span class="comments">💬 51</span><span class="by">👤 tukHelix</span></div><div class="summary"><p>A hands-on account of the practical breakage that comes with enabling post-quantum cryptography (PQC) for Git and SSH. The author walks through what actually stopped working when PQC algorithms were turned on for everyday developer tooling, surfacing the real-world interoperability and performance costs that rarely appear in the spec discussions. It's a useful ground-level look at the gap between PQC standardization and the messy reality of deploying it.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50770294" target="_blank">HN Discussion (51)</a></div><div class="source">🔗 <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f" target="_blank">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14...</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://an.dywa.ng/ecc.html" target="_blank">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h2><div class="meta"><span class="score">⭐ 917</span><span class="comments">💬 628</span><span class="by">👤 cbeuw</span></div><div class="summary"><p>Analysis arguing that the NSA's recent warning about weaknesses in elliptic curve cryptography is not a new discovery but a forced rediscovery of a weakness they've likely known about since at least 2015. LLMs have now demonstrated the ability to reproduce the attack, which ends the agencies' ability to keep it secret and means the risk of continued public use of 256-bit curves outweighs the surveillance benefit. Since Curve25519 is the default across Chrome, Firefox, WireGuard, Signal, and WhatsApp, the implication is that Five Eyes may have targeted-decryption capability on captured traffic.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50762585" target="_blank">HN Discussion (628)</a></div><div class="source">🔗 <a href="https://an.dywa.ng/ecc.html" target="_blank">https://an.dywa.ng/ecc.html</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/" target="_blank">Making cement in seconds just needs a big microwave</a></h2><div class="meta"><span class="score">⭐ 39</span><span class="comments">💬 17</span><span class="by">👤 amooe</span></div><div class="summary"><p>Ars Technica on a materials-science result in which cement can be produced in seconds using a large microwave rather than the slow, energy-intensive traditional process. The technique points to a dramatic reduction in both the time and the carbon cost of cement production, one of the largest industrial sources of CO2. It's an example of microwave-assisted chemistry collapsing a manufacturing step that has taken hours into a matter of seconds.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50723145" target="_blank">HN Discussion (17)</a></div><div class="source">🔗 <a href="https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/" target="_blank">https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://blog.cr.yp.to/20220805-nsa.html" target="_blank">NSA, NIST, and post-quantum cryptography</a></h2><div class="meta"><span class="score">⭐ 110</span><span class="comments">💬 16</span><span class="by">👤 frostbyte64</span></div><div class="summary"><p>Daniel Bernstein's ongoing, pointed critique of how the NSA and NIST have handled post-quantum cryptography standardization. Part of a long-running series on the tensions between the IETF's PQC rollout, the NSA's algorithm preferences, and what the actual security analysis supports. This installment continues his argument that the standards process has drifted from technical merit toward institutional and political considerations, with real risk to the resulting crypto.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50770896" target="_blank">HN Discussion (16)</a></div><div class="source">🔗 <a href="https://blog.cr.yp.to/20220805-nsa.html" target="_blank">https://blog.cr.yp.to/20220805-nsa.html</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/" target="_blank">My second-hand 5G router came with a Tailscale backdoor named after me</a></h2><div class="meta"><span class="score">⭐ 56</span><span class="comments">💬 26</span><span class="by">👤 siguiriya</span></div><div class="summary"><p>A postmortem on buying a used Telstra 5G router that arrived already enrolled in someone else's Tailscale network, advertising the buyer's home LAN as a subnet route and serving as an exit node with key expiry disabled. The device's Tailscale name was the buyer's own surname, and its node was created the same day the buyer first contacted the seller — evidence the seller had already logged into the buyer's details. The post also details a passwordless root shell in the firmware, and a follow-up covers porting mainline Linux 6.12 plus OpenWrt to the unsupported chip.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50772179" target="_blank">HN Discussion (26)</a></div><div class="source">🔗 <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/" target="_blank">https://blog.euhe.eu/posts/second-hand-router-backdoor/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-05</p>
+        </footer>
+    </div>
+</body>
+</html>

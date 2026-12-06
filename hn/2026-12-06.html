@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-06</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank">OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</a></h2><div class="meta"><span class="score">⭐ 221</span><span class="comments">💬 43</span><span class="by">👤 weeha</span></div><div class="summary"><p>Upstream OpenSSH adds support for composite post-quantum/classical signatures based on draft-ietf-sshm-composite-sigs-01: a new "ssh-mldsa87-p384" key type combining ML-DSA 87 with ECDSA on the P-384 curve, plus the corresponding "ssh-mldsa87-p384-cert" certificate type. The change touches 19 files and is not yet enabled by default.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50781297" target="_blank">HN Discussion (43)</a></div><div class="source">🔗 <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m" target="_blank">Intel confirms Hyper-Threading flaw in several CPUs</a></h2><div class="meta"><span class="score">⭐ 119</span><span class="comments">💬 51</span><span class="by">👤 lucamark</span></div><div class="summary"><p>Intel has confirmed a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, Meteor Lake, and select Core Ultra 200U chips. The issue can cause one logical thread to delay instruction execution on another thread sharing the same physical core under certain conditions. Intel has not planned a silicon fix, though motherboard or laptop firmware updates may mitigate it, and the real-world performance impact remains unclear.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50781892" target="_blank">HN Discussion (51)</a></div><div class="source">🔗 <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m" target="_blank">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable...</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">MAI Transcribe 2.5: The new frontier of speech recognition</a></h2><div class="meta"><span class="score">⭐ 254</span><span class="comments">💬 77</span><span class="by">👤 gmays</span></div><div class="summary"><p>MAI Transcribe 2.5 is a new speech recognition model that improves on its predecessor in speed, transcription accuracy, and speaker diarization. It supports up to 10,000 keywords and 65 languages, and can process an hour of audio in under six seconds, making it suited for business jargon, noisy calls, and crowded meetings.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50780836" target="_blank">HN Discussion (77)</a></div><div class="source">🔗 <a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">https://microsoft.ai/news/mai-transcribe-2-5/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h2><div class="meta"><span class="score">⭐ 1129</span><span class="comments">💬 752</span><span class="by">👤 aghuang</span></div><div class="summary"><p>Anthropic and OpenAI said researchers at both companies discovered long-standing mathematical weaknesses in some internet cryptography while testing unreleased AI models, and they reported the findings to the US government. The companies support the government's push to accelerate migration to post-quantum cryptography and are moving their own systems to the new standards earlier than planned. They also said they are restricting access to the findings and adding safeguards to prevent their models from helping develop new cryptographic attacks.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50775641" target="_blank">HN Discussion (752)</a></div><div class="source">🔗 <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">https://www.anthropic.com/news/joint-statement-cryptography</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://00f.net/2026/12/04/minisign2/" target="_blank">Minisign 2 Is Here</a></h2><div class="meta"><span class="score">⭐ 90</span><span class="comments">💬 10</span><span class="by">👤 chmaynard</span></div><div class="summary"><p>Minisign 2 is a new major release of Minisign, a minimal command-line tool for signing software and files that was created to provide a simpler alternative to PGP. The update focuses on long-term security, including support for post-quantum signature schemes, while keeping the tool's small keys, simple interface, and trusted-comment features. It aims to remain a stable, easy-to-use signing format for projects that need verifiable releases.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50781605" target="_blank">HN Discussion (10)</a></div><div class="source">🔗 <a href="https://00f.net/2026/12/04/minisign2/" target="_blank">https://00f.net/2026/12/04/minisign2/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens" target="_blank">Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens</a></h2><div class="meta"><span class="score">⭐ 44</span><span class="comments">💬 4</span><span class="by">👤 tsaki</span></div><div class="summary"><p>The article examines archaeological, architectural, and topographical evidence from the Shallalat Gardens in Alexandria. It argues that the site's monumental mausoleum, known as the Sema of Alexandria, may be the long-sought tomb of Alexander the Great.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50728683" target="_blank">HN Discussion (4)</a></div><div class="source">🔗 <a href="https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens" target="_blank">https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Arch...</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.sciencefocus.com/news/snakes-cartwheel-footage" target="_blank">Snakes can cartwheel, hilarious new slow-motion footage shows</a></h2><div class="meta"><span class="score">⭐ 157</span><span class="comments">💬 33</span><span class="by">👤 ColinWright</span></div><div class="summary"><p>Slow-motion footage shows that dwarf reed snakes can cartwheel by rolling alternating sides of their bodies while keeping their heads elevated and remarkably still. This acrobatic escape move lets them travel up to four times faster than their normal slither across a narrow path. Researchers found the snakes achieve the maneuver through a complex, coordinated set of movements that protect their head and sensory organs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50722008" target="_blank">HN Discussion (33)</a></div><div class="source">🔗 <a href="https://www.sciencefocus.com/news/snakes-cartwheel-footage" target="_blank">https://www.sciencefocus.com/news/snakes-cartwheel-footage</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank">Gaia unveils two-billion-star map of our galaxy and beyond</a></h2><div class="meta"><span class="score">⭐ 196</span><span class="comments">💬 75</span><span class="by">👤 rexbee</span></div><div class="summary"><p>The European Space Agency's Gaia mission has released its first principal dataset, a massive map containing 1.5 trillion observations of 2.8 billion stars and other objects in and beyond the Milky Way. The data reveals thousands of possible exoplanets, including temperate giant worlds, and identifies 23 dormant black holes, including the most massive and closest known examples to Earth.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50780204" target="_blank">HN Discussion (75)</a></div><div class="source">🔗 <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank">The bitter lesson for agent memory</a></h2><div class="meta"><span class="score">⭐ 373</span><span class="comments">💬 118</span><span class="by">👤 tosh</span></div><div class="summary"><p>The article argues that agent memory should follow the bitter lesson by favoring general, learnable methods over hand-engineered memory architectures. Instead of compressing experiences into summaries, embeddings, or graphs too early, agents can search an immutable event log at query time, preserving task-relevant information and scaling with model intelligence. The authors propose a memory design built from derived views over that event log to maximize the usefulness of past experience.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50779419" target="_blank">HN Discussion (118)</a></div><div class="source">🔗 <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank">I gave Claude a $100 drone and some instructions</a></h2><div class="meta"><span class="score">⭐ 221</span><span class="comments">💬 75</span><span class="by">👤 oleksg</span></div><div class="summary"><p>The article describes a proof-of-concept project in which Claude is connected to a low-cost Tello drone through a simple UDP-based control harness. It uses the drone’s camera, telemetry, and command interface to explore how an AI model could reason about aerial navigation and perform tasks that are dangerous or repetitive for humans. The author frames this as a step toward specialized aerial intelligence, while noting practical limits such as millisecond-level control and strict size, weight, and power constraints.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50778976" target="_blank">HN Discussion (75)</a></div><div class="source">🔗 <a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank">https://oleksgorpynich.com/blog/claude-drone</a></div></div></div>
+
+        <footer>
+            <p>2026-12-06</p>
+        </footer>
+    </div>
+</body>
+</html>

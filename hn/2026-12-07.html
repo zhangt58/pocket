@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-07</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank">RCE Exploit in TeamViewer</a></h2><div class="meta"><span class="score">⭐ 45</span><span class="comments">💬 5</span><span class="by">👤 gaybees</span></div><div class="summary"><p>The article addresses a remote code execution exploit affecting TeamViewer, a remote access and support product. It highlights the security risk posed by the vulnerability and the need for users to take protective action.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50793983" target="_blank">HN Discussion (5)</a></div><div class="source">🔗 <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-20...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" target="_blank">No Internet, No Problem: LoRA for an Off-Grid Alpine Hut</a></h2><div class="meta"><span class="score">⭐ 36</span><span class="comments">💬 9</span><span class="by">👤 quintussss</span></div><div class="summary"><p>A family-owned off-grid Alpine hut without internet can monitor temperature, solar output, and battery status using a low-power LoRa radio link to a nearby house. An ESP32 at the hut collects sensor data and transmits it over several kilometers to another ESP32 connected to Wi-Fi, which publishes the readings to an MQTT dashboard. Initial tests show the line-of-sight connection works reliably, with next steps focusing on permanent installation and adding sensors.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50793627" target="_blank">HN Discussion (9)</a></div><div class="source">🔗 <a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" target="_blank">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/" target="_blank">The smooth 4D Poincaré conjecture is apparently false</a></h2><div class="meta"><span class="score">⭐ 8</span><span class="comments">💬 0</span><span class="by">👤 goatley</span></div><div class="summary"><p>The smooth 4D Poincaré conjecture appears to be false, with new AI-assisted proofs identifying exotic four-spheres. One proof uses lasagna modules built from Khovanov homology, while another uses monopoles, and the post calls for formal verification in Lean. It invites mathematicians and AI tools to help complete the proof.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50794140" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/" target="_blank">https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-a...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://predictabledesigns.com/hardware-design-rules-never-break/" target="_blank">Hardware design rules you should never break</a></h2><div class="meta"><span class="score">⭐ 323</span><span class="comments">💬 95</span><span class="by">👤 teleforce</span></div><div class="summary"><p>The article outlines 21 essential hardware design rules that should never be broken, covering schematics, PCB layout, power supplies, firmware, and enclosures. It explains how seemingly minor mistakes can cause certification failures, product returns, or safety hazards, and provides practical alternatives for each rule.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50753954" target="_blank">HN Discussion (95)</a></div><div class="source">🔗 <a href="https://predictabledesigns.com/hardware-design-rules-never-break/" target="_blank">https://predictabledesigns.com/hardware-design-rules-never-break/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3" target="_blank">FreeCAD 26.3 released, moving to three releases a year</a></h2><div class="meta"><span class="score">⭐ 175</span><span class="comments">💬 103</span><span class="by">👤 AlenaSato</span></div><div class="summary"><p>This Hacker News post announces the release of FreeCAD 26.3, a new version of the open-source parametric 3D CAD program. It also notes that FreeCAD is changing its release schedule to three updates per year.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50790663" target="_blank">HN Discussion (103)</a></div><div class="source">🔗 <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3" target="_blank">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean" target="_blank">Formally verifying Erlang/Elixir programs with embedded Lean proofs</a></h2><div class="meta"><span class="score">⭐ 44</span><span class="comments">💬 6</span><span class="by">👤 encyclopedism</span></div><div class="summary"><p>Lynx is a tool for formally verifying Erlang and Elixir programs by translating user-written laws into Lean and checking Lean proofs against the actual code. It uses Lean's kernel to provide mathematical guarantees beyond type systems and property-based testing, such as ensuring JSON roundtrips and that Task functions do not leave trailing messages. The approach complements existing verification techniques by proving properties for all possible inputs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50761432" target="_blank">HN Discussion (6)</a></div><div class="source">🔗 <a href="https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean" target="_blank">https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/" target="_blank">When your kids cut snowflakes this December, teach them prime factorization</a></h2><div class="meta"><span class="score">⭐ 16</span><span class="comments">💬 6</span><span class="by">👤 moultano</span></div><div class="summary"><p>The article presents a hands-on lesson that uses folding and cutting paper snowflakes to introduce prime factorization to young students. By observing how each fold doubles the number of paper layers, children can predict the number of points on a snowflake and connect the activity to multiplication, fractions, and mental math. The lesson also explains why real snowflakes have six points by linking them to the hexagonal structure of water molecules.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50724117" target="_blank">HN Discussion (6)</a></div><div class="source">🔗 <a href="https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/" target="_blank">https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factor...</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the" target="_blank">I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</a></h2><div class="meta"><span class="score">⭐ 175</span><span class="comments">💬 130</span><span class="by">👤 eatitraw</span></div><div class="summary"><p>A LessWrong moderator attempted to find false positives in the Pangram AI-text detector by testing large amounts of older human-written LessWrong content and other non-LLM texts, but failed to trigger any detections. The results suggest Pangram’s advertised low false-positive rate is accurate, with AI use detected only where it was actually present, while flagged submissions from new users have risen over time.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50790598" target="_blank">HN Discussion (130)</a></div><div class="source">🔗 <a href="https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the" target="_blank">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-cl...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank">NSA weighing restrictions on AI-powered cryptography work</a></h2><div class="meta"><span class="score">⭐ 357</span><span class="comments">💬 357</span><span class="by">👤 m-hodges</span></div><div class="summary"><p>Reuters reports that the NSA is weighing new rules, possibly including security clearances, for work on AI-powered cryptanalysis. In the HN thread, commenters speculate the agency fears AI models could discover practical weaknesses in today's cryptographic schemes, and that restricting the work to cleared US researchers would buy the country time to transition to post-quantum cryptography.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50787397" target="_blank">HN Discussion (357)</a></div><div class="source">🔗 <a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptog...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://github.com/nand2mario/z86_pc" target="_blank">Z86_PC – Full PC Platform and FPGA SoC for Z86</a></h2><div class="meta"><span class="score">⭐ 4</span><span class="comments">💬 1</span><span class="by">👤 bananaboy</span></div><div class="summary"><p>z86_pc is a complete Pentium Pro–class, PC-compatible SoC and FPGA platform built around the z86 superscalar out-of-order IA-32 CPU, targeting Xilinx UltraScale+ boards like the ZCU104 and the $250 Kria KV260. It runs MS-DOS, Windows 3.11 through NT 4.0, and 32-bit Linux, with Sound Blaster 16 audio, IDE storage, PS/2 peripherals, and an integrated hardware debugger.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50723401" target="_blank">HN Discussion (1)</a></div><div class="source">🔗 <a href="https://github.com/nand2mario/z86_pc" target="_blank">https://github.com/nand2mario/z86_pc</a></div></div></div>
+
+        <footer>
+            <p>2026-12-07</p>
+        </footer>
+    </div>
+</body>
+</html>

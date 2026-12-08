@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-08</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank">HashiCorp Has Been Breached</a></h2><div class="meta"><span class="score">⭐ 378</span><span class="comments">💬 116</span><span class="by">👤 Arqu</span></div><div class="summary"><p>HashiCorp reports a security incident involving potentially malicious activity in its continuous integration systems, with an ongoing investigation into possible unauthorized access to credentials used for building, signing, and distributing software. The company says it has not found evidence that published community or enterprise releases were compromised and is restricting new releases while remediating credentials. Users are advised to review logs, pin Terraform dependencies, use official distribution channels, and avoid automated upgrades until further notice.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50807594" target="_blank">HN Discussion (116)</a></div><div class="source">🔗 <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashi...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50805617" target="_blank">Ten years ago I asked HN for help</a></h2><div class="meta"><span class="score">⭐ 851</span><span class="comments">💬 138</span><span class="by">👤 throwAwayXYZ69</span></div><div class="summary"><p>The post is likely a personal retrospective in which the author revisits a question or request they made on Hacker News a decade earlier. It probably describes how that early post led to advice, opportunities, or a career change, and reflects on the long-term impact of the community's response.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50805617" target="_blank">HN Discussion (138)</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://superspl.at/scene/5a0f9818" target="_blank">Show HN: Gaussian Splat of a Blue Morpho Didius</a></h2><div class="meta"><span class="score">⭐ 45</span><span class="comments">💬 11</span><span class="by">👤 danybittel</span></div><div class="summary"><p>A detailed Gaussian Splat 3D model of a Blue Morpho Didius butterfly is shared on SuperSplat. It was created from numerous focus-stacked photographs captured from many angles and processed with photogrammetry tools.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50807506" target="_blank">HN Discussion (11)</a></div><div class="source">🔗 <a href="https://superspl.at/scene/5a0f9818" target="_blank">https://superspl.at/scene/5a0f9818</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en" target="_blank">'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down</a></h2><div class="meta"><span class="score">⭐ 115</span><span class="comments">💬 86</span><span class="by">👤 DeepLogin</span></div><div class="summary"><p>The War Thunder community forum, known for hosting leaked government secrets, is being shut down. The closure ends a long-running online space where players discussed the game and occasionally shared sensitive documents.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50807349" target="_blank">HN Discussion (86)</a></div><div class="source">🔗 <a href="https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en" target="_blank">https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50798828" target="_blank">Thank You HN: Six Years of Mathematics</a></h2><div class="meta"><span class="score">⭐ 1174</span><span class="comments">💬 139</span><span class="by">👤 susam</span></div><div class="summary"><p>The post is likely a personal thank-you note from a mathematics-focused writer, researcher, or project creator to the Hacker News community. It probably reflects on how HN discussion and readership helped support six years of mathematical writing, research, or related work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50798828" target="_blank">HN Discussion (139)</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://norsewanderer.com/blog/BlogDSK7.html" target="_blank">Trust no single read: repairing 40-year-old Apple II floppies by majority vote</a></h2><div class="meta"><span class="score">⭐ 28</span><span class="comments">💬 14</span><span class="by">👤 mheilemann</span></div><div class="summary"><p>The article explains a method for recovering data from degraded Apple II floppy disks by reading each disk multiple times and comparing the results. Failed or blank sectors are detected as repeating fill patterns and excluded, while clean reads are merged byte by byte using a majority vote. Disagreements are flagged as disputed so they can be reviewed, allowing the disk itself to serve as its own reference without relying on external copies.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50778436" target="_blank">HN Discussion (14)</a></div><div class="source">🔗 <a href="https://norsewanderer.com/blog/BlogDSK7.html" target="_blank">https://norsewanderer.com/blog/BlogDSK7.html</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h2><div class="meta"><span class="score">⭐ 698</span><span class="comments">💬 159</span><span class="by">👤 acossta</span></div><div class="summary"><p>A Linux kernel TCP vulnerability, tracked as CVE-2026-143532, allows unprivileged users to hijack TCP ports used by other processes and intercept their traffic. The issue was introduced in version 4.11 by a performance optimization that skipped certain conflict checks and affects kernels through 7.4-rc3 in any configuration. Patches are available for supported stable releases.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50800677" target="_blank">HN Discussion (159)</a></div><div class="source">🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank">https://www.openwall.com/lists/oss-security/2026/12/07/3</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50797973" target="_blank">Ask HN: Is learning a waste of time?</a></h2><div class="meta"><span class="score">⭐ 858</span><span class="comments">💬 756</span><span class="by">👤 dylanhouli</span></div><div class="summary"><p>This Hacker News discussion asks whether dedicating time to learning new skills or technologies is worthwhile or a waste of time. It likely invites opinions on the value of continuous learning for career growth and personal development.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50797973" target="_blank">HN Discussion (756)</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://carol-lyh.github.io/Jeveration/" target="_blank">Jeveration: A frozen vision-language model –> 512 px image as one decision</a></h2><div class="meta"><span class="score">⭐ 108</span><span class="comments">💬 17</span><span class="by">👤 Naracion</span></div><div class="summary"><p>Jeveration is a frozen vision-language model that generates a 512-pixel image in a single forward pass by making one parallel decision over all image codes. It uses a shared random state to keep parallel predictions coherent and is trained in two phases to learn image structure and single-pass generation. The model supports text-to-image, image-to-image, and dense prediction with one checkpoint, producing images in about 78 ms on one H200 while achieving competitive quality.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50805459" target="_blank">HN Discussion (17)</a></div><div class="source">🔗 <a href="https://carol-lyh.github.io/Jeveration/" target="_blank">https://carol-lyh.github.io/Jeveration/</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://twitter.com/__alpoge__/status/2130080183470411888" target="_blank">Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</a></h2><div class="meta"><span class="score">⭐ 493</span><span class="comments">💬 456</span><span class="by">👤 magoghm</span></div><div class="summary"><p>The post reports that mathematician László Alpöge has announced purported proofs of several prominent unsolved number theory conjectures, including the ABC conjecture and Vojta's conjecture. It likely invites discussion about the credibility of the claims and the current status of these long-standing problems.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50802204" target="_blank">HN Discussion (456)</a></div><div class="source">🔗 <a href="https://twitter.com/__alpoge__/status/2130080183470411888" target="_blank">https://twitter.com/__alpoge__/status/2130080183470411888</a></div></div></div>
+
+        <footer>
+            <p>2026-12-08</p>
+        </footer>
+    </div>
+</body>
+</html>

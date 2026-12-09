@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-09</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://github.com/google/anneal" target="_blank">Anneal – Formal verification for Rust programs in Lean 4</a></h2><div class="meta"><span class="score">⭐ 424</span><span class="comments">💬 125</span><span class="by">👤 droidjj</span></div><div class="summary"><p>Anneal is a tool that enables formal verification of Rust programs using the Lean 4 proof assistant, allowing developers to mathematically prove properties about their Rust code's correctness. The post likely discusses its design, how it bridges Rust and Lean 4, and its potential for catching bugs that traditional testing misses.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50818064" target="_blank">HN Discussion (125)</a></div><div class="source">🔗 <a href="https://github.com/google/anneal" target="_blank">https://github.com/google/anneal</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/" target="_blank">Kodak Revives Microfilm for Long-Term Records Preservation</a></h2><div class="meta"><span class="score">⭐ 192</span><span class="comments">💬 84</span><span class="by">👤 datruck</span></div><div class="summary"><p>Kodak is reviving its microfilm manufacturing business to serve organizations like government agencies, universities, and libraries seeking a secure, long-term alternative to purely digital records storage. The new line of camera negative, duplicating, and document archiving films is designed to last 500 years and will be distributed globally through Genus, a U.K.-based microfilm specialist. The move reflects a growing hybrid preservation strategy that pairs the fast access of digital systems with the permanence and tamper-resistance of analog microfilm, particularly as the industry's last other major supplier has exited the market.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50818663" target="_blank">HN Discussion (84)</a></div><div class="source">🔗 <a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/" target="_blank">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-lo...</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank">Nano Banana 3</a></h2><div class="meta"><span class="score">⭐ 1126</span><span class="comments">💬 521</span><span class="by">👤 ollin</span></div><div class="summary"><p>Nano Banana 3 is Google DeepMind's latest image model, designed to give users precise, object-level control over image editing. It introduces features like isolating individual objects for targeted edits, splitting images into separate layers, transparent background generation, exact color and font control, and consistent character rendering across multiple editing turns. The model also improves multi-turn consistency, text rendering, and visual quality with outputs up to 8K resolution.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50810966" target="_blank">HN Discussion (521)</a></div><div class="source">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://fragcoord.xyz/t/tf1bv2g5" target="_blank">The 10 Levels of Shader Math</a></h2><div class="meta"><span class="score">⭐ 108</span><span class="comments">💬 19</span><span class="by">👤 azhenley</span></div><div class="summary"><p>This article presents a progressive framework of ten levels of mathematical concepts used in shader programming, ranging from basic linear operations like brightness and contrast adjustments to advanced topics such as matrix transformations, bitwise operations, derivatives, and integration for volumetric rendering. Each level builds on the previous one, with practical examples like pixelation, aspect-ratio correction, lighting via dot products, and normal mapping, designed to help programmers at any skill level understand how to approach increasingly complex shader math.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50780575" target="_blank">HN Discussion (19)</a></div><div class="source">🔗 <a href="https://fragcoord.xyz/t/tf1bv2g5" target="_blank">https://fragcoord.xyz/t/tf1bv2g5</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" target="_blank">The Intel 8087 chip: logarithm algorithms</a></h2><div class="meta"><span class="score">⭐ 82</span><span class="comments">💬 19</span><span class="by">👤 signa11</span></div><div class="summary"><p>This article examines how the Intel 8087 floating-point coprocessor implemented its logarithm instructions, which were the slowest and most complex operations on the chip due to the transcendental nature of logarithms. The designers used a hybrid algorithm combining the CORDIC technique with a rational polynomial approximation to achieve high accuracy within the hardware constraints of the era. The piece also explores the chip's internal microcode and circuitry through die photography, and traces the mathematical history of the algorithm back to Henry Briggs' 15-digit logarithm tables from the early 1600s.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50819142" target="_blank">HN Discussion (19)</a></div><div class="source">🔗 <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" target="_blank">https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></h2><div class="meta"><span class="score">⭐ 916</span><span class="comments">💬 597</span><span class="by">👤 encyclopedism</span></div><div class="summary"><p>Donald Knuth's annual Christmas Lecture, "Claude and The Art of Computer Programming," traced his evolving relationship with large language models, from initial skepticism—including a pointed rebuke of Stephen Wolfram for submitting GPT-generated code—to genuine delight in collecting AI hallucinations and word-ladder failures. The talk also highlighted a notable spike in bug reports for his multi-volume The Art of Computer Programming, suggesting that AI-assisted readers are now uncovering errors in the decades-old work at an accelerating rate.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50809071" target="_blank">HN Discussion (597)</a></div><div class="source">🔗 <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://web.eecs.umich.edu/~paulgrub/essay.html" target="_blank">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a></h2><div class="meta"><span class="score">⭐ 384</span><span class="comments">💬 153</span><span class="by">👤 tptacek</span></div><div class="summary"><p>This post argues against policies that restrict the use of large language models in cryptography research, contending that such limitations are counterproductive to the field. The French title, roughly "An Encrypted Cry of the Heart," frames the argument as a passionate appeal for researchers to retain access to LLM tools for cryptographic work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50813672" target="_blank">HN Discussion (153)</a></div><div class="source">🔗 <a href="https://web.eecs.umich.edu/~paulgrub/essay.html" target="_blank">https://web.eecs.umich.edu/~paulgrub/essay.html</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://twitter.com/paulmillr/status/2129049156719427881" target="_blank">Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256</a></h2><div class="meta"><span class="score">⭐ 164</span><span class="comments">💬 31</span><span class="by">👤 tech234a</span></div><div class="summary"><p>This post discusses Chrome's decision to upgrade its configuration signing mechanism from the standard P-256 elliptic curve algorithm to a hybrid scheme combining the post-quantum MLDSA lattice-based algorithm with P-256, signaling a practical step toward quantum-resistant security in a major browser.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50771154" target="_blank">HN Discussion (31)</a></div><div class="source">🔗 <a href="https://twitter.com/paulmillr/status/2129049156719427881" target="_blank">https://twitter.com/paulmillr/status/2129049156719427881</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.nianticspatial.com/blog/vega" target="_blank">Vega</a></h2><div class="meta"><span class="score">⭐ 436</span><span class="comments">💬 101</span><span class="by">👤 lnivlac</span></div><div class="summary"><p>Vega is a foundation model for physical AI that reconstructs real-world spaces into metric-scale 3D representations, running 15 times faster than prior methods for standard inputs and 500 times faster at city scale. It builds compact neural maps from diverse inputs like video, drone surveys, and LiDAR, enabling applications such as GPS-free visual positioning, faster site inspections, and real-to-sim training for robots. The model is designed as a multimodal mixture of experts that unifies spatial data into a single AI-readable reference of the physical world.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50813095" target="_blank">HN Discussion (101)</a></div><div class="source">🔗 <a href="https://www.nianticspatial.com/blog/vega" target="_blank">https://www.nianticspatial.com/blog/vega</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://openrouter.ai/state-of-ai/2026" target="_blank">State of AI, 2026</a></h2><div class="meta"><span class="score">⭐ 501</span><span class="comments">💬 168</span><span class="by">👤 vinhnx</span></div><div class="summary"><p>OpenRouter's 2026 report documents an explosive shift in AI usage, with autonomous agents overtaking human users to account for 79% of all tokens processed, driving weekly volume from 5.4 trillion to 250 trillion tokens over the year. Open-weight models surged from 31% to nearly 78% of token share, though closed-weight models still capture roughly three-quarters of total spending. Despite a 52× increase in paid tokens, average per-token prices fell 84%, and weekly spend began lagging behind token growth by late in the period, signaling emerging cost discipline among developers.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50810899" target="_blank">HN Discussion (168)</a></div><div class="source">🔗 <a href="https://openrouter.ai/state-of-ai/2026" target="_blank">https://openrouter.ai/state-of-ai/2026</a></div></div></div>
+
+        <footer>
+            <p>2026-12-09</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-10</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://maccus.fr/en/theta-danish-social-network/" target="_blank">Danish nonprofit Facebook alternative passed its two-year user goal in two days</a></h2><div class="meta"><span class="score">⭐ 99</span><span class="comments">💬 22</span><span class="by">👤 qznc</span></div><div class="summary"><p>Theta, a nonprofit Danish social network built as an alternative to Facebook, drew roughly 86,000–98,000 users within two days of its open beta launch, blowing past the 50,000-user target its operator, the cooperative Os & Data, had set for the end of 2028. Funded by eight Danish foundations with a budget of over 25 million kroner for its first two years, the platform emphasizes groups, events and private messages, stores data in Denmark, uses open code, and requires identity verification to post — while running no ads and not harvesting user data, though "ethical" ads have not been ruled out for the future. Nine Danish media organizations and dozens of civil society groups have joined the project, which is designed with cooperative ownership as a safeguard against a buyout.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50836606" target="_blank">HN Discussion (22)</a></div><div class="source">🔗 <a href="https://maccus.fr/en/theta-danish-social-network/" target="_blank">https://maccus.fr/en/theta-danish-social-network/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank">Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</a></h2><div class="meta"><span class="score">⭐ 290</span><span class="comments">💬 189</span><span class="by">👤 janee</span></div><div class="summary"><p>Cloudflare is shutting down its free public DNS resolver 1.1.1.1 in Belgium after the French-speaking Commercial Court of Brussels, at the request of rightsholders DAZN and The 12th Player, ordered DNS-level blocking of allegedly infringing websites with penalties of €100,000 per day for noncompliance. Because implementing website blocking would require fundamental changes that Cloudflare considers unworkable and harmful to the service, the company says withdrawal is its only option, and it is warning users in advance so they can switch resolvers before losing access to sites. Cloudflare has appealed the order and argues that DNS blocking is ineffective against piracy while damaging security and privacy, noting similar court losses and withdrawals elsewhere in Europe, such as Quad9's exit from France.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50836021" target="_blank">HN Discussion (189)</a></div><div class="source">🔗 <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://github.com/tiann/iDroid" target="_blank">Run iOS 27 as an App on Android</a></h2><div class="meta"><span class="score">⭐ 326</span><span class="comments">💬 120</span><span class="by">👤 jeswin</span></div><div class="summary"><p>iDroid runs unmodified iOS natively on Android, inside an ordinary app — no flashing, no root, and no CPU emulation. A small program called ikernel stands in for Apple's XNU kernel, iOS code runs directly on the phone's arm64 CPU, and Metal graphics are hardware-accelerated through Vulkan at up to 120 FPS, booting to the Home Screen in under a minute. It is work in progress; the app bundles no Apple software and downloads firmware directly from Apple's servers.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50833569" target="_blank">HN Discussion (120)</a></div><div class="source">🔗 <a href="https://github.com/tiann/iDroid" target="_blank">https://github.com/tiann/iDroid</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/" target="_blank">Apple tests locking iPhone apps over missed device payments</a></h2><div class="meta"><span class="score">⭐ 54</span><span class="comments">💬 40</span><span class="by">👤 walterbell</span></div><div class="summary"><p>Apple is testing a new financing option called Managed Financing, which lets customers buy iPhones through participating resellers and pay over time. Unlike standard installment plans, lenders under this program can restrict access to certain built-in apps and features—potentially including Maps, Safari, Photos and Mail—if a customer falls behind on payments. The arrangement requires an iPhone 15 or newer running iOS 27.2 or later, reseller approval, and setup over Wi-Fi, with required financing apps that cannot be deleted until the device is fully paid off.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50835942" target="_blank">HN Discussion (40)</a></div><div class="source">🔗 <a href="https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/" target="_blank">https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://soghoian.net/blog/internet-needs-new-locks/" target="_blank">The internet needs new locks. Don't let NSA pick them</a></h2><div class="meta"><span class="score">⭐ 1143</span><span class="comments">💬 440</span><span class="by">👤 charlieok</span></div><div class="summary"><p>Advances in AI have exposed weaknesses in the cryptography that secures the internet, forcing companies and governments worldwide into an expensive, and likely recurring, round of upgrades. The article argues that the NSA's guidance on which algorithms to adopt should be treated with caution, given the agency's history of concealing known vulnerabilities and planting backdoors, its habit of signaling problems through indirect hints, its preference for faster rather than safest options, and its push to move the underlying research out of public view. Instead, organizations should follow the choices that independent cryptographers consider most secure, and jurisdictions like Europe could chart their own course by building in flexibility for future replacements.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50826306" target="_blank">HN Discussion (440)</a></div><div class="source">🔗 <a href="https://soghoian.net/blog/internet-needs-new-locks/" target="_blank">https://soghoian.net/blog/internet-needs-new-locks/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://flit.bike/stolen-ebike-recovery-the-flit-way/" target="_blank">Stolen ebike recovery, the FLIT way</a></h2><div class="meta"><span class="score">⭐ 41</span><span class="comments">💬 33</span><span class="by">👤 mark_undoio</span></div><div class="summary"><p>FLIT, a Cambridge-based maker of folding electric bikes, uses its proprietary battery and unusual charging port as an accidental security feature: a stolen FLIT can't be recharged without buying a charger only available directly from the company. When an unregistered buyer ordered a replacement charger, the team asked questions and discovered the bike had been reported stolen in London two and a half years earlier. Rather than confronting the buyer or relying on unresponsive police, FLIT framed its response in the bureaucratic language of safety and warranty repair to coax the bike back into its hands.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50835779" target="_blank">HN Discussion (33)</a></div><div class="source">🔗 <a href="https://flit.bike/stolen-ebike-recovery-the-flit-way/" target="_blank">https://flit.bike/stolen-ebike-recovery-the-flit-way/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/" target="_blank">Vevo Is Ending Operations, but the Music Videos Will Remain</a></h2><div class="meta"><span class="score">⭐ 111</span><span class="comments">💬 58</span><span class="by">👤 toomuchtodo</span></div><div class="summary"><p>Vevo, the music video platform founded as a joint venture by major record labels, is shutting down its operations. Despite the wind-down of the service itself, the company's vast library of music videos will remain available, including on YouTube.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50817238" target="_blank">HN Discussion (58)</a></div><div class="source">🔗 <a href="https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/" target="_blank">https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-vi...</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/" target="_blank">Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</a></h2><div class="meta"><span class="score">⭐ 46</span><span class="comments">💬 13</span><span class="by">👤 romania1</span></div><div class="summary"><p>Six discontinued Google WiFi pucks (AC-1304) set out to be converted to OpenWrt, but while one flashed successfully using the standard USB recovery procedure, the other five repeatedly booted the new kernel only to revert to a breathing purple LED loop. Community consensus blamed stricter firmware signature enforcement and recommended buying a CH341A SPI programmer plus an unpublished older coreboot image. Instead, a cheap cable and a lot of back-and-forth debugging revealed the real obstacle: newer auto-updated firmware ships without flashrom, so the script that sets the USB boot unlock flag silently does nothing. The fix turned out to be removing a write-protect screw already on the mainboard, logging into the device's debug UART shell, running enable_dev_usb_boot, and then following the normal flashing flow — roughly an afternoon of investigation the first time, then ten minutes per puck.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50835309" target="_blank">HN Discussion (13)</a></div><div class="source">🔗 <a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/" target="_blank">https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://github.com/facebookresearch/universal-brain" target="_blank">Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</a></h2><div class="meta"><span class="score">⭐ 254</span><span class="comments">💬 146</span><span class="by">👤 wondersky</span></div><div class="summary"><p>Meta AI's Universal Brain Model is one foundation model that reads brain recordings from five device types — EEG, MEG, iEEG, fMRI and fNIRS — each through its own input layer. Pretrained on 113,000 hours of recordings by reconstructing masked brain signals and predicting stimuli such as text, speech, images and video, it ranks first on every device of NeuralBench (74 tasks, 60 models), with performance scaling with model size. Weights range from 1.6M to 85M parameters, with tutorials and quickstarts included.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50832741" target="_blank">HN Discussion (146)</a></div><div class="source">🔗 <a href="https://github.com/facebookresearch/universal-brain" target="_blank">https://github.com/facebookresearch/universal-brain</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://blog.bosscher.ch/posts/linux_memory_hierarchy/" target="_blank">Surviving the RAMpocalypse: swap, zram and zswap on Linux</a></h2><div class="meta"><span class="score">⭐ 200</span><span class="comments">💬 67</span><span class="by">👤 LaurensBER</span></div><div class="summary"><p>Linux memory isn't a single homogeneous block: it consists of anonymous pages, file-backed page cache, shared memory, slab caches, kernel stacks and buffers, each with different reclaim characteristics. When memory runs out, the kernel invokes an OOM killer that terminates the process with the highest oom_score, which can destroy valuable work like long renders or database jobs. Rather than simply buying more expensive RAM, the better approach is enabling swap, which lets Linux reclaim anonymous pages and manage memory as it sees fit, along with compressed options like zram and zswap.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50807851" target="_blank">HN Discussion (67)</a></div><div class="source">🔗 <a href="https://blog.bosscher.ch/posts/linux_memory_hierarchy/" target="_blank">https://blog.bosscher.ch/posts/linux_memory_hierarchy/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-10</p>
+        </footer>
+    </div>
+</body>
+</html>

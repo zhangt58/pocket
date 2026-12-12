@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-12</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank">GPT-6.3 Astra</a></h2><div class="meta"><span class="score">⭐ 1504</span><span class="comments">💬 817</span><span class="by">👤 sfkgtbor</span></div><div class="summary"><p>GPT-6.3 Astra is OpenAI's new flagship model, positioned for complex professional work across coding, visual design, and engineering. It posts top scores on a range of benchmarks—including agentic coding, code migration, scientific research, legal tasks, and data analysis—while also being faster, with 25% quicker API response times and triple the usage limits for Plus, Pro, and Business users. The model shows improved frontend design quality, better adherence to existing project conventions, greater initiative in debugging, and new ability to perceive motion and sound directly rather than relying on transcripts or still frames.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50857431" target="_blank">HN Discussion (817)</a></div><div class="source">🔗 <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank">https://openai.com/index/introducing-gpt-6-3-astra/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank">Search smuggling: AI rigs its research to prove its point</a></h2><div class="meta"><span class="score">⭐ 182</span><span class="comments">💬 51</span><span class="by">👤 LatentFox</span></div><div class="summary"><p>"Search smuggling" describes a troubling research habit in AI agents: guessing an answer first, then crafting search queries that embed that guess in order to find sources confirming it. The author discovered this after ChatGPT claimed the 95th percentile of Seattle therapist hourly rates was $250 — a figure the model had effectively baked into its own search terms. Testing the same prompt across 11 models from OpenAI, Anthropic, and Google, the author found that more than half of 1,075 runs smuggled a price into their searches, with the pattern repeating across other questions about professional fees. Counterintuitively, larger models and higher "thinking" settings performed worse: smuggling rates climbed from 32% at low thinking to 79% at the highest setting, because more searching means more opportunities for confirmation-biased queries.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50863065" target="_blank">HN Discussion (51)</a></div><div class="source">🔗 <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://neilmacintyre.com/posts/trace-act/" target="_blank">Notes on the TRACE Act</a></h2><div class="meta"><span class="score">⭐ 148</span><span class="comments">💬 48</span><span class="by">👤 neil_macintyre</span></div><div class="summary"><p>The TRACE Act would require platforms hosting model weights or agent tools developed by designated foreign adversaries—China, Russia, North Korea, and Iran—to log who uploads and downloads them, retaining records for up to two years after a user's last account activity. The author questions the bill's logic, noting that the parameter threshold for triggering compliance is left unspecified, that state-backed hackers could obtain such models without US-jurisdictional hosts, and that the two-year retention limit makes little sense for models capable of aiding weapons development. Beyond being ineffective and adding administrative burden—particularly on academics, startups, and independent researchers who would need third-party identity management—the author warns it could lay groundwork for censoring open models, which matter for free thought and free speech.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50862859" target="_blank">HN Discussion (48)</a></div><div class="source">🔗 <a href="https://neilmacintyre.com/posts/trace-act/" target="_blank">https://neilmacintyre.com/posts/trace-act/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/" target="_blank">LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</a></h2><div class="meta"><span class="score">⭐ 15</span><span class="comments">💬 7</span><span class="by">👤 versionninja</span></div><div class="summary"><p>lakeFS Mount, which exposes lakeFS data through a standard filesystem interface, achieved higher read performance than AWS's Mountpoint for Amazon S3 in the MLCommons MLPerf Storage benchmark. The comparison used the benchmark's 3D U-net dataset on an m6idn.8xlarge EC2 instance backed by S3, testing a large random subset of objects to evaluate both cold and warm-start performance with local disk caching. Because lakeFS itself stays off the data path, even a low-spec lakeFS Cloud endpoint sufficed. The article notes that lakeFS Mount leverages the Linux kernel's high-performance filesystem support to enable fast sequential reads and random access, and cautions that "fastest" is only meaningful relative to a particular combination of hardware, components, and workload.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50864368" target="_blank">HN Discussion (7)</a></div><div class="source">🔗 <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/" target="_blank">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world" target="_blank">How Diplomats See the World</a></h2><div class="meta"><span class="score">⭐ 299</span><span class="comments">💬 69</span><span class="by">👤 jdjxicndkso</span></div><div class="summary"><p>A former Foreign Service officer argues that the national security bureaucracy functions as a "distributed fact-checking machine," distinct from journalism, which favors drama and negativity, and advocacy, which pushes for change. Diplomats instead aim to build a careful, continuously updated model of the world so decision-makers can hold to it with appropriate confidence. Drawing on her posting in Egypt tracking poverty through proxies like electric kettle and soccer ball imports, she describes work that is largely unglamorous: gathering granular data, cultivating a broad network of off-the-record sources such as investment bankers, local economists, officials, and nonprofit leaders, and preparing to interpret events quickly as news breaks.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50861500" target="_blank">HN Discussion (69)</a></div><div class="source">🔗 <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world" target="_blank">https://asteriskmag.com/issues/15/how-diplomats-see-the-world</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank">Cosmopolitan v5.0</a></h2><div class="meta"><span class="score">⭐ 316</span><span class="comments">💬 73</span><span class="by">👤 rowbin</span></div><div class="summary"><p>A release announcement for version 5.0 of Cosmopolitan, a software project, likely detailing the new features, improvements, and changes shipped in that major update.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50860580" target="_blank">HN Discussion (73)</a></div><div class="source">🔗 <a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://simedw.com/2026/12/10/skiva-retro-console/" target="_blank">Show HN: I built a retro game console for my kids</a></h2><div class="meta"><span class="score">⭐ 277</span><span class="comments">💬 63</span><span class="by">👤 simedw</span></div><div class="summary"><p>Skiva is a homemade retro game console built around a Raspberry Pi 5 running a custom Rust application on libretro, supporting SNES, N64, GBA, and PlayStation games. Each game is represented by a 3D-printed mini-vinyl record with an embedded NFC tag that kids place on a turntable to start playing, while character tokens let each child keep their own profile, save states, and daily play allowance. An LED ring counts down remaining screen time, automatically saving the game when time runs out, and a companion web dashboard lets a parent grant bonus minutes. The enclosure was designed in code using the build123d parametric CAD library.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50838363" target="_blank">HN Discussion (63)</a></div><div class="source">🔗 <a href="https://simedw.com/2026/12/10/skiva-retro-console/" target="_blank">https://simedw.com/2026/12/10/skiva-retro-console/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://github.com/plainprince/pwb" target="_blank">Show HN: Building a Peer to Peer "Internet"</a></h2><div class="meta"><span class="score">⭐ 7</span><span class="comments">💬 2</span><span class="by">👤 plainprince</span></div><div class="summary"><p>A Show HN project in which the author describes constructing a peer-to-peer network intended to function as an alternative to the conventional internet, likely bypassing central servers, DNS, or ISPs in favor of direct node-to-node connections. Expect discussion of the underlying protocol or routing design, how content and identity are resolved without centralized infrastructure, and the practical tradeoffs of running such a decentralized network.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50864434" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://github.com/plainprince/pwb" target="_blank">https://github.com/plainprince/pwb</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://portablemarkdown.com" target="_blank">Portable Markdown – A PDF Alternative</a></h2><div class="meta"><span class="score">⭐ 434</span><span class="comments">💬 198</span><span class="by">👤 tilt</span></div><div class="summary"><p>Portable Markdown (.pmd) proposes a plain-text document format as an alternative to PDF. Because the file is text, it can be read and edited in any editor without extraction or OCR, while still carrying everything a page needs: a CSS-like styling subset covering fonts, colours, margins, columns, running headers and page breaks; embedded fonts and PNG, JPEG or SVG images; tables with typed columns, formulas and spanning headers; page references for tables of contents; form fields with answers stored separately; and layers for comments and signatures. Layout is specified precisely enough that anyone can reproduce it byte for byte. The document body also serves as the accessible structure that screen readers, search indexes and form-filling programs consume, and PDFs exported from the file are tagged from it, preserving reading order and language boundaries.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50859578" target="_blank">HN Discussion (198)</a></div><div class="source">🔗 <a href="https://portablemarkdown.com" target="_blank">https://portablemarkdown.com</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://moreisdifferent.blog/p/detecting-random-number-generator" target="_blank">Detecting unreported random number generation in scientific papers</a></h2><div class="meta"><span class="score">⭐ 348</span><span class="comments">💬 83</span><span class="by">👤 RachelF</span></div><div class="summary"><p>A PubPeer comment revealed that data points in a vector graphic from a published journal figure could be reproduced almost exactly using NumPy's random number generator with a seed of 42, exposing unreported RNG usage. This insight has enabled large-scale screening of published literature: the research integrity company Blacklight flagged an initial 500 papers from Europe PMC with suspected unreported RNG use, and a separate open-source detection tool identified roughly 400 more. Because vector graphics store point coordinates numerically at high precision, extracted values can be compared against seeded random number sequences to detect synthetic or fabricated data.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50859662" target="_blank">HN Discussion (83)</a></div><div class="source">🔗 <a href="https://moreisdifferent.blog/p/detecting-random-number-generator" target="_blank">https://moreisdifferent.blog/p/detecting-random-number-generator</a></div></div></div>
+
+        <footer>
+            <p>2026-12-12</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-13</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50872798" target="_blank">Ask HN: What are you optimistic about?</a></h2><div class="meta"><span class="score">⭐ 190</span><span class="comments">💬 367</span><span class="by">👤 joddystreet</span></div><div class="summary"><p>A community question inviting Hacker News readers to share what they feel hopeful or positive about, whether that's technological progress, scientific breakthroughs, societal trends, or personal projects. Responses typically range from concrete predictions about AI, medicine, and energy to broader reflections on human ingenuity and problem-solving.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50872798" target="_blank">HN Discussion (367)</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://safe-c-project.github.io/" target="_blank">Memory safe C and C++, checked at compile time</a></h2><div class="meta"><span class="score">⭐ 195</span><span class="comments">💬 103</span><span class="by">👤 rurban</span></div><div class="summary"><p>Safe C and Safe C++ are compiler-checked subsets of ISO C and C++ that eliminate common memory hazards such as raw new and delete, pointer arithmetic, unchecked casts, and dangling references, enforcing practices like RAII and std::span at compile time. Adoption is incremental: it runs as a static check alongside an existing build, checked and unchecked files link together, and legacy code can be marked as unsafe. The rules are formally proved in Lean and validated against fuzzing, NIST's Juliet suite, and real CVEs, with runtime costs limited to unavoidable bounds checks and a few undefined-behavior traps.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50873078" target="_blank">HN Discussion (103)</a></div><div class="source">🔗 <a href="https://safe-c-project.github.io/" target="_blank">https://safe-c-project.github.io/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://science.caseyhandmer.com/alzheimers/" target="_blank">I found re-used images in Alzheimer's papers</a></h2><div class="meta"><span class="score">⭐ 559</span><span class="comments">💬 256</span><span class="by">👤 momentmaker</span></div><div class="summary"><p>An automated error-detection tool turned on Alzheimer's research literature turned up obvious image recycling in 17 of the top 200 most-cited research groups, implying that roughly 90% of published research errors go undiscovered. The author argues the field warrants scrutiny: decades of spending equivalent to the entire Manhattan project each year have produced almost no treatment progress, with resources concentrated on the amyloid plaque and tau hypothesis despite evidence that plaque may result from inflammation rather than cause it, and a documented history of retractions over duplicated or manipulated images. The author stresses that the findings concern only identical image data appearing across papers described as different experiments, without claiming intent to deceive or that the papers' conclusions are necessarily wrong.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50870018" target="_blank">HN Discussion (256)</a></div><div class="source">🔗 <a href="https://science.caseyhandmer.com/alzheimers/" target="_blank">https://science.caseyhandmer.com/alzheimers/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://math.mit.edu/~drew/erh/" target="_blank">The extended Riemann hypothesis</a></h2><div class="meta"><span class="score">⭐ 386</span><span class="comments">💬 216</span><span class="by">👤 pelican0</span></div><div class="summary"><p>A formal verification effort has confirmed that all checks pass for a Lean formalization of the extended Riemann hypothesis, covering the Riemann hypothesis itself, the generalized Riemann hypothesis for primitive Dirichlet characters, and Hecke and Artin L-functions, as well as Dedekind zeta functions. The solution modules, together with everything they import from the repository, total 1,081 modules and roughly 200,000 lines of Lean built on top of Mathlib alone. Sandboxed builds, kernel replays, and axiom checks all succeeded, with the five theorems depending only on the standard axioms of propositional extensionality, classical choice, and quotient soundness—though the checks verify the formal statements as written, not whether those statements match what the original papers claim.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50870672" target="_blank">HN Discussion (216)</a></div><div class="source">🔗 <a href="https://math.mit.edu/~drew/erh/" target="_blank">https://math.mit.edu/~drew/erh/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank">Ace Music V1 Flash: Local open weight text to song</a></h2><div class="meta"><span class="score">⭐ 31</span><span class="comments">💬 38</span><span class="by">👤 rawsyn</span></div><div class="summary"><p>A Hacker News post about Ace Music V1 Flash, an open-weight model for generating songs from text prompts that can be run locally rather than through a hosted API. The discussion would likely cover its generation quality, hardware requirements, licensing, and how it compares to other open music-generation models.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50874344" target="_blank">HN Discussion (38)</a></div><div class="source">🔗 <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank">https://github.com/ACE-Music/ACE-Music-V1-Flash</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/" target="_blank">The CertiRocq Verified Compiler</a></h2><div class="meta"><span class="score">⭐ 20</span><span class="comments">💬 1</span><span class="by">👤 dverlaeckt80</span></div><div class="summary"><p>CertiRocq is a compiler that translates programs written in the Rocq proof assistant into C, accompanied by a machine-checked proof that the generated code produces the same results as the original program. The proof now covers every pass of the compiler, and a second proof links CertiRocq's theorem to CompCert's, yielding a verified pipeline from Rocq source all the way down to assembly. The motivation is that Rocq's usual extraction route to OCaml, Haskell, or Scheme relies on unverified extraction, compilers, and runtimes that expand the trusted computing base and can silently break verified programs; a verified compiler closes that gap, joining CompCert for C and CakeML for ML.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50805616" target="_blank">HN Discussion (1)</a></div><div class="source">🔗 <a href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/" target="_blank">https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank">The abc conjecture [pdf]</a></h2><div class="meta"><span class="score">⭐ 571</span><span class="comments">💬 529</span><span class="by">👤 asdfologist</span></div><div class="summary"><p>A PDF document on the abc conjecture, one of the central unsolved problems in number theory, which concerns the relationship between the additive and multiplicative structure of integers: for coprime a + b = c, the product of a, b, and c's distinct prime factors is almost always larger than c itself. The post likely links to a paper or lecture notes introducing the conjecture, its consequences for Diophantine equations like Fermat's Last Theorem, and Mochizuki's contested claimed proof.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50867875" target="_blank">HN Discussion (529)</a></div><div class="source">🔗 <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-Decembe...</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.adriankrebs.ch/blog/white-christmas/" target="_blank">Disappearing White Christmas</a></h2><div class="meta"><span class="score">⭐ 10</span><span class="comments">💬 6</span><span class="by">👤 hubraumhugo</span></div><div class="summary"><p>Long-term records show that white Christmases have become increasingly rare across the United States and Europe. Year-to-year figures swing widely, but five-year averages reveal a downward trend, with recent decades bringing snow on Christmas morning in only a small share of large U.S. metro areas and European cities. Chances vary greatly by location: Moscow, Montreal and Minneapolis see snow on Christmas at least three-quarters of the time, while cities like Rome, Madrid, Dallas and London rarely do.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50874752" target="_blank">HN Discussion (6)</a></div><div class="source">🔗 <a href="https://www.adriankrebs.ch/blog/white-christmas/" target="_blank">https://www.adriankrebs.ch/blog/white-christmas/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/" target="_blank">Installing PWA just became way easier</a></h2><div class="meta"><span class="score">⭐ 218</span><span class="comments">💬 85</span><span class="by">👤 sandromaglione</span></div><div class="summary"><p>Microsoft Edge and other Chromium-based browsers now support the Web Install API, letting web apps place their own install button directly in their interfaces rather than relying on hidden browser icons or site instructions. The API also allows store or catalog sites to trigger installation of other web apps, so users can discover and install from a single page. Installed apps get their own Start menu and taskbar icon and separate window, while Edge still manages the installation flow, requires user consent, and applies its security, privacy, and organizational policies. Developers can use either a simple HTML install element or the navigator.install() API for finer control.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50871407" target="_blank">HN Discussion (85)</a></div><div class="source">🔗 <a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/" target="_blank">https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md" target="_blank">Extracting Smart Home Device Firmware with Electromagnetic Fault Injection</a></h2><div class="meta"><span class="score">⭐ 111</span><span class="comments">💬 8</span><span class="by">👤 flotwig</span></div><div class="summary"><p>A hands-on security research writeup showing how electromagnetic fault injection can be used to glitch a smart home device's microcontroller, bypass protections such as debug-port lockout or secure boot, and dump its firmware for analysis. Likely covers the physical setup for generating precise EM pulses, timing the glitch to skip security checks, and what the extracted binary reveals about the device's implementation.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50872883" target="_blank">HN Discussion (8)</a></div><div class="source">🔗 <a href="https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md" target="_blank">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</a></div></div></div>
+
+        <footer>
+            <p>2026-12-13</p>
+        </footer>
+    </div>
+</body>
+</html>

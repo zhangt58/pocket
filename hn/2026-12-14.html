@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-14</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://vurt.org/articles/leaving-canonical/" target="_blank">I’m leaving Canonical and planning to support open source software in Namibia</a></h2><div class="meta"><span class="score">⭐ 503</span><span class="comments">💬 123</span><span class="by">👤 lumpa</span></div><div class="summary"><p>A departing leader reflects on more than five years at Canonical, where they joined as a director of engineering and head of documentation after two spirited interviews with CEO Mark Shuttleworth, who framed the role as setting an industry standard of excellence in documentation. During their tenure, the documentation team grew from four people in a 650-person company to 40 in a 1,650-person organisation, expanding faster than the company itself even as many other organisations cut documentation roles. They take particular pride in the globally diverse team they built, in embedding documentation values into Canonical's engineering culture, and in seeing engineers value and contribute to docs work. Moving forward, they plan to continue supporting open source software from Namibia.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50882876" target="_blank">HN Discussion (123)</a></div><div class="source">🔗 <a href="https://vurt.org/articles/leaving-canonical/" target="_blank">https://vurt.org/articles/leaving-canonical/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html" target="_blank">Advent of NT4</a></h2><div class="meta"><span class="score">⭐ 11</span><span class="comments">💬 2</span><span class="by">👤 PortableCode</span></div><div class="summary"><p>A retrocomputing enthusiast documents another year of tackling Advent of Code on vintage hardware, this time using Java 1.3.1 on Windows NT 4 running on a 1997 Pentium 133 with 64 MB of RAM. The post continues a tradition of annual retro themes, following earlier attempts in Rust, C on DOS, Java on OS/2 Warp, and Python on SuSE Linux. It covers the system setup, data transfer methods, development environment, and accessing the modern AoC website from NT 4, along with day-by-day notes on the puzzles and the quirks of the old software and hardware.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50888384" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html" target="_blank">https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://gravitylinux.org/blog/m4-release/" target="_blank">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></h2><div class="meta"><span class="score">⭐ 590</span><span class="comments">💬 272</span><span class="by">👤 ADevWithAnIdea</span></div><div class="summary"><p>Gravity Linux has released an alpha supporting all M4-class Macs and the MacBook Neo, adding Vulkan 1.4 and D3D12 support to its GPU driver, a new GUI installer, external monitor support over USB-C, an overhauled audio stack, and a choice of KDE, GNOME, or Sway desktops. The graphics work enables surprisingly capable gaming, with titles like Elden Ring running around 40-45fps at 1080p on an M4 Mac mini, achieved through translation layers including Wine, DXVK, vkd3d-proton, and FEX-Emu for x86-to-ARM64 conversion. Known limitations include a non-functional fingerprint reader, flaky 6GHz Wi-Fi and noisy webcam on the MacBook Neo, partial Thunderbolt 4 support, unreliable HDR, and higher power draw than macOS; untested devices are gated behind a developer mode flag. Reverse engineering of the M5 is complete, with alpha support for the M5 MacBook Air expected soon.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50880229" target="_blank">HN Discussion (272)</a></div><div class="source">🔗 <a href="https://gravitylinux.org/blog/m4-release/" target="_blank">https://gravitylinux.org/blog/m4-release/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://www.futilitycloset.com/2026/11/23/soddys-hexlet/" target="_blank">Soddy's Hexlet</a></h2><div class="meta"><span class="score">⭐ 18</span><span class="comments">💬 0</span><span class="by">👤 surprisetalk</span></div><div class="summary"><p>Soddy's hexlet is a geometric curiosity in which two spheres are enclosed by a third, and any new sphere added tangent to the first two and to the enclosing sphere always produces a closed necklace of exactly six. English radiochemist Frederick Soddy discovered the result in 1937, unaware that Japanese mathematicians had known it since at least 1822. He celebrated the finding with a poem in Nature describing the ring of six spheres and the conserved relationship between the curvatures of opposite pairs in the chain.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50852820" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://www.futilitycloset.com/2026/11/23/soddys-hexlet/" target="_blank">https://www.futilitycloset.com/2026/11/23/soddys-hexlet/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://philipotoole.com/loading-the-dice-in-sqlite/" target="_blank">Loading the Dice in SQLite</a></h2><div class="meta"><span class="score">⭐ 28</span><span class="comments">💬 0</span><span class="by">👤 otoolep</span></div><div class="summary"><p>rqlite, a fault-tolerant distributed database built on SQLite and Raft, uses statement-based replication, which breaks when SQL contains non-deterministic functions like `RANDOM()` or `RANDOMBLOB()` — each node would evaluate them independently and diverge. Previously rqlite solved this by having the receiving node parse the SQL and rewrite random calls into literal values, but that approach missed cases such as random values generated by column defaults, parameterized arguments, and `ORDER BY RANDOM()`. The new release instead replaces the functions that depend on randomness rather than trying to control SQLite's random source, so every node in a cluster now derives the same value for a given write. Combined with earlier clock pinning, this removes the need to rewrite non-deterministic statements at all.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50853562" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://philipotoole.com/loading-the-dice-in-sqlite/" target="_blank">https://philipotoole.com/loading-the-dice-in-sqlite/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50880426" target="_blank">Ask HN: What are you working on? (December 2026)</a></h2><div class="meta"><span class="score">⭐ 309</span><span class="comments">💬 1015</span><span class="by">👤 david927</span></div><div class="summary"><p>A recurring Ask HN thread inviting the community to share what they're currently building, whether side projects, startups, or open-source work. Participants typically post short descriptions of their projects and link to demos or repos, with others offering feedback and follow-up questions.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50880426" target="_blank">HN Discussion (1015)</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</a></h2><div class="meta"><span class="score">⭐ 6</span><span class="comments">💬 0</span><span class="by">👤 paulgdp</span></div><div class="summary"><p>A Hacker News discussion about Google's Antigravity CLI reportedly writing 287 GB of data in roughly 3.5 hours to accomplish a background task whose actual log output was only 25 MB. Commenters likely dig into why an agentic coding tool generates such extreme write amplification — repeated file reads, checkpointing, caching, or verbose telemetry — and what that means for disk wear, cost, and efficiency.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50888073" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank">https://github.com/google-antigravity/antigravity-cli/issues/1641</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://lasergrid.app/?from=rd-hn2" target="_blank">Show HN: A logic puzzle game where you guide lasers with mirrors and portals</a></h2><div class="meta"><span class="score">⭐ 124</span><span class="comments">💬 69</span><span class="by">👤 tommygamedev</span></div><div class="summary"><p>Laser Grid is a browser-based logic puzzle game in which players rotate mirrors and arrange pieces to guide laser beams to every crystal on the board. Levels are organized into chapters, with pieces such as splitters, one-sided mirrors, crystals, blocks, pipes and portals introduced progressively, alongside daily challenges, achievements and star ratings for solving puzzles in the fewest taps. Players can earn coins to buy visual skins in the shop, use hints or view solutions, and carry progress between devices with a save link.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50854572" target="_blank">HN Discussion (69)</a></div><div class="source">🔗 <a href="https://lasergrid.app/?from=rd-hn2" target="_blank">https://lasergrid.app/?from=rd-hn2</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth" target="_blank">The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth</a></h2><div class="meta"><span class="score">⭐ 381</span><span class="comments">💬 168</span><span class="by">👤 leephillips</span></div><div class="summary"><p>SØPHIA is an Android app that uses a phone's Wi-Fi and Bluetooth radios to scan for nearby wireless signals, functioning like a radar for any device that broadcasts. It classifies detected equipment, lets users build watchlists with visual or audio alerts, mute unwanted signals, and export findings as CSV or JSON for further analysis. Because modern police vehicles carry body cameras, dash cams, routers, laptops, and telematics that constantly announce themselves, the app can help identify unmarked patrol cars, though developers caution that a signal match is context rather than proof of ownership or purpose. Similar tools include the free, open-source RF Sentinel and Cop Spotter, which target body cams, Flock license-plate readers, AirTags, and drones.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50839932" target="_blank">HN Discussion (168)</a></div><div class="source">🔗 <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth" target="_blank">https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://github.com/slatedb/slatedb" target="_blank">Slatedb, Etcd in Rust</a></h2><div class="meta"><span class="score">⭐ 77</span><span class="comments">💬 15</span><span class="by">👤 jinqueeny</span></div><div class="summary"><p>A Hacker News post introducing Slatedb, a distributed key-value store written in Rust that aims to replicate etcd's functionality, likely using the Raft consensus algorithm for replicated, strongly consistent coordination and storage across a cluster.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50788156" target="_blank">HN Discussion (15)</a></div><div class="source">🔗 <a href="https://github.com/slatedb/slatedb" target="_blank">https://github.com/slatedb/slatedb</a></div></div></div>
+
+        <footer>
+            <p>2026-12-14</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-15</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank">Principles of Loop Engineering</a></h2><div class="meta"><span class="score">⭐ 22</span><span class="comments">💬 3</span><span class="by">👤 goatley</span></div><div class="summary"><p>Loop engineering designs feedback loops that let AI systems work autonomously, evaluate their own output, and correct course repeatedly. Success requires a clearly defined, measurable goal — favoring adaptability and meta-stability over strict correctness or settling into a local maximum — plus tolerance for regression, with the ability to test, control, and revert changes. Practical principles include applying backpressure by capping open PRs per loop, assigning one owner per output to avoid conflicting cycles, closing the loop with real feedback on shipped work, giving each loop a single measurable purpose, keeping the harness in the codebase so fixes compound, allowing loops to delete code, treating slow feedback as a source of instability, preventing loops from rewriting their own instructions, and always providing stop triggers and a manual kill switch.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50903585" target="_blank">HN Discussion (3)</a></div><div class="source">🔗 <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank">https://jonathannen.com/principles-of-loop-engineering/</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h2><div class="meta"><span class="score">⭐ 681</span><span class="comments">💬 305</span><span class="by">👤 bigwheels</span></div><div class="summary"><p>OpenAI's newly released GPT-6.3 Astra shows impressive capabilities for 2D and 3D animation and modeling, despite no longer having a dedicated video generation model like Sora. When prompted to create "the most AI-slop video you possibly can," the model generated a set of reference images using its image generation tool, then wrote a custom animation engine in C++ to assemble them into a 30-second video, complete with build scripts packaged in a zip file. Notably, the model's reasoning revealed that ChatGPT's memory feature had invisibly injected personal context from earlier conversations—including the author's "pelican riding a bicycle" image-generation benchmark—which the model then worked in as a deliberate Easter egg.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50899404" target="_blank">HN Discussion (305)</a></div><div class="source">🔗 <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://openai.com/index/meet-skydive/" target="_blank">Skydive</a></h2><div class="meta"><span class="score">⭐ 1470</span><span class="comments">💬 1246</span><span class="by">👤 amima</span></div><div class="summary"><p>Skydive is a new computer-use interface in the ChatGPT desktop app that lets users direct their computer by voice or text, watching it click, type, and navigate through apps in real time at speeds claimed to be over ten times faster than ChatGPT's existing computer use capabilities. Users can observe its progress, interrupt or redirect it mid-task, and switch between voice and text within a session, while Skydive communicates back through on-screen overlays, drawings, and annotations that can highlight where to click or teach interface features. The system is built on advances in speed, accuracy, and alignment from the GPT-6 model family.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50895017" target="_blank">HN Discussion (1246)</a></div><div class="source">🔗 <a href="https://openai.com/index/meet-skydive/" target="_blank">https://openai.com/index/meet-skydive/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank">DeepSeek-v4.1-Flash-1214</a></h2><div class="meta"><span class="score">⭐ 2209</span><span class="comments">💬 932</span><span class="by">👤 dares2573</span></div><div class="summary"><p>DeepSeek has released DeepSeek-V4.1-Flash-1214, a version of its V4.1 Flash model jointly trained on NVIDIA GPUs and Ascend 950DT hardware. It remains accessible through the web interface, mobile app, and API under the same `deepseek-flash` identifier. The update delivers benchmark gains across coding agents, terminal tasks, OSWorld, and research-level mathematics, while parallel tool calling cuts the number of waits for tool responses and shortens end-to-end task time. The model also strengthens autonomous computer use, letting agent frameworks such as DeepSeek Harness, Codex, Claude Code, and OpenCode operate a computer in the background to complete long-horizon tasks, plus improved ability to build complete projects from scratch, including 3D modeling and scene reconstruction. Related platform additions include developer-facing APIs for web search, deep search during reasoning, file parsing, link reading, and content safety, alongside standalone search, OCR, ASR, and TTS endpoints.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50889013" target="_blank">HN Discussion (932)</a></div><div class="source">🔗 <a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank">https://api-docs.deepseek.com/zh-cn/updates/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://sslboard.com/blog/p384-certificates-lets-encrypt.md/" target="_blank">How to get P-384 certificates from Let's Encrypt</a></h2><div class="meta"><span class="score">⭐ 165</span><span class="comments">💬 68</span><span class="by">👤 weddpros</span></div><div class="summary"><p>Let's Encrypt already issues ECDSA P-384 certificates, so switching only requires asking your ACME client for one, usually a single configuration line. Following Google's announcement that Chrome will stop trusting P-256 CA keys and Let's Encrypt's request that clients default to 384-bit certificates, several clients including Certbot, acme.sh, lego and instant-acme have already changed their defaults, while Caddy, Traefik, nginx's ACME module, uacme, Node's acme-client and cert-manager still need manual configuration, and Go's autocert, rustls-acme and Quarkus/WildFly can't do it at all. Notably, Let's Encrypt's own chain is unaffected by Chrome's rule since its intermediates and roots are already P-384; the only key left to change is the one generated on your own server.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50854178" target="_blank">HN Discussion (68)</a></div><div class="source">🔗 <a href="https://sslboard.com/blog/p384-certificates-lets-encrypt.md/" target="_blank">https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html" target="_blank">Qualcomm builds its next flagship phone chip like a laptop processor</a></h2><div class="meta"><span class="score">⭐ 76</span><span class="comments">💬 53</span><span class="by">👤 thunderbong</span></div><div class="summary"><p>Qualcomm's next flagship smartphone chipset is reportedly being designed with an architecture resembling laptop processors, a shift that raises questions about the tradeoffs involved. The move suggests a push toward desktop-class performance in mobile silicon, with potential implications for power efficiency, thermals, and battery life in future flagship phones.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50872804" target="_blank">HN Discussion (53)</a></div><div class="source">🔗 <a href="https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html" target="_blank">https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-pho...</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://rfd.shared.oxide.computer/rfd/0801" target="_blank">Technical Review at Oxide</a></h2><div class="meta"><span class="score">⭐ 399</span><span class="comments">💬 123</span><span class="by">👤 steveklabnik</span></div><div class="summary"><p>Oxide's engineering philosophy holds that review happens across a spectrum of formality, from early-stage idea discussion to schematic review to line-by-line code review, grounded in a belief in the primacy of artifacts — code, layouts, supply chains, and everything else that goes into delivering a product. Because the company's work spans widely differing artifacts, from proto boards to internal services to shipping software, no single review mechanism fits all of it; instead, this document offers goals and guidance rather than rigid process. Review is framed as an expression of responsibility to customers and to future maintainers, beginning with thorough self-review, and of teamwork, since it distributes cognitive load, spreads knowledge, improves approachability, and often enhances the reviewer's own work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50895419" target="_blank">HN Discussion (123)</a></div><div class="source">🔗 <a href="https://rfd.shared.oxide.computer/rfd/0801" target="_blank">https://rfd.shared.oxide.computer/rfd/0801</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://google.github.io/mecari/" target="_blank">Mecari – Japanese pronunciation and pitch accent predictor</a></h2><div class="meta"><span class="score">⭐ 53</span><span class="comments">💬 15</span><span class="by">👤 glebm</span></div><div class="summary"><p>Mecari is a tool for predicting Japanese pronunciation and pitch accent. Its output includes annotations for trivial kana, pauses, and semiotic spans such as numbers, dates, times, fractions, ratios, and currency, along with fine-grained alignment that matches furigana to individual kanji where possible (as in 東(とう)京(きょう) rather than 東京(とうきょう)). Certain equivalences are treated as trivial, such as あいうえお with ー, は with わ, へ with え, and を with お. Input characters are rewritten during normalization before a lattice is built. The system then constructs a joint tokenization and pronunciation lattice, plus a separate pitch accent lattice that models accent phrase boundaries and downstep via a trellis.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50865952" target="_blank">HN Discussion (15)</a></div><div class="source">🔗 <a href="https://google.github.io/mecari/" target="_blank">https://google.github.io/mecari/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://github.com/ds-kimi/keytremor" target="_blank">MacBooks can feel what you type: read keystrokes from the built-in motion sensor</a></h2><div class="meta"><span class="score">⭐ 357</span><span class="comments">💬 107</span><span class="by">👤 daRealDodo</span></div><div class="summary"><p>A security research finding showing that keystrokes typed on a MacBook can be recovered by reading data from the laptop's built-in motion/accelerometer sensor, which records tiny vibrations caused by each keypress. The post likely discusses the technique, its accuracy, and the implications for side-channel attacks and hardware-level privacy.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50896804" target="_blank">HN Discussion (107)</a></div><div class="source">🔗 <a href="https://github.com/ds-kimi/keytremor" target="_blank">https://github.com/ds-kimi/keytremor</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://taggart-tech.com/edge/" target="_blank">Kill Your Darlings: Your Network Edge Needs to Go</a></h2><div class="meta"><span class="score">⭐ 131</span><span class="comments">💬 58</span><span class="by">👤 renehsz</span></div><div class="summary"><p>Recent waves of IIS and ASP.NET vulnerabilities triggered a surge of incident response work, prompting reflection on how generative AI and automation have transformed the threat landscape. Attackers no longer operate like a lone thief but like relentless rain, exploiting any crack in an organization's defenses—though these automated attack frameworks are roughly equivalent to a first-year pentester, and existing detection tools can stop them if security controls are applied consistently everywhere. The author argues that security through obscurity is dead and that organizations must abandon sentimental attachment to legacy, unchangeable systems—especially traditional external network architecture—and instead identify and eliminate what he calls "risk centers": components that perpetually add risk even when they seem necessary.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50899866" target="_blank">HN Discussion (58)</a></div><div class="source">🔗 <a href="https://taggart-tech.com/edge/" target="_blank">https://taggart-tech.com/edge/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-15</p>
+        </footer>
+    </div>
+</body>
+</html>

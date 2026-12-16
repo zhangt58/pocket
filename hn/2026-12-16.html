@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-16</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/" target="_blank">10 years after "stop training radiologists", AI fails 81-93% of full CT reports</a></h2><div class="meta"><span class="score">⭐ 128</span><span class="comments">💬 79</span><span class="by">👤 mbekhit</span></div><div class="summary"><p>A radiologist who builds clinical AI tools created RadAIBench, an independent blinded benchmark testing frontier and medical AI models across 356 X-ray, CT and MRI scans alongside real radiologist dictations. The results reveal a sharp gap between narrow tasks and real reporting: models detect roughly 90% of limb X-ray fractures and score well on focused CT checklists, but when asked to write complete clinical reports for 70 paired chest and abdominal CTs, they produced at least one major clinically actionable error in 81–96% of cases, with missed findings outside the checklist, fabricated abnormalities and incorrect locations. Even the best-performing model achieved error-free reports in only about one in five cases. The findings suggest that autonomous CT reporting remains far from practical, despite headlines claiming AI matches or beats doctors on medical imaging.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50917761" target="_blank">HN Discussion (79)</a></div><div class="source">🔗 <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/" target="_blank">https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://cloud-lab-lovis.vercel.app" target="_blank">Volumetric clouds in WebGL 2, rendered in real time in the browser</a></h2><div class="meta"><span class="score">⭐ 71</span><span class="comments">💬 10</span><span class="by">👤 Ericuka</span></div><div class="summary"><p>An interactive browser-based demo renders volumetric clouds in real time using WebGL 2. Users can orbit and zoom the camera, reposition the sun, or launch a guided flight through the cloud field, with keyboard controls for movement, climbing, pausing, resetting, and switching between inspection modes. The scene can be exported as a PNG, and the underlying engine is available for download.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50917360" target="_blank">HN Discussion (10)</a></div><div class="source">🔗 <a href="https://cloud-lab-lovis.vercel.app" target="_blank">https://cloud-lab-lovis.vercel.app</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a></h2><div class="meta"><span class="score">⭐ 752</span><span class="comments">💬 201</span><span class="by">👤 zdw</span></div><div class="summary"><p>A video report on the TV review site Rtings finding firmware code inside televisions that references the company by name, suggesting manufacturers may have built detection into their sets to recognize Rtings' test equipment and switch into optimized picture modes. The discovery raises questions about how reviewers can trust image quality measurements when TVs might behave differently under test conditions than they do in a normal living room.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50912948" target="_blank">HN Discussion (201)</a></div><div class="source">🔗 <a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank">https://www.youtube.com/watch?v=1Lka-hNXP74</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://github.com/lostfnm/hotd0g" target="_blank">Researcher releases iOS zero-day after no response from Apple</a></h2><div class="meta"><span class="score">⭐ 2263</span><span class="comments">💬 1124</span><span class="by">👤 edent</span></div><div class="summary"><p>A security researcher has publicly disclosed an unpatched iOS vulnerability after reportedly getting no meaningful response from Apple's security team, raising questions about responsible disclosure timelines and how vendors handle reports they don't act on. The release leaves iPhone users exposed until an update ships and reignites debate over whether publishing unpatched flaws is justified when vendor communication breaks down.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50906571" target="_blank">HN Discussion (1124)</a></div><div class="source">🔗 <a href="https://github.com/lostfnm/hotd0g" target="_blank">https://github.com/lostfnm/hotd0g</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank">AI attack tools are making margin calls on tech debt</a></h2><div class="meta"><span class="score">⭐ 260</span><span class="comments">💬 183</span><span class="by">👤 notfried</span></div><div class="summary"><p>Easy-to-use AI attack platforms such as ARTEX, an autonomous penetration-testing tool released on GitHub and since forked into numerous copycat variants, are driving a surge in breaches by automating vulnerability discovery and exploitation. Rather than relying on zero-day exploits, these tools chain together low-level misconfigurations, unpatched systems, exposed credentials, and leaked API keys, often targeting neglected peripheral systems like partner portals, legacy services, and third-party integrations. Because they require little technical skill beyond connecting to permissive large language model providers, even small threat groups can now run large-scale intrusion campaigns, making long-ignored organizational tech debt the decisive vulnerability.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50914441" target="_blank">HN Discussion (183)</a></div><div class="source">🔗 <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-o...</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.ycombinator.com/companies/truevault" target="_blank">TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer</a></h2><div class="meta"><span class="score">⭐ 1</span><span class="comments">💬 0</span><span class="by">👤 jason_wang</span></div><div class="summary"><p>TrueVault builds software tools that help businesses comply with consumer data privacy laws, aiming to make getting and staying compliant simple, straightforward, and fully automated so that respecting user data privacy becomes the sensible default. The company is currently hiring for two roles: an Account Executive and a Customer Success Engineer.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50918333" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://www.ycombinator.com/companies/truevault" target="_blank">https://www.ycombinator.com/companies/truevault</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/" target="_blank">Pwned Rewind: Your Data Breach History in Review</a></h2><div class="meta"><span class="score">⭐ 18</span><span class="comments">💬 2</span><span class="by">👤 meysamazad</span></div><div class="summary"><p>Have I Been Pwned has launched Rewind, a visual timeline that plays back a user's personal data breach history much like a year-in-review recap. Accessible via a new button on the main HIBP search results page, it generates a shareable URL that reveals which breaches affected an email address without exposing the address itself. Technically, breach context is passed as partial hashes that are base64-encoded into the URL fragment, so the data never reaches the server; the static site, hosted on Cloudflare Pages, pulls the full breach list from the HIBP API and matches it client-side. Breaches marked as sensitive are filtered out of public results. The project is open source on GitHub, built with AI assistance, and welcomes issues and pull requests.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50917420" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/" target="_blank">https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in...</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://blog.comma.ai/openpilot1.0/" target="_blank">OpenPilot 1.0</a></h2><div class="meta"><span class="score">⭐ 919</span><span class="comments">💬 322</span><span class="by">👤 aghuang</span></div><div class="summary"><p>Openpilot 1.0 marks a decade after the original alpha, unifying steering, acceleration, and braking into a single end-to-end driving model trained on 10 million minutes of human driving footage rather than hand-coded rules. The system supports 335 cars across 26 brands, upgrading existing cruise control, and pairs with vision-based driver monitoring that now includes always-on sleep detection. Comma has released its research, datasets, and code publicly, and claims state-of-the-art results on NVIDIA's driving benchmark versus other open-source models. The project has drawn over 970 contributors and more than 420 million miles driven.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50909348" target="_blank">HN Discussion (322)</a></div><div class="source">🔗 <a href="https://blog.comma.ai/openpilot1.0/" target="_blank">https://blog.comma.ai/openpilot1.0/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://plus.maths.org/myths-maths-golden-ratio" target="_blank">Myths of Maths: The Golden Ratio</a></h2><div class="meta"><span class="score">⭐ 53</span><span class="comments">💬 15</span><span class="by">👤 vismit2000</span></div><div class="summary"><p>The golden ratio, first defined by Euclid as a way of dividing a line so that the whole-to-longer-piece ratio equals the longer-to-shorter-piece ratio, is often touted as the secret behind beauty in art, architecture, the Parthenon, the pyramids and the human body. In reality, such claims are unfounded: because the human body offers countless measurable ratios, most falling between 1 and 2, it is easy to find pairs that approximate 1.618 — or 1.6, 3/2, the square root of 2 and many other values — especially when measurements are loosely defined and adjustable. Since the golden ratio is irrational, it can never appear exactly in any measurement, and these apparent patterns are really examples of the brain's tendency to spot spurious correlations in enough data.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50873515" target="_blank">HN Discussion (15)</a></div><div class="source">🔗 <a href="https://plus.maths.org/myths-maths-golden-ratio" target="_blank">https://plus.maths.org/myths-maths-golden-ratio</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/" target="_blank">North Korea behind 83% of global crypto theft in 2026, report says</a></h2><div class="meta"><span class="score">⭐ 92</span><span class="comments">💬 44</span><span class="by">👤 nephihaha</span></div><div class="summary"><p>A new report claims that North Korea was responsible for roughly 83% of all cryptocurrency theft worldwide in 2026, underscoring the role of the isolated state's hacking operations in global digital asset crime. The report points to Binance as a major target and frames state-sponsored theft as a growing share of the global crypto economy.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50916849" target="_blank">HN Discussion (44)</a></div><div class="source">🔗 <a href="https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/" target="_blank">https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2...</a></div></div></div>
+
+        <footer>
+            <p>2026-12-16</p>
+        </footer>
+    </div>
+</body>
+</html>

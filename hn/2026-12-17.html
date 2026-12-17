@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-17</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50927980" target="_blank">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></h2><div class="meta"><span class="score">⭐ 1731</span><span class="comments">💬 669</span><span class="by">👤 slopinthebag</span></div><div class="summary"><p>Citing the Canadian Civil Liberties Association, this post argues that Bill C-22 lets the government secretly order any digital service — messaging apps, smart home devices, phones — to build in surveillance tools without judicial authorization, including forced tracking of users' locations, contacts, and app usage with data retained up to six months. It notes the bill was opposed by every opposition party in Canada's legislature, and that the same day the government advised citizens to keep cash and supplies on hand in case AI-driven cyberattacks take out critical infrastructure. In response, VPN provider Windscribe announced it will not comply and is leaving Canada.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50927980" target="_blank">HN Discussion (669)</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://annas-archive.gl/" target="_blank">The end of Anna's Archive</a></h2><div class="meta"><span class="score">⭐ 3368</span><span class="comments">💬 814</span><span class="by">👤 jarboot</span></div><div class="summary"><p>Anna's Archive has announced it is shutting down after being locked out of its servers in what appears to be an enforcement action. The volunteer team is unharmed, but without server access or the data, operations cannot continue. Much of the collection has already been backed up by volunteers and a small number of companies, and remaining savings will be directed toward long-term preservation of the material. Donations, which barely covered server costs, cannot be refunded, though existing memberships may be honored if the project ever resumes. The team asked that anyone hosting its code or data not use the Anna's Archive name, warning that any such effort is unofficial. It closed by thanking supporters for helping preserve humanity's legacy.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50924202" target="_blank">HN Discussion (814)</a></div><div class="source">🔗 <a href="https://annas-archive.gl/" target="_blank">https://annas-archive.gl/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50933107" target="_blank">Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></h2><div class="meta"><span class="score">⭐ 164</span><span class="comments">💬 74</span><span class="by">👤 busssard</span></div><div class="summary"><p>A user reports that asking a Claude model to research how to run local models on two Huawei Atlas 300i accelerators — 192 GB of VRAM, inquiring about Linux drivers, required hardware, and achievable speeds — got flagged as "Frontier AI" related and routed to Opus. The post raises the question of whether the model's safety guardrails misfire on legitimate hardware and local-inference topics.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50933107" target="_blank">HN Discussion (74)</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://www.ownyourphone.org/" target="_blank">Own Your Phone</a></h2><div class="meta"><span class="score">⭐ 1344</span><span class="comments">💬 357</span><span class="by">👤 todsacerdoti</span></div><div class="summary"><p>Own Your Phone is a campaign seeking international legal protections so consumers can freely install any software on devices they purchase. It argues that locked bootloaders and hardware attestation requirements from major manufacturers restrict user choice, fuel planned obsolescence and e-waste, block independent and European alternative operating systems, and increasingly lock people out of banking, government ID and payment services. The group is preparing a European Citizens' Initiative calling for binding EU legislation guaranteeing unconditional bootloader unlocking and software freedom, requiring one million verified signatures before legislation can be debated in the European Parliament.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50925154" target="_blank">HN Discussion (357)</a></div><div class="source">🔗 <a href="https://www.ownyourphone.org/" target="_blank">https://www.ownyourphone.org/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://community.wolfram.com/t/2027-is-prime-year/28811" target="_blank">2027 is prime year</a></h2><div class="meta"><span class="score">⭐ 137</span><span class="comments">💬 27</span><span class="by">👤 antononcube</span></div><div class="summary"><p>A Wolfram Community contribution explores the mathematical curiosities of 2027 as a prime year, presented as a downloadable desktop notebook with accompanying visualizations. The post touches on themes such as number theory, algebra, discrete mathematics, graphs and networks, and computational graphics. Related discussions cover other prime-related topics, including semiprimes with primitive roots, the Klauber triangle, Ulam and square-root spirals, sunflower seed spiral patterns, and efficient prime number generation.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50877720" target="_blank">HN Discussion (27)</a></div><div class="source">🔗 <a href="https://community.wolfram.com/t/2027-is-prime-year/28811" target="_blank">https://community.wolfram.com/t/2027-is-prime-year/28811</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://seclists.org/oss-sec/2026/q4/1214" target="_blank">Linux privilege escalation on every kernel from v4.20</a></h2><div class="meta"><span class="score">⭐ 465</span><span class="comments">💬 173</span><span class="by">👤 MarcScott</span></div><div class="summary"><p>CVE-2026-145930, dubbed "Dirty Wrap," is a flaw in Linux's kTLS module affecting every kernel from v4.20 through v7.4-rc6, letting an unprivileged user escalate to root by overwriting the page cache of a read-only file. The bug stems from an unchecked cursor in kTLS's record ring buffer: when a send() call's memory begins exactly where the previous entry ends, the kernel extends that entry and wraps the copy into the first slot, which may hold spliced page cache pages from a file the caller can only read. Attackers exploit this by rewriting the page cache of /bin/su to grant root to the next process that runs it, with confirmed success on six major distributions and potential container-to-host escapes. Fixes shipped in several stable branches; until then, administrators can block the module by blacklisting tls via modprobe configuration and unloading it.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50928210" target="_blank">HN Discussion (173)</a></div><div class="source">🔗 <a href="https://seclists.org/oss-sec/2026/q4/1214" target="_blank">https://seclists.org/oss-sec/2026/q4/1214</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://windscribe.com/blog/windscribe-is-leaving-canada/" target="_blank">Windscribe Is Leaving Canada</a></h2><div class="meta"><span class="score">⭐ 505</span><span class="comments">💬 94</span><span class="by">👤 sdko</span></div><div class="summary"><p>Windscribe is relocating its headquarters out of Canada after the government passed Bill C-22, the Lawful Access Act, which would legally compel VPN providers to store up to six months of user metadata while gagging them from disclosing it. The company, which has operated for nearly 11 years with a strict no-logs policy and has turned down 671 law enforcement data requests, argues that the new powers make it impossible to guarantee user privacy from home, despite testimony before Canadian senators and opposition from legal experts and major tech firms. The destination country hasn't been announced yet, but Windscribe says it has been vetted for legal protections that don't require VPN providers to retain logs. Users, the company says, should see no change in service or privacy commitments.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50926931" target="_blank">HN Discussion (94)</a></div><div class="source">🔗 <a href="https://windscribe.com/blog/windscribe-is-leaving-canada/" target="_blank">https://windscribe.com/blog/windscribe-is-leaving-canada/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://fontsinuse.com/uses/28760/neon-genesis-evangelion" target="_blank">Typography of Neon Genesis Evangelion (2019)</a></h2><div class="meta"><span class="score">⭐ 93</span><span class="comments">💬 14</span><span class="by">👤 Ariarule</span></div><div class="summary"><p>Neon Genesis Evangelion, Hideaki Anno's postapocalyptic mecha franchise about teenagers piloting giant biomachines against monsters called Angels, was among the first anime to establish a consistent typographic identity across its entire visual universe, from title cards to NERV's user interfaces. Rather than following the genre's convention of sans serifs or hand lettering, Anno chose a display serif, personally selecting the extra-bold weight of Matisse, Fontworks' Mincho-style family designed by Francis Chow. Created quickly with inexperienced colleagues, Matisse has a restrained, conservative skeletal construction that keeps the letterforms from competing with the animation, while extreme stroke contrast and rounded corners deliver visual punch with a hand-drawn, fin-de-siècle quality. The typeface became a cultural icon, appearing in the TV series' mechanically compressed opening titles and beyond.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50866380" target="_blank">HN Discussion (14)</a></div><div class="source">🔗 <a href="https://fontsinuse.com/uses/28760/neon-genesis-evangelion" target="_blank">https://fontsinuse.com/uses/28760/neon-genesis-evangelion</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.freebsd.org/releases/15.2R/relnotes/" target="_blank">FreeBSD 15.2</a></h2><div class="meta"><span class="score">⭐ 126</span><span class="comments">💬 40</span><span class="by">👤 kev009</span></div><div class="summary"><p>FreeBSD 15.2-RELEASE marks a new release on the 15-STABLE development branch, with release notes documenting the changes made since FreeBSD 15.1. The notes cover security advisories and errata notices issued since the previous release, along with updates across the userland, contributed and deprecated software, runtime libraries, cloud support, kernel changes including security fixes, device drivers, storage, the boot loader, networking, hardware and virtualization support, documentation, and the Ports Collection and package infrastructure. The release page also links to the announcement, signed checksums, upgrading instructions, hardware information, errata, readme, and release schedule.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50900902" target="_blank">HN Discussion (40)</a></div><div class="source">🔗 <a href="https://www.freebsd.org/releases/15.2R/relnotes/" target="_blank">https://www.freebsd.org/releases/15.2R/relnotes/</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x" target="_blank">PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'</a></h2><div class="meta"><span class="score">⭐ 210</span><span class="comments">💬 54</span><span class="by">👤 wondersky</span></div><div class="summary"><p>PgBouncer 1.26.2 is a security release patching ten vulnerabilities in the PostgreSQL connection pooler, most affecting versions since 1.6.0. The most serious flaws allow authentication bypass: when `auth_query` returns a NULL password, PgBouncer stored the literal string "md5" and accepted it as a valid password, letting unauthenticated attackers log in as roles with expired or missing passwords. Other fixes address incorrect HBA rule checks for replication connections, empty-password SCRAM logins, a race that let clients execute SQL with `auth_user` privileges, cross-pool packet leakage in transaction and statement pooling mode that enabled executing SQL as another user, use-after-free crashes when databases were killed, a stack buffer overflow from long SCRAM nonces, and denial-of-service via over-long clear-text passwords.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50928992" target="_blank">HN Discussion (54)</a></div><div class="source">🔗 <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x" target="_blank">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></div></div></div>
+
+        <footer>
+            <p>2026-12-17</p>
+        </footer>
+    </div>
+</body>
+</html>

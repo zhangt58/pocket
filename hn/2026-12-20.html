@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-20</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50975131" target="_blank">Show HN: A web browser for going down rabbit holes</a></h2><div class="meta"><span class="score">⭐ 78</span><span class="comments">💬 41</span><span class="by">👤 johndamaia</span></div><div class="summary"><p>A Show HN post introducing a custom web browser designed around aimless exploration, letting users wander from topic to topic through linked content rather than following a linear search-and-read path. The project likely emphasizes surfacing unexpected connections and related material to make deep, tangential research sessions easier.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50975131" target="_blank">HN Discussion (41)</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank">TypeScript's new Content Mapper API is a big deal</a></h2><div class="meta"><span class="score">⭐ 215</span><span class="comments">💬 53</span><span class="by">👤 colinmcd</span></div><div class="summary"><p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built into the compiler that lets developers import non-TypeScript files—such as `.sql`, `.toml`, `.vue`, `.css`, and `.graphql`—directly into `.ts` code with full type inference. Mappers run as external executables communicating over JSON-RPC on stdio, registered in `tsconfig.json`, so types update instantly on save without generating `.d.ts` files or running background watchers. This replaces a decade of ecosystem workarounds, including codegen daemons, wrapper compilers like `vue-tsc` and `svelte-check`, and rewriting non-JS formats as TypeScript DSLs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50974454" target="_blank">HN Discussion (53)</a></div><div class="source">🔗 <a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank">https://colinhacks.com/essays/typescript-content-mappers</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://www.dcaulfield.com/memorisation-chatgpt" target="_blank">We Still Need to Memorise</a></h2><div class="meta"><span class="score">⭐ 47</span><span class="comments">💬 16</span><span class="by">👤 cauliflower99</span></div><div class="summary"><p>Despite instant access to information through search engines and AI tools, memorisation remains essential because working memory always tries to draw on long-term memory first. Knowledge stored internally allows immediate problem-solving, and since knowledge forms an interconnected web, each new fact learned by an expert hooks onto many existing connections—making it more memorable and enabling faster learning and unexpected insights. Rote learning through tedious repetition is among the least effective approaches, whereas memorisation tied to genuine interest and prior understanding works far better.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50945257" target="_blank">HN Discussion (16)</a></div><div class="source">🔗 <a href="https://www.dcaulfield.com/memorisation-chatgpt" target="_blank">https://www.dcaulfield.com/memorisation-chatgpt</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50929628" target="_blank">The reconstructed Simula 1986 standard is now available</a></h2><div class="meta"><span class="score">⭐ 87</span><span class="comments">💬 5</span><span class="by">👤 Rochus</span></div><div class="summary"><p>A discussion about the recovery and publication of the Simula 1986 language standard, the specification for the pioneering object-oriented programming language that preceded C++ and influenced much of modern software design. The post likely covers how the standard was reconstructed from surviving documents and archives, and why Simula's concepts—classes, objects, inheritance—remain historically significant.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50929628" target="_blank">HN Discussion (5)</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://github.com/jordanful/supergif" target="_blank">Show HN: Supergif – Rethinking GIF compression 38 years later</a></h2><div class="meta"><span class="score">⭐ 53</span><span class="comments">💬 17</span><span class="by">👤 jordanf</span></div><div class="summary"><p>A Show HN post introducing Supergif, a project that revisits the GIF format—introduced in the late 1980s—to improve how animated GIFs are compressed, likely producing smaller files with better visual quality through modern encoding techniques such as smarter palette selection and frame optimization while staying within GIF compatibility.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50950997" target="_blank">HN Discussion (17)</a></div><div class="source">🔗 <a href="https://github.com/jordanful/supergif" target="_blank">https://github.com/jordanful/supergif</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=50968353" target="_blank">Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a></h2><div class="meta"><span class="score">⭐ 1527</span><span class="comments">💬 473</span><span class="by">👤 f6v</span></div><div class="summary"><p>A Hacker News submission reporting that Anthropic's Claude Opus 5.5 declines or balks at helping with code touching biology-adjacent domains, such as bioinformatics, genomics, or molecular biology tooling. The post likely invites other developers to share whether they've hit the same refusals and to discuss how safety guardrails are spilling over into legitimate scientific and research computing work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50968353" target="_blank">HN Discussion (473)</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://compute.cheap/models/deepseek-v4-1-flash" target="_blank">Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</a></h2><div class="meta"><span class="score">⭐ 448</span><span class="comments">💬 204</span><span class="by">👤 ethicsNotFound</span></div><div class="summary"><p>This page lists an uncensored, abliterated version of DeepSeek V4.1 Flash (the 1214 release), offered as a text-input model with a 1 million token context window and inference speeds of around 812 tokens per second. Heavy use of prompt caching drives the effective cost well below the listed input rate, making it the lowest-cost option among providers hosting the abliterated model. A comparison table ranks alternative hosts—such as Abliterator, Boundless, Nodecode, UncensuredAI and Silk Compute—by their effective per-million-token costs, with several offering older model revisions.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50972876" target="_blank">HN Discussion (204)</a></div><div class="source">🔗 <a href="https://compute.cheap/models/deepseek-v4-1-flash" target="_blank">https://compute.cheap/models/deepseek-v4-1-flash</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" target="_blank">The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</a></h2><div class="meta"><span class="score">⭐ 279</span><span class="comments">💬 229</span><span class="by">👤 aghuang</span></div><div class="summary"><p>A new proof establishes that for every elliptic curve defined over the rational numbers, the rank of the group of rational points equals the order of vanishing of the curve's L-function at s = 1. This settles the rank equality portion of the Birch and Swinnerton-Dyer Conjecture, one of the Clay Mathematics Institute's seven Millennium Prize Problems. The conjecture originated in 1958, when Birch and Swinnerton-Dyer used early computer experiments at Cambridge to detect a pattern: counting solutions to an elliptic curve's equation modulo various primes appeared to predict how many independent rational solutions the curve possessed. Elliptic curves, equations of the form y² = x³ + ax + b, have the geometric property that a line through two rational points meets the curve at a third rational point, giving the set of rational points a group structure. The stronger formula for the leading coefficient of the L-function remains a separate, unresolved refinement. The rank result has also been formalized in the Lean proof assistant.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50972208" target="_blank">HN Discussion (229)</a></div><div class="source">🔗 <a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" target="_blank">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://mightycamera.com/pro" target="_blank">Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></h2><div class="meta"><span class="score">⭐ 12</span><span class="comments">💬 3</span><span class="by">👤 asadm</span></div><div class="summary"><p>The Mighty Pro is a compact 33 × 36 mm camera board designed for indoor drones, obstacle avoidance, and robot wrists, combining a 1280 × 800 color global shutter sensor with a 54 × 42 direct time-of-flight LiDAR that measures true metric distance from under 5 cm to 9 m, even on textureless surfaces and in low light. A 6-axis IMU powers 60 Hz onboard 6DoF visual-inertial odometry, so synchronized color, raw depth, and pose streams can be output over USB, UART/MAVLink, or Wi-Fi, with hardware frame sync available for multi-camera arrays. Sparse LiDAR depth can be upscaled offline or host-side into dense metric depth maps at full 1280 × 800 resolution using relative depth models.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50939404" target="_blank">HN Discussion (3)</a></div><div class="source">🔗 <a href="https://mightycamera.com/pro" target="_blank">https://mightycamera.com/pro</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg" target="_blank">Cloudflare blocks users who try to avoid being fingerprinted</a></h2><div class="meta"><span class="score">⭐ 30</span><span class="comments">💬 8</span><span class="by">👤 ferfumarma</span></div><div class="summary"><p>Cloudflare has begun blocking visitors who attempt to prevent browser fingerprinting, the technique of identifying users by collecting details about their device, browser configuration, and other traits. Users employing anti-fingerprinting tools or privacy extensions encounter a "Security Check Failed" error page instead of reaching the site they requested. The move reflects an ongoing tension between privacy-focused browser defenses and services that rely on fingerprinting as a signal for detecting bots and abuse.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50975635" target="_blank">HN Discussion (8)</a></div><div class="source">🔗 <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg" target="_blank">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></div></div></div>
+
+        <footer>
+            <p>2026-12-20</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-22</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank">Claude won't finish an XSS audit on my own website without “Defense Access”</a></h2><div class="meta"><span class="score">⭐ 780</span><span class="comments">💬 208</span><span class="by">👤 hoodied</span></div><div class="summary"><p>A forum post in an AI safety and policy discussion complains that Claude refused to complete a cross-site scripting security audit of the author's own website, citing what the user describes as "Defense Access" restrictions. The author, frustrated by the refusal, shared screenshots of the exchange as evidence that the model blocks legitimate security testing on properties the user controls. The post generated no comments and highlights ongoing debate over how overly broad safety guardrails can hinder routine, authorized security work.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51002442" target="_blank">HN Discussion (208)</a></div><div class="source">🔗 <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank">"I can't give you that tokenizer"</a></h2><div class="meta"><span class="score">⭐ 2257</span><span class="comments">💬 646</span><span class="by">👤 ubutler</span></div><div class="summary"><p>A conversation transcript shows Claude refusing to continue writing a byte-level BPE tokenizer in pure Python after a safety classifier interrupted its response mid-generation. The model acknowledges that no file was created, suggests the block may have been a false positive, and notes that user feedback via the thumbs-down button goes to Anthropic. It offers to help instead if the user meant a different kind of "tokenizer," such as a lexer for source code or a parser for a query or config language.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50999227" target="_blank">HN Discussion (646)</a></div><div class="source">🔗 <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51004044" target="_blank">Ask HN: Any way we could have an additional, non-AI frontpage?</a></h2><div class="meta"><span class="score">⭐ 328</span><span class="comments">💬 136</span><span class="by">👤 pif</span></div><div class="summary"><p>A Hacker News discussion asking whether the site could add a second frontpage that filters out or de-emphasizes AI-related content, reflecting community frustration with the volume of AI submissions and posts crowding the main page.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51004044" target="_blank">HN Discussion (136)</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank">DeepSeek prices may be causing Anthropic to influence government regulations</a></h2><div class="meta"><span class="score">⭐ 768</span><span class="comments">💬 344</span><span class="by">👤 0xbadcafebee</span></div><div class="summary"><p>DeepSeek's open models deliver performance comparable to Anthropic's Claude Sonnet 5.5 at dramatically lower cost—roughly 3.5x cheaper through subscription plans and 30 to 50x cheaper via third-party API providers like Fireworks, Together, and Cloudflare. DeepSeek models already account for three of the five most-used models on OpenRouter, suggesting most everyday work like coding CRUD apps doesn't require the most expensive frontier models. Anthropic's models are also about 6x more expensive per task than comparable OpenAI offerings. Because the author believes Anthropic cannot realistically cut prices to compete, the piece argues the company is instead pursuing regulatory capture—using lobbying efforts and safety-framed policy proposals to restrict competitors and entrench its market position.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51000839" target="_blank">HN Discussion (344)</a></div><div class="source">🔗 <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51002896" target="_blank">Ask HN: Where did you move to from Claude Code</a></h2><div class="meta"><span class="score">⭐ 460</span><span class="comments">💬 228</span><span class="by">👤 fnoef</span></div><div class="summary"><p>A Hacker News discussion soliciting firsthand accounts of which AI coding tools developers switched to after using Anthropic's Claude Code, and why. Responses likely cover alternatives such as Cursor, Aider, OpenAI's Codex CLI, Gemini CLI, and other agentic coding assistants, along with reasons for leaving — pricing, rate limits, model quality, or workflow fit.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51002896" target="_blank">HN Discussion (228)</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank">Kimi K3.2 Flash</a></h2><div class="meta"><span class="score">⭐ 668</span><span class="comments">💬 129</span><span class="by">👤 tocariimaa</span></div><div class="summary"><p>Kimi K3.2 Flash appears to be the name of an AI model, though the page provided no substantive content beyond a browser requirement notice. No details about its capabilities, features, or release were available.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51000756" target="_blank">HN Discussion (129)</a></div><div class="source">🔗 <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank">https://www.kimi.ai/blog/kimi-k3-2-flash</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51002983" target="_blank">I'm canceling my Anthropic Max subscription</a></h2><div class="meta"><span class="score">⭐ 481</span><span class="comments">💬 126</span><span class="by">👤 Can_K</span></div><div class="summary"><p>A subscriber explains their decision to drop Anthropic's Max tier, likely citing reasons such as tightening usage limits, perceived declines in Claude's output quality, or poor value relative to cheaper alternatives. The post is expected to spark discussion about AI subscription pricing, rate limits, and how heavy users weigh cost against reliability.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51002983" target="_blank">HN Discussion (126)</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank">Opus 5.6 and Sonnet 5.6</a></h2><div class="meta"><span class="score">⭐ 1199</span><span class="comments">💬 1297</span><span class="by">👤 _hmj</span></div><div class="summary"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, two models with substantially improved intelligence for coding, analysis, and design. Opus 5.6 is more conscientious and self-checking, with notable gains in vision and spatial awareness that make it better at building simulations, front-end web work, reading dense charts, and generating 3D models and images, while Sonnet 5.6 offers clearer responses and greater dependability on high-volume work, serving as the new default on the Free plan. Both models ship with deliberately conservative safeguards covering biology, cybersecurity, certain AI research areas, and cryptography—often redirecting risky requests to earlier models—alongside updated behavioral audits and a revised version of Claude's constitution.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50995718" target="_blank">HN Discussion (1297)</a></div><div class="source">🔗 <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a></h2><div class="meta"><span class="score">⭐ 509</span><span class="comments">💬 79</span><span class="by">👤 acossta</span></div><div class="summary"><p>Anthropic has released Claude Sonnet 5.6 and Opus 5.6, priced the same as their predecessors but with significant capability gains, alongside doubled usage limits for subscribers. The launch is overshadowed by new restrictions blocking the models from assisting with LLM pretraining research, motivated by concerns that models could discover "compute multipliers" that accelerate AI development and spread dangerous capabilities. Critics see this as Anthropic pulling up the ladder behind itself, and a backlash has spawned the source-available MITNC-1.0 ("MIT + NO CLAUDE") license, already appearing in thousands of repositories. In hands-on testing, the models handled an ambitious prompt to turn San Francisco airport into a stomping mech animation, taking the instruction about credible physics seriously enough to add a center-of-mass visualization mode.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50999634" target="_blank">HN Discussion (79)</a></div><div class="source">🔗 <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.virtu.is/p/simulated-violin" target="_blank">Simulated Violin</a></h2><div class="meta"><span class="score">⭐ 34</span><span class="comments">💬 6</span><span class="by">👤 chaosprint</span></div><div class="summary"><p>A developer built a fully playable, physically simulated violin, modeling the strings, bridge, body, bow, and fingers from published measurements and friction laws rather than using machine learning, recorded samples, or signal processing. The strings, bridge, and body are solved together as a single mass-damping-stiffness system, with resonances and forces computed exactly at 96,000 steps per second and player movements tracked at 3,000 per second, so plucked strings ring at their computed frequencies and decay at their computed rates. The approach also allows unusual techniques, prepared violin, and poor playing, which sampling and neural models couldn't capture — though the author stresses that the modeling process was the real work and encourages supporting live musicians.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50988579" target="_blank">HN Discussion (6)</a></div><div class="source">🔗 <a href="https://www.virtu.is/p/simulated-violin" target="_blank">https://www.virtu.is/p/simulated-violin</a></div></div></div>
+
+        <footer>
+            <p>2026-12-22</p>
+        </footer>
+    </div>
+</body>
+</html>

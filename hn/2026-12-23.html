@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-23</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51019938" target="_blank">Tell HN: Claude Is Stopping My Everything</a></h2><div class="meta"><span class="score">⭐ 389</span><span class="comments">💬 148</span><span class="by">👤 cik</span></div><div class="summary"><p>A Hacker News "Tell HN" post in which a user reports that Anthropic's Claude is repeatedly interrupting or halting their work, likely describing issues such as mid-task cutoffs, refusals, or usage limits disrupting their workflow. It invites others to share whether they're experiencing similar interruptions.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51019938" target="_blank">HN Discussion (148)</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank">Moonshot Kimi 3.2 Flash</a></h2><div class="meta"><span class="score">⭐ 210</span><span class="comments">💬 52</span><span class="by">👤 ma2kx</span></div><div class="summary"><p>Kimi K3.2 Flash is a model from Moonshot AI available through the Kimi API platform, documented alongside related offerings such as Kimi K3.1 Pro and Kimi K3. The platform's guides cover its capabilities, including thinking and reasoning-effort modes, multi-turn chat, streaming, JSON and partial output modes, vision input, context caching, tool calls, and web search.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51019176" target="_blank">HN Discussion (52)</a></div><div class="source">🔗 <a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank">https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51008888" target="_blank">Tell HN: Upvote interesting stories on /newest</a></h2><div class="meta"><span class="score">⭐ 903</span><span class="comments">💬 103</span><span class="by">👤 surprisetalk</span></div><div class="summary"><p>A call to action asking Hacker News users to upvote quality submissions they find on the /newest page, where posts are otherwise buried quickly and hard for good stories to gain visibility. It's a community-driven plea to help surface worthwhile content that might otherwise be missed.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51008888" target="_blank">HN Discussion (103)</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8" target="_blank">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></h2><div class="meta"><span class="score">⭐ 222</span><span class="comments">💬 19</span><span class="by">👤 BOOSTERHIDROGEN</span></div><div class="summary"><p>A release announcement for UTM 5, the open-source virtualization app for macOS and iOS, highlighting new support for virtual machine snapshots and disposable VMs that can be discarded after use. The features build on UTM's use of Apple's Virtualization framework for running Linux and other guests with near-native performance.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51018472" target="_blank">HN Discussion (19)</a></div><div class="source">🔗 <a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8" target="_blank">https://github.com/utmapp/UTM/releases/tag/v5.0.8</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51020354" target="_blank">Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</a></h2><div class="meta"><span class="score">⭐ 130</span><span class="comments">💬 79</span><span class="by">👤 fouc</span></div><div class="summary"><p>A Hacker News discussion asking whether efforts to make AI safe through guardrails, alignment, and content restrictions could backfire and produce a dystopian outcome. The question probes whether heavy-handed safety measures might instead concentrate control, stifle open development, and entrench censorship or surveillance rather than protect people.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51020354" target="_blank">HN Discussion (79)</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.filfre.net/2026/12/baldurs-gate-ii/" target="_blank">Baldur's Gate II</a></h2><div class="meta"><span class="score">⭐ 118</span><span class="comments">💬 55</span><span class="by">👤 doppp</span></div><div class="summary"><p>Baldur's Gate II is remembered as one of the most ambitious single-player CRPGs ever attempted, built in under eighteen months by a team that grew restive under relentless scope expansion. Lead designer James Ohlen pushed for "more" at every turn—more quests, towns, monsters, spells, romances, and player freedom—reviewing nearly all of it himself and functioning as the project's de facto dictator, a management approach no one recommends for a sixty-person team. The resulting development cycle was brutal crunch, and the game was ultimately saved from catastrophe by an internal revolt among the staff and pressure from a publisher that desperately needed a hit.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51019482" target="_blank">HN Discussion (55)</a></div><div class="source">🔗 <a href="https://www.filfre.net/2026/12/baldurs-gate-ii/" target="_blank">https://www.filfre.net/2026/12/baldurs-gate-ii/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/" target="_blank">The PhD System in Mathematics</a></h2><div class="meta"><span class="score">⭐ 46</span><span class="comments">💬 15</span><span class="by">👤 mathgenius</span></div><div class="summary"><p>The traditional PhD system in pure mathematics is widely seen as needing serious rethinking, and one proposed alternative is a "lab" model: a single supervisor taking on several PhD students and post-docs who work together collaboratively rather than in isolation. Applicants to such a group are sought for their interest in the Langlands Program, in teaching and communicating difficult mathematics, in large-scale collaboration, and in responsible use of AI in mathematics. Rather than committing to specific conjectures that may be solved before the work even begins, the aim is to cultivate the transferable skills that employers in industry, academia and government actually value: frontier expertise, persistence through hard abstract problems, clear explanation of technical work, and clear, deep thinking.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51020661" target="_blank">HN Discussion (15)</a></div><div class="source">🔗 <a href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/" target="_blank">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://tech.marksblogg.com/ms-buildings-2026-11.html" target="_blank">Microsoft's 1.4B Buildings</a></h2><div class="meta"><span class="score">⭐ 81</span><span class="comments">💬 13</span><span class="by">👤 marklit</span></div><div class="summary"><p>Microsoft's GlobalMLBuildingFootprints dataset uses machine learning applied to satellite and aerial imagery from providers like Maxar, Airbus, Vexcel and IGN France to map building footprints and heights worldwide, covering roughly 1.4 billion structures. The project addresses a significant global data gap: OpenStreetMap contains only about 660 million of an estimated 2.75 billion buildings, and even blended efforts like Overture Maps fall short by around 250 million. Official government sources are similarly incomplete, with responsibilities often fragmented across thousands of local authorities or dependent on aging emergency-address mapping programs. The author examines Microsoft's most recent release of the dataset, analyzing it with DuckDB and its H3, Lindel, JSON, Parquet and Spatial extensions.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51019777" target="_blank">HN Discussion (13)</a></div><div class="source">🔗 <a href="https://tech.marksblogg.com/ms-buildings-2026-11.html" target="_blank">https://tech.marksblogg.com/ms-buildings-2026-11.html</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html" target="_blank">Are We Starting to Talk Like Chatbots?</a></h2><div class="meta"><span class="score">⭐ 22</span><span class="comments">💬 16</span><span class="by">👤 gumby</span></div><div class="summary"><p>The article explores whether artificial intelligence is reshaping the way people speak and write, as chatbot-influenced phrasing and structures increasingly creep into everyday human communication.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51021197" target="_blank">HN Discussion (16)</a></div><div class="source">🔗 <a href="https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html" target="_blank">https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank">Verified ZDR</a></h2><div class="meta"><span class="score">⭐ 493</span><span class="comments">💬 216</span><span class="by">👤 Seattle3503</span></div><div class="summary"><p>OpenRouter has introduced Verified ZDR, a stricter tier of Zero Data Retention that routes requests only to providers meeting elevated standards, available across 127 models at launch. Rather than relying solely on contractual promises, the program requires providers to undergo quarterly independent audits by approved security firms testing against a single shared ZDR definition, or alternatively pass Stripe's vendor security assessment, which suits major cloud platforms and first-party labs that don't expose their serving code. Modal is the first audited provider. The ZDR definition itself prohibits writing prompts, completions, files, and tool inputs and outputs to persistent storage, logs, traces, or crash dumps, limits caching to what's needed to serve a request, and bars any use for training, evaluation, or human review.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51012951" target="_blank">HN Discussion (216)</a></div><div class="source">🔗 <a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank">https://openrouter.ai/blog/announcements/verified-zdr/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-23</p>
+        </footer>
+    </div>
+</body>
+</html>

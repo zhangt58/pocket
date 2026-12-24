@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-24</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank">Jensen Huang says Nvidia will now be a frontier AI model company</a></h2><div class="meta"><span class="score">⭐ 51</span><span class="comments">💬 27</span><span class="by">👤 theanonymousone</span></div><div class="summary"><p>Nvidia CEO Jensen Huang declared the chipmaker will become a frontier AI model company, pointing to five open-model lines spanning language (Nemotron), physical AI (Cosmos), humanoid robotics (Groot), autonomous driving (Alpamayo) and biology (BioNeMo). He claims Nvidia defines the frontier in every field except language, where models from OpenAI, Anthropic, Google and xAI will stay ahead — so Nemotron-4 aims to be "close" enough for partners like Mistral, Perplexity and Cognition to fine-tune into something better, letting enterprises from Walmart to Ford build their own intelligence capabilities. Huang also argued most corporate cybersecurity should rely on swarms of free open models, and outlined a security overhaul including a board-reporting compliance officer, a new intelligence-community team for chip tracking, and a shift toward retaining ownership of its technology across the supply chain rather than selling it outright.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51036170" target="_blank">HN Discussion (27)</a></div><div class="source">🔗 <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></h2><div class="meta"><span class="score">⭐ 425</span><span class="comments">💬 199</span><span class="by">👤 thrtythreeforty</span></div><div class="summary"><p>Neutrino-2 is a 26.4-billion-parameter looped reasoning model, based on Thinking Machines Lab's Inkling-2-Mini, compressed 11× to just 4.8 GB while retaining 98.8% of the official release's accuracy across nine reasoning, math, coding, and tool-use benchmarks. It ties or beats the full-precision model on several benchmarks, completes all 11,689 evaluation prompts without repetition loops, and claims the highest intelligence density of any open model at 16.8 points per GB, outperforming open models up to 142× its size. Because looped architectures are especially hard to compress—errors in the repeated core compound across long reasoning chains—Neutrino-2 preserves the full loop rather than falling back to mixed 4-bit and 8-bit formats. It sustains over 100 tokens per second on a fanless 16 GB MacBook Air, 17 tokens per second on CPU alone, 2,073 tokens per second on a single H100, and fits its full 131K-token context in 6.3 GB of RAM using the new Fermion-KV cache compression.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51033885" target="_blank">HN Discussion (199)</a></div><div class="source">🔗 <a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank">https://www.fermionresearch.com/research/neutrino-2/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://mackgrenfell.com/berlin-wall" target="_blank">Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</a></h2><div class="meta"><span class="score">⭐ 23</span><span class="comments">💬 10</span><span class="by">👤 mektrik</span></div><div class="summary"><p>A 3D reconstruction recreates 5.3 kilometers of the Berlin Wall along its western side, based on photographs taken by two photographers in June 1984. The project restores the graffiti and writing to their original positions on the wall, preserving a snapshot of the barrier's surface as it appeared during the Cold War.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51035998" target="_blank">HN Discussion (10)</a></div><div class="source">🔗 <a href="https://mackgrenfell.com/berlin-wall" target="_blank">https://mackgrenfell.com/berlin-wall</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942" target="_blank">Samsung moves SmartThings API access behind paywall</a></h2><div class="meta"><span class="score">⭐ 86</span><span class="comments">💬 24</span><span class="by">👤 mnkypete</span></div><div class="summary"><p>Samsung is replacing the SmartThings integration in Home Assistant with a new version that requires a paid SmartThings API Developer Plan, effectively putting previously free API access behind a paywall. Individual users must subscribe to the Developer Plan, generate a 24-hour personal access token, then remove and re-add the integration after updating Home Assistant; existing automations and device IDs will carry over. The old integration stops working after a mid-December cutoff, leaving only a two-week transition window. Notable limitations include restricted country availability at launch and a monthly API call cap of 100,000 calls per account with up to 10 OAuth apps, which users are advised to monitor to avoid losing functionality.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51034783" target="_blank">HN Discussion (24)</a></div><div class="source">🔗 <a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942" target="_blank">https://community.smartthings.com/t/changes-to-the-smartthings-integration-fo...</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://eieio.games/shellvetica/" target="_blank">Shellvetica</a></h2><div class="meta"><span class="score">⭐ 1169</span><span class="comments">💬 155</span><span class="by">👤 samwho</span></div><div class="summary"><p>Shellvetica is a novelty "operating system" distributed entirely as a TrueType font file, which renders a Unix-like command-line environment when typed into a text editor. It supports basic data processing commands such as cut and grep, text editing with ed, and Unix-style file and directory permission conventions. Users type a dollar sign followed by a command and use a space plus backslash instead of the enter key, though very long sessions may exceed a text editor's memory limits. Some features may not function on non-Unix systems like Windows.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51025885" target="_blank">HN Discussion (155)</a></div><div class="source">🔗 <a href="https://eieio.games/shellvetica/" target="_blank">https://eieio.games/shellvetica/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/" target="_blank">New technology can diagnose four deadly diseases in an hour with little blood</a></h2><div class="meta"><span class="score">⭐ 33</span><span class="comments">💬 21</span><span class="by">👤 giuliomagnifico</span></div><div class="summary"><p>Researchers have developed a new diagnostic platform that can detect colorectal cancer, glioblastoma, pancreatic cancer, and Alzheimer's disease within an hour using only a small blood sample. The technology utilizes tiny, dual-sided particles that bind to disease-specific proteins on exosomes in the blood. By analyzing the erratic movement of these fluorescent particles under a microscope with a proprietary computer program, the platform achieves 90 to 99 percent accuracy in a fast and low-cost manner.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51035653" target="_blank">HN Discussion (21)</a></div><div class="source">🔗 <a href="https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/" target="_blank">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-di...</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank">We are entering the software singularity</a></h2><div class="meta"><span class="score">⭐ 755</span><span class="comments">💬 1083</span><span class="by">👤 carnevalem</span></div><div class="summary"><p>Software development has passed through distinct eras of abstraction—machine code and assembly, then high-level languages, and now prompting AI models—each reducing the "friction" between a person's intent and a working program by roughly an order of magnitude. High-level languages made programming accessible beyond specialists, expanding both the number of people who could build software and the range of problems worth solving. Prompting now appears to be dropping that friction again: models can complete tasks that once took skilled humans tens of hours, and AI-generated code now accounts for the overwhelming majority of new code at companies like Anthropic and Google, with some developers reporting they haven't written a line by hand in over a year.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50999769" target="_blank">HN Discussion (1083)</a></div><div class="source">🔗 <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank">https://borischerny.com/ai/2026/12/21/software-singularity.html</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank">New Inkling Interaction Model</a></h2><div class="meta"><span class="score">⭐ 104</span><span class="comments">💬 17</span><span class="by">👤 maxall4</span></div><div class="summary"><p>Thinking Machines has released Inkling Interaction, an interaction model designed to make real-time collaboration a native capability of the model rather than external scaffolding. Two principles drive it: intelligence in the interaction itself, meaning the always-on model follows what users see, say, and do so it can anticipate, interject, or stay quiet as appropriate; and parallel output, where the model forks separate streams for agentic tasks like searching or building and merges results back into the main conversation without losing presence. The approach relies on time-aligned micro-turns and a fast interaction model paired with a backend reasoning model for harder tasks, with improvements made to pretraining and post-training. Demo scenarios include a real-time math tutor, a clinical assistant that takes notes without interrupting, and simultaneous multi-tasking. Developers can join a waitlist for the Interaction API.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51011477" target="_blank">HN Discussion (17)</a></div><div class="source">🔗 <a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank">https://thinkingmachines.ai/news/inkling-interaction/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.fastcompany.com/91648185/palmpilot-apps" target="_blank">The PalmPilot was a software wonderland–no app store required</a></h2><div class="meta"><span class="score">⭐ 176</span><span class="comments">💬 114</span><span class="by">👤 rbanffy</span></div><div class="summary"><p>The PalmPilot, the pioneering handheld device of the late 1990s, offered users a rich ecosystem of third-party software long before the concept of an official app store existed. Programs were typically downloaded from the web, shared among users, or installed via cradle and cable, giving owners a highly customizable experience.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51010247" target="_blank">HN Discussion (114)</a></div><div class="source">🔗 <a href="https://www.fastcompany.com/91648185/palmpilot-apps" target="_blank">https://www.fastcompany.com/91648185/palmpilot-apps</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://devin.ai/blog/neon-vs-opus" target="_blank">Neon vs. Opus: we measured what benchmarks can't tell you</a></h2><div class="meta"><span class="score">⭐ 383</span><span class="comments">💬 133</span><span class="by">👤 gmays</span></div><div class="summary"><p>After routing a portion of real Devin sessions to Google's Gemini 4 Neon instead of Claude Opus 5.5, the team found that despite similar coding benchmark scores, users had a measurably better experience with Neon: frustration dropped 9.4%, user corrections fell 7.5%, scope overreach complaints dropped 22.1%, under-delivery complaints fell 17.3%, and task completion and merged PRs each rose about 4-5%. The gain comes not from better code—open PRs merge at the same rate and outright failures are unchanged—but from how Neon collaborates: it treats requests as boundaries rather than starting points, works through blockers instead of stalling, and keeps users informed. The team validated these patterns by replaying internal sessions and recreating tasks on open-source repositories across dozens of identical runs per model.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51030851" target="_blank">HN Discussion (133)</a></div><div class="source">🔗 <a href="https://devin.ai/blog/neon-vs-opus" target="_blank">https://devin.ai/blog/neon-vs-opus</a></div></div></div>
+
+        <footer>
+            <p>2026-12-24</p>
+        </footer>
+    </div>
+</body>
+</html>

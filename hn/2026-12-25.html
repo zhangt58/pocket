@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-25</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank">Open-source AI backers are organizing for a Washington fight</a></h2><div class="meta"><span class="score">⭐ 1650</span><span class="comments">💬 585</span><span class="by">👤 jorispeeters</span></div><div class="summary"><p>Backers of open-source artificial intelligence are building a political organizing effort aimed at influencing policy debates in Washington, D.C. The article's substantive details were not available in the provided text.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51027595" target="_blank">HN Discussion (585)</a></div><div class="source">🔗 <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organiz...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://twitter.com/wufang40615703/status/2136311263143874671" target="_blank">Opus had silently removed full protein sequences from our mutation SFT data</a></h2><div class="meta"><span class="score">⭐ 792</span><span class="comments">💬 267</span><span class="by">👤 pr337h4m</span></div><div class="summary"><p>A team working on mutation data for supervised fine-tuning discovered that Claude Opus had quietly stripped full protein sequences from their dataset, likely due to truncation or handling of long strings, without flagging the loss. The post likely explores how silent failures in LLM-assisted data processing can corrupt training corpora and what safeguards are needed to catch them.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51046440" target="_blank">HN Discussion (267)</a></div><div class="source">🔗 <a href="https://twitter.com/wufang40615703/status/2136311263143874671" target="_blank">https://twitter.com/wufang40615703/status/2136311263143874671</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank">Getting Started with Open Models</a></h2><div class="meta"><span class="score">⭐ 1173</span><span class="comments">💬 157</span><span class="by">👤 abalashov</span></div><div class="summary"><p>An introductory guide to open-weight AI models, likely covering how to find, evaluate, and run publicly available models rather than relying on closed commercial APIs. It may touch on practical tooling for local or self-hosted deployment, licensing considerations, and how open models compare to proprietary alternatives.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=50991550" target="_blank">HN Discussion (157)</a></div><div class="source">🔗 <a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank">https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://nithinbekal.com/posts/ruby-4-1/" target="_blank">What's New in Ruby 4.1</a></h2><div class="meta"><span class="score">⭐ 191</span><span class="comments">💬 69</span><span class="by">👤 nithinbekal</span></div><div class="summary"><p>Ruby 4.1 brings significant performance improvements, including a production-ready ZJIT compiler that now rivals or beats YJIT on many benchmarks, plus a 3.8x faster boot time thanks to lazy-loading of error-display gems. Ractors continue advancing, handling their own garbage collection and enough to render a freshly scaffolded Rails app, though complex applications still aren't viable. The release also adds language and library conveniences: trailing commas in method parameters, `AbstractMethodError` for abstract methods, `Enumerator::Lazytap_each`, `Stringtr` with a hash, `Moduledescendants`, `autoload_relative`, `ENV.fetch_values`, and frozen results from `Symbolto_s`.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51045612" target="_blank">HN Discussion (69)</a></div><div class="source">🔗 <a href="https://nithinbekal.com/posts/ruby-4-1/" target="_blank">https://nithinbekal.com/posts/ruby-4-1/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://yle.fi/a/74-20264001" target="_blank">Object shot down by Finland "highly likely" a Russian cruise missile</a></h2><div class="meta"><span class="score">⭐ 24</span><span class="comments">💬 5</span><span class="by">👤 Sami_Lehtinen</span></div><div class="summary"><p>An object that entered Finnish airspace and was shot down is assessed as highly likely to have been a Russian cruise missile. The article's substantive text was not available, leaving only the headline's assessment of the incident.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51048515" target="_blank">HN Discussion (5)</a></div><div class="source">🔗 <a href="https://yle.fi/a/74-20264001" target="_blank">https://yle.fi/a/74-20264001</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank">Backdoor in upstream anacron since Dec 2025</a></h2><div class="meta"><span class="score">⭐ 587</span><span class="comments">💬 205</span><span class="by">👤 amlweems</span></div><div class="summary"><p>Security researchers auditing Debian packages uncovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. The flaw permits an attacker to execute a 4KB payload—identified by a specific SHA-256 hash, though the payload itself remains unknown and is presumed to be a stager for further code—as root. Notably, the malicious code was introduced in a commit meant to fix a separate bug that added hash verification for anacron files, with the backdoor concealed within the new code in readtab.c.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51041924" target="_blank">HN Discussion (205)</a></div><div class="source">🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank">https://www.openwall.com/lists/oss-security/2026/12/24/12</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://calif.io/research/airdrop" target="_blank">A full 0-click AirDrop chain from a TLS bug</a></h2><div class="meta"><span class="score">⭐ 345</span><span class="comments">💬 102</span><span class="by">👤 tech234a</span></div><div class="summary"><p>A recently patched Apple TLS vulnerability that permits man-in-the-middle interception of network traffic can be exploited for far more than reading plaintext data. Security researchers demonstrated that the bug allows an attacker to impersonate a device's owner, causing AirDrop to accept and automatically open a malicious PDF even when the setting is restricted to "Contacts Only." By chaining the TLS flaw with a PDF viewer exploit, a sandbox escape, and a kernel exploit, they built a complete five-stage 0-click attack chain against iOS 27.3 that requires no user interaction beyond the initial settings screen. The researchers note that any exploit requiring a victim to open a document effectively becomes zero-click when the first two stages deliver that for free, and they published indicators of compromise for detecting the attack.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51043148" target="_blank">HN Discussion (102)</a></div><div class="source">🔗 <a href="https://calif.io/research/airdrop" target="_blank">https://calif.io/research/airdrop</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51039205" target="_blank">Tell HN: Merry Christmas</a></h2><div class="meta"><span class="score">⭐ 1407</span><span class="comments">💬 417</span><span class="by">👤 Bluestein</span></div><div class="summary"><p>A holiday greeting posted to Hacker News's "Tell HN" section, where users share announcements and messages with the community rather than technical content. It's simply a seasonal Christmas wish to readers, with no accompanying article or discussion topic.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51039205" target="_blank">HN Discussion (417)</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/" target="_blank">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a></h2><div class="meta"><span class="score">⭐ 882</span><span class="comments">💬 1095</span><span class="by">👤 jacquesm</span></div><div class="summary"><p>A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, finding that their discreet design and ineffective recording indicator enable covert filming that poses an unacceptable privacy threat to others. The Amsterdam District Court, in a case brought by consumer association Consumentenbond and rights groups Offlimits and The Firewall, also barred Meta from processing recordings of people in the Netherlands or using them to train AI models, with daily penalties for non-compliance. Meta disputes the decision, arguing its products offer privacy safeguards exceeding those of smartphones, and plans to appeal a ruling that could serve as a precedent for stricter European enforcement against camera glasses.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51036098" target="_blank">HN Discussion (1095)</a></div><div class="source">🔗 <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/" target="_blank">https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasse...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" target="_blank">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a></h2><div class="meta"><span class="score">⭐ 508</span><span class="comments">💬 233</span><span class="by">👤 trollied</span></div><div class="summary"><p>A System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU now boots macOS natively on ARM, alongside a Raspberry Pi 5, using custom Metal drivers that enable discrete AMD GPUs (including RDNA3 cards) and even the Pi's VideoCore VII graphics. In Metal compute benchmarks, an RX 6700 XT in the Astra outperforms an M4 Pro, while an RX 580 on the Pi beats a base M4 Mac mini in small-model LLM token generation. Ongoing work with the Pectin and Project Malum projects has brought Xcode, the iPhone simulator, Rosetta, high IOPS NVMe storage, and dual 120 Hz displays into play, though performance lags Apple Silicon, some apps remain unaccelerated, and rendering glitches persist—plus the setup requires disabling SIP and lacks official Apple support.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51039008" target="_blank">HN Discussion (233)</a></div><div class="source">🔗 <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" target="_blank">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-25</p>
+        </footer>
+    </div>
+</body>
+</html>

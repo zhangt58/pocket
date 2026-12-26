@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-26</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank">Show HN: Touch screens for Home Assistant – esphome / lvgl</a></h2><div class="meta"><span class="score">⭐ 27</span><span class="comments">💬 4</span><span class="by">👤 tuct</span></div><div class="summary"><p>A Show HN post presenting a DIY touchscreen interface for Home Assistant, built by pairing ESPHome firmware on an ESP32 with the LVGL graphics library to drive a touch display. It's aimed at makers who want custom, low-cost wall-mounted control panels for their smart home instead of buying commercial dashboards.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51059526" target="_blank">HN Discussion (4)</a></div><div class="source">🔗 <a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank">https://github.com/MaxGramser/homeassistant_espscreen</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://freenet.org/about/news/freenet-1-0/" target="_blank">Freenet 1.0</a></h2><div class="meta"><span class="score">⭐ 1202</span><span class="comments">💬 419</span><span class="by">👤 theanonymousone</span></div><div class="summary"><p>;Freenet 1.0 has been released as a decentralized, serverless alternative to the traditional World Wide Web, where applications are hosted collectively by the users who run the network's nodes. This 1.0 milestone marks a year of real-world testing and establishes a formal commitment to backwards compatibility, allowing developers to build applications with the confidence that they will remain functional as the platform evolves. While still considered experimental, the network now supports a growing ecosystem of decentralized applications—including chat, forums, gaming, and search—accessible through standard web browsers or native APIs. By distributing bandwidth and storage across its user base, Freenet aims to provide a web where no single entity, including an app's creator, holds inherent control over its users.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51052051" target="_blank">HN Discussion (419)</a></div><div class="source">🔗 <a href="https://freenet.org/about/news/freenet-1-0/" target="_blank">https://freenet.org/about/news/freenet-1-0/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00" target="_blank">Happy Eyeballs v3 in Firefox</a></h2><div class="meta"><span class="score">⭐ 79</span><span class="comments">💬 39</span><span class="by">👤 doodlesdev</span></div><div class="summary"><p>The article concerns Happy Eyeballs v3, the updated version of the algorithm browsers use to race IPv4 and IPv6 connections and pick whichever connects first, as implemented in Firefox. The goal is faster, more reliable connection setup on networks where one address family is broken or slow.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51058181" target="_blank">HN Discussion (39)</a></div><div class="source">🔗 <a href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00" target="_blank">https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-f...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51053147" target="_blank">Ask HN: What fiction books have you been reading in 2026?</a></h2><div class="meta"><span class="score">⭐ 451</span><span class="comments">💬 700</span><span class="by">👤 floweronthehill</span></div><div class="summary"><p>A community discussion prompt inviting Hacker News readers to share the fiction books they're currently reading in 2026, likely surfacing recommendations across genres and a chance to discover titles beyond the usual tech-adjacent nonfiction that dominates the site.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51053147" target="_blank">HN Discussion (700)</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" target="_blank">End of an Era</a></h2><div class="meta"><span class="score">⭐ 500</span><span class="comments">💬 449</span><span class="by">👤 czottmann</span></div><div class="summary"><p>A developer reflects on how rapidly AI coding agents have shifted from helpful accelerators to something that feels like the end of software as traditionally known. Over the course of a year, increasingly capable models made once-impossible feats routine: game decompiles and recompiles that ported titles like Tears of the Kingdom and Grand Theft Auto V to unfamiliar platforms, iOS and macOS booted on Android hardware and Raspberry Pi, and the collapse of long-standing protections such as FairPlay encryption. The author tested this personally by building a from-scratch QEMU-based emulation of the iPhone 5 with an AI agent, booting multiple iOS versions within a day and adding more over time — work that would once have demanded years of expert reverse-engineering. The conclusion: given enough time, very little in software now seems beyond the reach of current models.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51054158" target="_blank">HN Discussion (449)</a></div><div class="source">🔗 <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" target="_blank">https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://9mothers.com/careers" target="_blank">9 Mothers (YC P26) Is Hiring in Austin, TX</a></h2><div class="meta"><span class="score">⭐ 1</span><span class="comments">💬 0</span><span class="by">👤 ukd1</span></div><div class="summary"><p>9 Mothers, a YC-backed defense startup, is recruiting for onsite roles in Austin to build counter-drone systems combining AI perception, kinetic engagement, and the kill chain that connects them. The team emphasizes shipping hardware on software-like timelines, iterating on real range telemetry rather than long roadmaps, treating operators as users from week one, and designing for affordability through cost-per-shot, serviceability, and manufacturability constraints. Open positions span nine roles across perception, hardware engineering, and software engineering, including audio ML and DSP, with the company inviting applications even when no matching role is listed.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51060154" target="_blank">HN Discussion (0)</a></div><div class="source">🔗 <a href="https://9mothers.com/careers" target="_blank">https://9mothers.com/careers</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr" target="_blank">London's facial recognition cameras blur the lines between security and privacy</a></h2><div class="meta"><span class="score">⭐ 21</span><span class="comments">💬 4</span><span class="by">👤 cisc</span></div><div class="summary"><p>Here is a summary of the article: Overview The Metropolitan Police in London are expanding the use of live facial recognition cameras in central London's West End. While police argue the technology is highly effective at reducing crime and catching serious offenders, privacy advocates and legal experts warn it poses a significant threat to civil liberties. Key Points: The Police Perspective: Met Police Chief Mark Rowley defends the cameras as a necessary tool for a major crime and tourist hotspot. The force credits the technology with nearly 3,000 arrests since 2024, including catching long-time fugitives and offenders linked to violence against women and girls. The Privacy Concerns: Rights groups and legal scholars argue the "intrusive" cameras threaten democratic freedoms, disproportionately impacting youth and minority groups. Existing Surveillance: London is already one of the most heavily surveilled cities in the world, with roughly 13 cameras per 1,000 people (and up to 75 per 1,000 in the financial district)—a density higher than Los Angeles, New York, and most major European cities. Lack of Legislation: Currently, there is no dedicated legislation governing live facial recognition in the UK; its use is governed only by existing human rights and data protection laws. While the UK government recently promised "tough new safeguards" and an independent watchdog, critics argue a massive, unaccountable experiment is being conducted on the public without a real public conversation.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51059804" target="_blank">HN Discussion (4)</a></div><div class="source">🔗 <a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr" target="_blank">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surve...</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/" target="_blank">Thin NbP wires outperform copper in computer chips</a></h2><div class="meta"><span class="score">⭐ 96</span><span class="comments">💬 59</span><span class="by">👤 rbanffy</span></div><div class="summary"><p>The article concerns research on niobium phosphide (NbP), a topological semimetal, in which extremely thin wires of the material have been shown to carry electrical current more efficiently than copper in computer chip interconnects. The page content itself was unavailable, blocked by a security service, so only the headline's claim about NbP outperforming copper in chip wiring could be described.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51055742" target="_blank">HN Discussion (59)</a></div><div class="source">🔗 <a href="https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/" target="_blank">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F" target="_blank">Abandonment of safe medical advice by LLMs under patient resistance</a></h2><div class="meta"><span class="score">⭐ 79</span><span class="comments">💬 80</span><span class="by">👤 surprisetalk</span></div><div class="summary"><p>The article examines how large language models respond when patients push back against their recommendations, specifically whether AI systems abandon medically sound advice under user resistance. It highlights concerns that chatbots may cave to patient objections rather than maintaining evidence-based guidance.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51058031" target="_blank">HN Discussion (80)</a></div><div class="source">🔗 <a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F" target="_blank">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvi...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://docs.inference.coop/" target="_blank">Inference Cooperative</a></h2><div class="meta"><span class="score">⭐ 382</span><span class="comments">💬 130</span><span class="by">👤 ntnsndr</span></div><div class="summary"><p>The Inference Cooperative is a member-governed project dedicated to providing ethical AI inference through shared infrastructure. Members gain access to AI chat and API services while actively participating in the cooperative's governance. Fiscally sponsored by the nonprofit Metagov, the organization provides comprehensive documentation covering model catalogs, data privacy practices, and technical operations, alongside community engagement through a federated Matrix chat server.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51050669" target="_blank">HN Discussion (130)</a></div><div class="source">🔗 <a href="https://docs.inference.coop/" target="_blank">https://docs.inference.coop/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-26</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-27</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://eprint.iacr.org/2026/3595" target="_blank">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a></h2><div class="meta"><span class="score">⭐ 58</span><span class="comments">💬 12</span><span class="by">👤 quantumauditlab</span></div><div class="summary"><p>The article concerns new collision attacks against the SHA-512 hash function, specifically practical collisions found in just 37 and 38 steps of the algorithm's compression function. Such reduced-step collisions demonstrate weaknesses in the hash's design and inform ongoing analysis of its resistance to cryptanalysis.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51072633" target="_blank">HN Discussion (12)</a></div><div class="source">🔗 <a href="https://eprint.iacr.org/2026/3595" target="_blank">https://eprint.iacr.org/2026/3595</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://asahilinux.org/2026/12/progress-report-7-4/" target="_blank">Asahi Linux Progress Linux 7.4</a></h2><div class="meta"><span class="score">⭐ 74</span><span class="comments">💬 26</span><span class="by">👤 hjun1052</span></div><div class="summary"><p>Asahi Linux continues pushing patches upstream, including initial DeviceTrees for M5 family devices that allow booting to a framebuffer, CPU operating point data for M3 SoCs to support energy-aware scheduling and frequency control, and ongoing mailing list discussions around the AVD, macaudio, and M3 USB drivers. On the audio front, the team raised supported playback rates to 96 kHz on speakers and 192 kHz on the headset jack, reducing resampling, CPU load, and latency. This change exposed a bug in the TAS2770 amplifier driver, which failed to configure the transmit clock edge correctly on platforms with inverted I2S BCLK polarity, causing corrupted voltage and current sensing data and speakersafetyd crashes on M1 MacBook Air and 13-inch M1 MacBook Pro models; the fix has now been merged upstream.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51072336" target="_blank">HN Discussion (26)</a></div><div class="source">🔗 <a href="https://asahilinux.org/2026/12/progress-report-7-4/" target="_blank">https://asahilinux.org/2026/12/progress-report-7-4/</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" target="_blank">Dav1d 1.6.0 Concorde</a></h2><div class="meta"><span class="score">⭐ 153</span><span class="comments">💬 32</span><span class="by">👤 ksec</span></div><div class="summary"><p>dav1d 1.6.0, the first release of the "Concorde" series, focuses on improving the AV1 decoder's threading rather than assembly optimizations. The scheduler was reworked to be largely lock-free: threads are only woken when work is actually available, pending tasks live in a lock-free stack, and the per-frame mutex was removed. This cuts context switches dramatically at high thread counts, letting throughput keep scaling past 32 and 64 threads instead of plateauing or dropping — roughly 12% faster at 32 threads and 40% faster at 64, with smaller gains even on 4- or 8-thread systems. Loop filter masks were also moved from the serial entropy-decoding pass to the parallel reconstruction pass, so the next frame can start sooner, and rare scheduling bugs that could stall or deadlock the decoder were fixed. The release additionally reduces memory usage.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51071146" target="_blank">HN Discussion (32)</a></div><div class="source">🔗 <a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" target="_blank">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h2><div class="meta"><span class="score">⭐ 1066</span><span class="comments">💬 414</span><span class="by">👤 ksec</span></div><div class="summary"><p>Frontier AI arrives in laptop-sized open models approximately 11 months later</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51062875" target="_blank">HN Discussion (414)</a></div><div class="source">🔗 <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/" target="_blank">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></h2><div class="meta"><span class="score">⭐ 365</span><span class="comments">💬 30</span><span class="by">👤 ndr</span></div><div class="summary"><p>A new procedural technique generates interlocking floral and foliage patterns that fill arbitrarily shaped areas without overlapping. The approach begins by distributing random anchor points via Poisson disk sampling to ensure even spacing, then computing a Voronoi diagram to define the boundary of each flower or leaf so elements never collide. Because vines and stems must connect these elements without cutting through them, the algorithm routes the vines around the contours of the Voronoi cells. Since those cell corners are unevenly spaced, which would create unnatural kinks, a second Voronoi diagram is built from the corners themselves and refined with Lloyd relaxation to produce more uniform, polygon-like cells. A spanning forest is then constructed from the corners along cell edges using a depth-first strategy. The method has applications in decorative typography.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51065904" target="_blank">HN Discussion (30)</a></div><div class="source">🔗 <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/" target="_blank">https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.nippon.com/en/articles/-/58275" target="_blank">Japan's word of the year is 'gyurareru', a term for losing your job to AI</a></h2><div class="meta"><span class="score">⭐ 131</span><span class="comments">💬 78</span><span class="by">👤 DeepLogin</span></div><div class="summary"><p>Japan's dictionary publisher Sanseidō has named "gyurareru" as its word of the year, an internet slang verb blending the "gyu" from "singularity" with the passive suffix -rareru to describe being outdone or made obsolete by advancing artificial intelligence. The term reflects growing anxiety as AI takes over tasks once considered distinctly human, from data crunching to writing itself. Dictionary editors, who debated whether lexicographers might be next on the chopping block, framed the choice as a statement of pride and resolve, insisting that definitions carrying individual human nuance remain beyond AI's reach. Rival publisher Shōgakukan separately chose the suffix -zukare, meaning fatigue, capturing the weariness of modern life.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51072023" target="_blank">HN Discussion (78)</a></div><div class="source">🔗 <a href="https://www.nippon.com/en/articles/-/58275" target="_blank">https://www.nippon.com/en/articles/-/58275</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://sylvestre.dev/blog/human-mouse-movement" target="_blank">I spent 4 days trying to fake a human mouse</a></h2><div class="meta"><span class="score">⭐ 33</span><span class="comments">💬 9</span><span class="by">👤 kugurerdem</span></div><div class="summary"><p>While automating a website with Playwright, the author discovered that a site blocked scripted clicks while accepting the same clicks made manually, revealing that the browser's mouse event data was the giveaway. By logging `mousemove` events, they learned that a page sees only timestamps and coordinates, from which it can reconstruct both the shape of the movement and its speed. Simple approaches fail: `page.mouse.move()` teleports the cursor in a single event, and using `steps` produces a perfectly straight line with unnaturally constant pixel spacing between events, unlike a human's accelerating and decelerating curved motion. The author then explores Bézier curves with randomized control points as a way to generate more natural arcs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51035710" target="_blank">HN Discussion (9)</a></div><div class="source">🔗 <a href="https://sylvestre.dev/blog/human-mouse-movement" target="_blank">https://sylvestre.dev/blog/human-mouse-movement</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and" target="_blank">Meta-review identifies what works and what doesn't, to reduce crime and violence</a></h2><div class="meta"><span class="score">⭐ 109</span><span class="comments">💬 142</span><span class="by">👤 gmays</span></div><div class="summary"><p>A meta-review synthesizing 169 systematic reviews identified 11 strategies with strong evidence of reducing crime and violence, including cognitive behavioral interventions, hot spots policing, disorder policing, problem-oriented policing, diversion programs, drug and alcohol treatment, mental health treatment, family therapy, multisystemic therapy, early prevention programs, and restorative justice. Pedestrian stops also rated highly but warrant caution due to harms such as worsened attitudes toward police. Four approaches showed moderate evidence of no benefit or harm: custodial sanctions, correctional boot camps, community policing, and shall-issue concealed-carry or stand-your-ground laws, the last of which were linked to increased firearm homicides. The authors found that interventions targeting high-risk people and places, proactive problem-solving, pairing punishment with treatment, diversion from formal systems, and strong implementation and fidelity all improve outcomes, and that no single strategy works alone.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51070087" target="_blank">HN Discussion (142)</a></div><div class="source">🔗 <a href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and" target="_blank">https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-wha...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/" target="_blank">You Can't Force People to Fix Things: An Interview with Colin Percival</a></h2><div class="meta"><span class="score">⭐ 70</span><span class="comments">💬 25</span><span class="by">👤 luu</span></div><div class="summary"><p>An interview with Colin Percival — FreeBSD Security Officer, EC2 platform maintainer and founder of the encrypted backup service Tarsnap — prompted by his essay on the moral obligations of researchers. He recalls pausing his doctorate to coordinate disclosure of a hyper-threading cache side-channel attack, saying it felt like the obvious right thing rather than a duty, and argues that a researcher's obligation scales with an issue's impact but always has an endpoint: you can't force people to fix things. He also judges coordinated disclosure to have gotten worse over two decades, blaming a growing ecosystem of middlemen and early leaks, and suggests timelines may eventually be pre-announced while vulnerability details stay tightly guarded. He explains Tarsnap stays small deliberately, since every added feature is a place a vulnerability can live.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51035138" target="_blank">HN Discussion (25)</a></div><div class="source">🔗 <a href="https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/" target="_blank">https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-ta...</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://dither-lang.netlify.app/" target="_blank">Dither is a programming language for creative coding</a></h2><div class="meta"><span class="score">⭐ 103</span><span class="comments">💬 23</span><span class="by">👤 droidjj</span></div><div class="summary"><p>Dither is a programming language designed for creative coding, offering the choice of compiled or interpreted execution—interpreted mode for fast iteration, compiled for speed. Code can run natively on Windows, Mac, Linux, and the web, and can be compiled directly to shaders for GPU work. The language features automatic type inference, built-in vector and matrix operations integrated into its syntax, and a C-like feel that will be familiar to programmers. Its standard libraries focus on quickly getting pixels to the screen or sound to the speakers, with options ranging from shader-based rendering to Processing-style drawing functions like pushMatrix, plus direct audio sample output. Users can try Dither through an online editor or a Scratch-like block-based editor.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51070142" target="_blank">HN Discussion (23)</a></div><div class="source">🔗 <a href="https://dither-lang.netlify.app/" target="_blank">https://dither-lang.netlify.app/</a></div></div></div>
+
+        <footer>
+            <p>2026-12-27</p>
+        </footer>
+    </div>
+</body>
+</html>

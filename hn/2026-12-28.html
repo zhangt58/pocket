@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-28</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://ivysly.com/blog/i-give-up-on-games" target="_blank">I Give Up on Games</a></h2><div class="meta"><span class="score">⭐ 121</span><span class="comments">💬 69</span><span class="by">👤 Fraterkes</span></div><div class="summary"><p>A game developer writes about losing the will to make games, blaming AI for draining the joy from programming. Once hopeful that AI could empower self-taught creators, they now find agentic tools make coding by hand feel pointless while relying on them feels like a trap. Because game design is inseparable from code structure, generated code feels like commissioning a stranger rather than expressing their own ideas, leaving no balance between the two approaches. The writer also expresses exhaustion over the hostile online discourse surrounding AI use, having lost friendships after voicing optimism about the technology.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51085372" target="_blank">HN Discussion (69)</a></div><div class="source">🔗 <a href="https://ivysly.com/blog/i-give-up-on-games" target="_blank">https://ivysly.com/blog/i-give-up-on-games</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51083345" target="_blank">I'm Exhausted</a></h2><div class="meta"><span class="score">⭐ 782</span><span class="comments">💬 329</span><span class="by">👤 eayurt</span></div><div class="summary"><p>A personal essay or discussion about exhaustion and burnout, likely from someone in software or tech work describing the toll of long hours, constant on-call pressure, or sustained mental strain. The sparse title suggests a candid, first-person account that may resonate with readers experiencing similar fatigue and invite comments on workload, recovery, and workplace culture.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51083345" target="_blank">HN Discussion (329)</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" target="_blank">Writing Leads to Thinking</a></h2><div class="meta"><span class="score">⭐ 473</span><span class="comments">💬 113</span><span class="by">👤 pavel_lishin</span></div><div class="summary"><p>The article's actual text could not be retrieved, as the page returned only a security verification notice. Based on the title alone, the piece appears to explore the idea that writing is not merely a way of recording finished thoughts but a process that generates and sharpens thinking itself.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51081074" target="_blank">HN Discussion (113)</a></div><div class="source">🔗 <a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" target="_blank">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank">M4 Max on Linux: up to 2.8× the battery life</a></h2><div class="meta"><span class="score">⭐ 562</span><span class="comments">💬 287</span><span class="by">👤 cwaffles</span></div><div class="summary"><p>A 16-inch MacBook Pro with an M4 Max chip now runs Linux with 32% to 64% lower power consumption after a series of fixes spanning the display pipeline, idle hardware, GPU and window manager, and CPU plus background apps. Measured gains include idle power dropping from 3.49 W to 2.38 W, windowed 1080p60 video from 8.83 W to 3.16 W, and constant 120 fps scrolling from 15.5 W to 5.71 W, translating to up to 2.8× longer battery life. These improvements come with no loss of peak 3D performance and working deep sleep with sub-millisecond GPU wake.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51080048" target="_blank">HN Discussion (287)</a></div><div class="source">🔗 <a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank">https://axxzywastaken.github.io/aurora-feed/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.andyrdt.com/posts/joining-thinking-machines" target="_blank">Joining Thinking Machines</a></h2><div class="meta"><span class="score">⭐ 62</span><span class="comments">💬 14</span><span class="by">👤 gwgundersen</span></div><div class="summary"><p>The author has joined Thinking Machines to work on AI safety and alignment, framing the field's future as a choice between two competing visions. The dominant one, he argues, is a centralized "machine god" — a "country of geniuses in a datacenter" built by one or a few frontier labs that outcompetes humans at nearly everything, concentrating economic value and power with its owners and potentially creating a permanent underclass. Frontier labs' expanding ambitions, from building chips to running their own biology research, suggest they intend to eat the entire economy rather than merely sell AI to it. The alternative he favors is pluralistic augmentation: every individual and organization having its own AI, aligned to its own values and interests rather than a vendor's, and keeping humans in control. He identifies two core challenges to that path: empowering individuals without asymmetrically uplifting those who want to cause harm, and making it practical for people to align AI to their own values.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51084032" target="_blank">HN Discussion (14)</a></div><div class="source">🔗 <a href="https://www.andyrdt.com/posts/joining-thinking-machines" target="_blank">https://www.andyrdt.com/posts/joining-thinking-machines</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://www.nethack.org/common/index.html" target="_blank">NetHack 5.0.1</a></h2><div class="meta"><span class="score">⭐ 33</span><span class="comments">💬 1</span><span class="by">👤 paraiuspau</span></div><div class="summary"><p>This page serves as the release hub for NetHack 5.0.1, the current version of the NetHack dungeon-crawling game. It points users to the release notes, download options for the game and its source code, the list of known bugs, and the accompanying documentation and Guidebook. The site also links to information about NetHack itself, its license, port news, and archives of previous versions.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51084462" target="_blank">HN Discussion (1)</a></div><div class="source">🔗 <a href="https://www.nethack.org/common/index.html" target="_blank">https://www.nethack.org/common/index.html</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://alexandershov.github.io/playing-chess-with-astra-and-fable/" target="_blank">Playing Chess with Astra and Fable</a></h2><div class="meta"><span class="score">⭐ 83</span><span class="comments">💬 31</span><span class="by">👤 NigelTufnel</span></div><div class="summary"><p>A software engineer sets out to probe whether large language models are intelligent by playing ten games of chess — five against Astra 6.2 and five against Fable 5.2 — then analyzing them with the models themselves and with Stockfish. Chess makes a useful benchmark because it offers a rich supply of novel, easily verifiable positions unlikely to appear in training data. Contrary to expectations, the author, a rusty player rated around 2100 classical, found himself struggling rather than bulldozing the models: Astra played a solid Anti-Marshall Ruy Lopez with few real errors, while Fable proved unable to reliably follow simple instructions, such as returning moves in clean UCI notation. The author also built custom tooling to connect the models to a chess GUI, and hopes labs won't start "benchmaxxing" chess.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51083908" target="_blank">HN Discussion (31)</a></div><div class="source">🔗 <a href="https://alexandershov.github.io/playing-chess-with-astra-and-fable/" target="_blank">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" target="_blank">U.S. Has Launched Military Strike on Cuba</a></h2><div class="meta"><span class="score">⭐ 365</span><span class="comments">💬 283</span><span class="by">👤 illidan1000</span></div><div class="summary"><p>The article concerns a reported U.S. military strike on Cuba. The available text consists almost entirely of site navigation and subscription prompts, so no substantive details about the strikes, their targets, or their consequences are included.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51084326" target="_blank">HN Discussion (283)</a></div><div class="source">🔗 <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" target="_blank">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">Anthropic engineer confirms putting a trojan in Claude Desktop</a></h2><div class="meta"><span class="score">⭐ 1643</span><span class="comments">💬 458</span><span class="by">👤 stefan_</span></div><div class="summary"><p>A Hacker News thread discussing a claim that an Anthropic engineer confirmed Claude Desktop ships with hidden or undisclosed functionality, effectively a "trojan" bundled into the app. Commenters likely debate how the behavior was discovered, whether it was intentional or a mischaracterization, and what it means for trust in AI vendor desktop clients.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51080837" target="_blank">HN Discussion (458)</a></div><div class="source">🔗 <a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">https://twitter.com/addyosmani/status/2137276318526148657</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://it.arizona.edu/incident" target="_blank">University of Arizona Systems Down After Cybersecurity Incident</a></h2><div class="meta"><span class="score">⭐ 114</span><span class="comments">💬 9</span><span class="by">👤 ircompute</span></div><div class="summary"><p>The University of Arizona is responding to a cybersecurity incident that has prompted it to take precautionary measures, rendering university systems including email temporarily unavailable. The school's Critical Incident Response Team has been mobilized to assess potential effects on operations such as online education, campus facilities and residence halls, events, health services, research, dining, enrollment, finance, and human resources. The investigation remains in its early stages, and winter session classes have been briefly delayed while affected systems stay offline.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51081476" target="_blank">HN Discussion (9)</a></div><div class="source">🔗 <a href="https://it.arizona.edu/incident" target="_blank">https://it.arizona.edu/incident</a></div></div></div>
+
+        <footer>
+            <p>2026-12-28</p>
+        </footer>
+    </div>
+</body>
+</html>

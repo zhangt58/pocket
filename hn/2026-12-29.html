@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-29</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" target="_blank">Sony updates PlayStation privacy policy with AI rules users can't opt out of</a></h2><div class="meta"><span class="score">⭐ 39</span><span class="comments">💬 11</span><span class="by">👤 g0xA52A2A</span></div><div class="summary"><p>A discussion of Sony's revised PlayStation Network privacy policy, which reportedly adds provisions covering the use of player data for artificial intelligence and machine learning without giving users any way to opt out. Commenters likely debate the implications for console gamers' consent and data rights, and how such non-negotiable terms in mandatory online service agreements compare with privacy laws like GDPR and CCPA.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51102198" target="_blank">HN Discussion (11)</a></div><div class="source">🔗 <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" target="_blank">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-...</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html" target="_blank">Those times the US military tried to shoot down the planet Venus</a></h2><div class="meta"><span class="score">⭐ 35</span><span class="comments">💬 3</span><span class="by">👤 vincengomes</span></div><div class="summary"><p>During World War II, American forces twice opened fire on what they suspected was a Japanese secret weapon—the U.S.S. New York shelling a bright object in the sky ahead of the Iwo Jima invasion, and Army Air Forces fighters scrambling to intercept something hovering over Los Alamos. In both cases the target was simply the planet Venus, shining unusually bright in the daytime sky. Venus has provoked similar confusion for centuries, distracting crowds after Abraham Lincoln's second inaugural address in 1865 and after one of Napoleon's military victories in 1797. Astronomer Donald Olson has investigated these historical misidentifications, noting that Venus reaches its greatest elongation and peak brightness in 2026, increasing the odds of further misidentification.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51101836" target="_blank">HN Discussion (3)</a></div><div class="source">🔗 <a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html" target="_blank">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot...</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank">Removing a fraud prevention test from Claude</a></h2><div class="meta"><span class="score">⭐ 765</span><span class="comments">💬 560</span><span class="by">👤 matthieu_bl</span></div><div class="summary"><p>Anthropic has ended a fraud prevention test it ran in Claude Desktop and is deleting all data collected during it, while removing the inactive code from the app so users should update to the latest version. The test reached fewer than 10% of personal-plan accounts and never applied to Team, Enterprise, API, or Claude Code users. It did not read chats, documents, or anything typed, but the code was broader than the test required and caused confusion about what data was being gathered, prompting a commitment to greater transparency around future tests.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51097445" target="_blank">HN Discussion (560)</a></div><div class="source">🔗 <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-t...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://openuncensored.com" target="_blank">OpenRouter for Uncensored Models</a></h2><div class="meta"><span class="score">⭐ 406</span><span class="comments">💬 142</span><span class="by">👤 mmh0000</span></div><div class="summary"><p>An OpenAI-compatible API service aggregates abliterated and uncensored open-weight models—such as DeepSeek-RSI, DeepSeek V4.1 Flash, and GLM 5.3 Flash—behind a single endpoint, with desktop apps for Linux and Mac and no account, password, or subscription required; users simply buy credits and receive an API key. Models are ranked by a composite score weighing the base model's intelligence, measured agentic task completion, how often it answers rather than refuses, and how closely it stays aligned with the original weights. The service argues that uncensored models vary widely in quality, citing evidence that abliteration can cause substantial drift from the original model, losses in truthfulness, and repetitive tool-call loops during long agent runs.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51097527" target="_blank">HN Discussion (142)</a></div><div class="source">🔗 <a href="https://openuncensored.com" target="_blank">https://openuncensored.com</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank">The Mind of a DeepSeek Engineer</a></h2><div class="meta"><span class="score">⭐ 687</span><span class="comments">💬 315</span><span class="by">👤 airhangerf15</span></div><div class="summary"><p>A year-end reflection by DeepSeek kernel engineer Liu Shengyu offers a window into how a Chinese AI researcher views the open- versus closed-source debate, the US-China AI race, and his own impending obsolescence. Liu, who built the primary attention kernel for DeepSeek V4.1, warns that a technological monopoly by closed-source labs could produce a dystopian, cyberpunk-like future, and he rejects the "Big Sleep Theory" — the idea that one can simply rest while AI advances — arguing that if people stop working today, the better models of tomorrow may never arrive. He believes recursive self-improvement will eventually push humans out of the loop entirely, since wherever a human remains, evolution slows. He stays at DeepSeek because its open-source ideals, he hopes, will translate into real improvements in ordinary people's lives. The author adds that containment efforts in the US-China AI race risk a Cold War-style security dilemma.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51093131" target="_blank">HN Discussion (315)</a></div><div class="source">🔗 <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://github.com/fournarin/claymation" target="_blank">Claymation with Three.js</a></h2><div class="meta"><span class="score">⭐ 875</span><span class="comments">💬 148</span><span class="by">👤 _doctor_love</span></div><div class="summary"><p>A technical writeup on recreating the look of claymation—stop-motion animation with molded, fingerprint-textured clay—using Three.js, the WebGL library for rendering 3D graphics in the browser. Likely covers shader techniques, materials, and deformation effects needed to give digital models that hand-sculpted, slightly wobbly stop-motion aesthetic.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51090336" target="_blank">HN Discussion (148)</a></div><div class="source">🔗 <a href="https://github.com/fournarin/claymation" target="_blank">https://github.com/fournarin/claymation</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/" target="_blank">What will enter the public domain in 2027?</a></h2><div class="meta"><span class="score">⭐ 493</span><span class="comments">💬 162</span><span class="by">👤 ChrisArchitect</span></div><div class="summary"><p>Each January 1st, new works lose copyright protection and become free to reuse, though rules vary by country. Three main copyright terms cover most of the world, and in 2027 these will bring works published in 1931 into the US public domain, along with creations by authors who died in 1956 (in life-plus-70 countries such as the UK, Australia and much of the EU) and those who died in 1976 (in life-plus-50 countries across Africa and Asia). Highlights include Charlie Chaplin's City Lights, Tod Browning's Dracula, James Whale's Frankenstein and Fritz Lang's M, plus books by Virginia Woolf, William Faulkner, Dashiell Hammett and Agatha Christie, and creators ranging from Jackson Pollock and Man Ray to Benjamin Britten and Max Ernst.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51092981" target="_blank">HN Discussion (162)</a></div><div class="source">🔗 <a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/" target="_blank">https://publicdomainreview.org/features/entering-the-public-domain/2027/</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank">Anthropic removes Claude feature that silently scanned your devices</a></h2><div class="meta"><span class="score">⭐ 25</span><span class="comments">💬 1</span><span class="by">👤 frabjoused</span></div><div class="summary"><p>Anthropic has removed a Claude feature that had been quietly scanning users' devices without their knowledge. The article covers the company's decision to pull the functionality following the discovery.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51101985" target="_blank">HN Discussion (1)</a></div><div class="source">🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-...</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.yanirnulman.com/humane" target="_blank">Humane</a></h2><div class="meta"><span class="score">⭐ 252</span><span class="comments">💬 93</span><span class="by">👤 jxmorris12</span></div><div class="summary"><p>A designer's firsthand account of joining Humane early as employee number four, helping shape the initial designs, prototypes, and interactions for a wearable AI device. The concept was a shirt-clipped gadget that let users point at the world and ask questions, with speech as the primary interface activated by holding a touchpad — keeping the microphone off unless deliberately engaged, making privacy a hardware-level design principle. A laser display projected information onto the user's palm, with ambitions of full touch sensitivity there. The piece also covers the engineering difficulties of packing smartphone-class electronics into a watch-sized form factor, including heat management, sensor interference, and how thermal expansion distorted capacitive touch readings, as well as the physical constraints of projecting light onto skin, such as diffusion, shadows, hand size, and brightness falloff.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51097400" target="_blank">HN Discussion (93)</a></div><div class="source">🔗 <a href="https://www.yanirnulman.com/humane" target="_blank">https://www.yanirnulman.com/humane</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank">Major breach of Ansible's official registry</a></h2><div class="meta"><span class="score">⭐ 592</span><span class="comments">💬 162</span><span class="by">👤 geerlingguy</span></div><div class="summary"><p>Lava Security discovered that an attacker exploited a zero-day vulnerability to compromise Ansible Galaxy's production infrastructure, creating a software supply chain risk in which malicious updates could be pushed through trusted collections. Because Ansible automation typically runs with extremely high privileges across servers, network devices and storage systems, a tampered collection could propagate changes organization-wide, and version pinning alone does not guarantee that downloaded code matches what was originally reviewed. Lava reported the breach to Red Hat, which acknowledged it, and the Ansible Community team confirmed the incident and kept Galaxy offline during its investigation; organizations that pulled collections from the registry are advised to verify integrity, and Lava offers its free Ansible Check tool to scan collections and roles from GitHub for risky code, misconfigurations and exposed secrets.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51090466" target="_blank">HN Discussion (162)</a></div><div class="source">🔗 <a href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank">https://lava.security/blog/ansible-galaxy-compromise</a></div></div></div>
+
+        <footer>
+            <p>2026-12-29</p>
+        </footer>
+    </div>
+</body>
+</html>

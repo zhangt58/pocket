@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Hacker News Posts</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 40px; }
+header h1 {
+    font-size: 2.5rem; font-weight: 800;
+    background: linear-gradient(135deg, #ff6b35, #f7c948, #ff6b35);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+header p { color: #888; font-size: 1rem; }
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent), transparent);
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.card-header { display: flex; align-items: flex-start; gap: 15px; }
+.rank {
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--accent);
+    min-width: 40px;
+}
+.title-section { flex: 1; }
+.title-section h2 {
+    font-size: 1.2rem; font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+.title-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.title-section a:hover { color: var(--accent); }
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.meta span { display: flex; align-items: center; gap: 5px; }
+.meta .score { color: #f7c948; font-weight: 600; }
+.meta .comments { color: #5dade2; font-weight: 600; }
+.meta .by { color: #82e0aa; }
+.summary {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.hn-link a,
+.source a {
+    color: #5dade2;
+    text-decoration: none;
+    word-break: break-all;
+}
+.hn-link a:hover,
+.source a:hover { text-decoration: underline; }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #555;
+    font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    .card { padding: 18px; }
+    .card-header { flex-direction: column; gap: 8px; }
+    .rank { font-size: 1.5rem; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Top 10 Hacker News Posts</h1>
+            <p>2026-12-31</p>
+        </header>
+
+<div class="card" style="--accent: #ff6b35;"><div class="card-header"><div class="rank">#1</div><div class="title-section"><h2><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Claude Sift Beacon Evidence</a></h2><div class="meta"><span class="score">⭐ 407</span><span class="comments">💬 159</span><span class="by">👤 jacquesm</span></div><div class="summary"><p>Likely a discussion of using Claude to analyze and filter evidence related to a beacon, probably a command-and-control or tracking beacon uncovered in network traffic or logs. The post probably covers how the model helped triage artifacts, correlate signals, or assess whether the beacon indicated genuine malicious activity.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51130170" target="_blank">HN Discussion (159)</a></div><div class="source">🔗 <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">https://github.com/DavidBellamy/claude-sift-beacon-evidence</a></div></div></div>
+
+<div class="card" style="--accent: #4ecdc4;"><div class="card-header"><div class="rank">#2</div><div class="title-section"><h2><a href="https://news.ycombinator.com/item?id=51130763" target="_blank">Tell HN: Happy New Year</a></h2><div class="meta"><span class="score">⭐ 123</span><span class="comments">💬 44</span><span class="by">👤 pranshuchittora</span></div><div class="summary"><p>A seasonal greeting post inviting Hacker News readers to share New Year wishes and reflections with the community, rather than a technical discussion. It's a light, community-oriented thread typical of the "Tell HN" section.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51130763" target="_blank">HN Discussion (44)</a></div></div></div>
+
+<div class="card" style="--accent: #45b7d1;"><div class="card-header"><div class="rank">#3</div><div class="title-section"><h2><a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank">Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</a></h2><div class="meta"><span class="score">⭐ 177</span><span class="comments">💬 138</span><span class="by">👤 vrganj</span></div><div class="summary"><p>Hundreds of people are paying a Sri Lankan influencer, Geeth Sooriyapura, to learn how to profit from racist, AI-generated content aimed at British Facebook users. Through his "Soori Academy," he charges students for courses teaching them to build pages that pose as British businesses, news outlets or community groups, using tools like ChatGPT to produce provocative videos about migration and race. Students are advised to grow a local following first before targeting audiences in Britain, the US and Canada, where engagement pays more. Meta has removed some pages linked to his network but has left his main accounts online, where he continues to promote the course. He claims to have earned hundreds of thousands of dollars from Facebook's engagement-based payment scheme and says he deliberately targets older users because of their hostility to immigrants.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51130327" target="_blank">HN Discussion (138)</a></div><div class="source">🔗 <a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-h...</a></div></div></div>
+
+<div class="card" style="--accent: #96ceb4;"><div class="card-header"><div class="rank">#4</div><div class="title-section"><h2><a href="https://f-droid.org/packages/org.chromium.chrome.fdroid/" target="_blank">Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</a></h2><div class="meta"><span class="score">⭐ 71</span><span class="comments">💬 11</span><span class="by">👤 _ZeD_</span></div><div class="summary"><p>Chromium, the open-source project that Google Chrome is built from, is now available through F-Droid, the independent Android app repository. The listing reveals an extensive set of requested Android permissions, including access to precise and approximate location, camera and microphone use, Bluetooth pairing, NFC, contacts, device accounts, full network access, foreground services of various types, and the ability to query all installed packages and read shared storage contents.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51129807" target="_blank">HN Discussion (11)</a></div><div class="source">🔗 <a href="https://f-droid.org/packages/org.chromium.chrome.fdroid/" target="_blank">https://f-droid.org/packages/org.chromium.chrome.fdroid/</a></div></div></div>
+
+<div class="card" style="--accent: #ffeaa7;"><div class="card-header"><div class="rank">#5</div><div class="title-section"><h2><a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">Cryptographic Algorithm Transitions</a></h2><div class="meta"><span class="score">⭐ 620</span><span class="comments">💬 372</span><span class="by">👤 jacobedawson</span></div><div class="summary"><p>NIST tracks the approval status and phase-out dates for its cryptographic algorithms, helping organizations identify which ones to replace and when. Citing progress toward quantum computers and recent cryptanalytic advances affecting traditional public-key methods, NIST is accelerating the move to post-quantum standards ML-KEM, ML-DSA, and SLH-DSA. Elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is already deprecated, with such curves disallowed after December 31, 2027 except for legacy verification tasks. Other quantum-vulnerable algorithms like RSA and larger-curve elliptic-curve cryptography become deprecated after December 31, 2028 and are planned to be generally disallowed after December 31, 2032. These statuses and dates supersede earlier transition guidance in SP 800-131A and NIST IR 8547.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51125724" target="_blank">HN Discussion (372)</a></div><div class="source">🔗 <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">https://csrc.nist.gov/projects/crypto-transitions</a></div></div></div>
+
+<div class="card" style="--accent: #dda15e;"><div class="card-header"><div class="rank">#6</div><div class="title-section"><h2><a href="https://ladybird.org/posts/windows-alpha/" target="_blank">Ladybird is now available for Windows</a></h2><div class="meta"><span class="score">⭐ 1181</span><span class="comments">💬 545</span><span class="by">👤 frabjoused</span></div><div class="summary"><p>The Ladybird browser's alpha is now available for Windows, arriving earlier than planned in response to user demand. The native x64 build shares the same engine as the macOS and Linux versions, using Direct3D for rendering, GPU video decoding, sandboxed web content, and integration with Windows services like spell checking and media controls, plus automatic updates and built-in bug and crash reporting. As the newest of the three platforms, the Windows build is expected to contain unique bugs, and the developers caution that no security guarantees are made for the alpha.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51120999" target="_blank">HN Discussion (545)</a></div><div class="source">🔗 <a href="https://ladybird.org/posts/windows-alpha/" target="_blank">https://ladybird.org/posts/windows-alpha/</a></div></div></div>
+
+<div class="card" style="--accent: #98d8c8;"><div class="card-header"><div class="rank">#7</div><div class="title-section"><h2><a href="https://github.com/sunmodza/picgrep" target="_blank">Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</a></h2><div class="meta"><span class="score">⭐ 54</span><span class="comments">💬 9</span><span class="by">👤 sunmodza</span></div><div class="summary"><p>A command-line tool that brings ripgrep-style searching to images, letting users query with boolean operators like cat{2} on sofa -dog, plus OCR and CLIP-based semantic matching. Aimed at quickly finding specific images across large local collections from the terminal.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51129845" target="_blank">HN Discussion (9)</a></div><div class="source">🔗 <a href="https://github.com/sunmodza/picgrep" target="_blank">https://github.com/sunmodza/picgrep</a></div></div></div>
+
+<div class="card" style="--accent: #f7dc6f;"><div class="card-header"><div class="rank">#8</div><div class="title-section"><h2><a href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank">WhatsApp's metadata collection undermines end-to-end encryption</a></h2><div class="meta"><span class="score">⭐ 277</span><span class="comments">💬 101</span><span class="by">👤 rzk</span></div><div class="summary"><p>Reverse engineering of WhatsApp for Mac revealed that the app collects extensive metadata about users' conversations without ever reading message content. A single analytics record can contain 198 fields about one conversation, tracking behaviors such as starting and erasing typed drafts, voice note volume and background noise, blocked screenshot attempts on View Once photos, playback progress, and links clicked in the built-in browser. Multiple reporting routines share the same monthly conversation identifier, allowing Meta to correlate seemingly unrelated data points—such as declined calls with blocking or reporting actions—effectively building a detailed history of each relationship outside the protection of end-to-end encryption.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51129195" target="_blank">HN Discussion (101)</a></div><div class="source">🔗 <a href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank">https://symbolic.software/blog/2026-12-30-whatsapp/</a></div></div></div>
+
+<div class="card" style="--accent: #bb8fce;"><div class="card-header"><div class="rank">#9</div><div class="title-section"><h2><a href="https://www.nijho.lt/post/dark-magic-with-matrix/" target="_blank">Dark Magic with Matrix</a></h2><div class="meta"><span class="score">⭐ 13</span><span class="comments">💬 2</span><span class="by">👤 Munksgaard</span></div><div class="summary"><p>Matrix is an open, federated chat standard—similar in structure to email—that its creators designed to carry any kind of data, not just messages. The author exploits this flexibility to build MindRoom, an open-source system in which AI agents log into a homeserver as ordinary users, enabling remote desktop control, live voice and video calls with agents, HTTP requests over Matrix, and tasks dispatched from a phone that execute on multiple computers at once. The system takes advantage of Matrix's different data channels, including timeline, state, ephemeral, and to-device events. Two guiding principles shape the design: it works with any Matrix client or server rather than requiring proprietary apps, and as much as possible—including the conversation itself—lives inside Matrix.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51109579" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://www.nijho.lt/post/dark-magic-with-matrix/" target="_blank">https://www.nijho.lt/post/dark-magic-with-matrix/</a></div></div></div>
+
+<div class="card" style="--accent: #85c1e9;"><div class="card-header"><div class="rank">#10</div><div class="title-section"><h2><a href="https://fedia.io/m/fediverse@lemmy.world/t/4716636" target="_blank">I just stole $960 from the lemmy.1095. me spambots</a></h2><div class="meta"><span class="score">⭐ 25</span><span class="comments">💬 2</span><span class="by">👤 jeena</span></div><div class="summary"><p>The article recounts the author's unusual experience of collecting roughly $960 from automated spam bots that had been operating on the lemmy.1095.me instance, detailing how the bots' activity was turned to their own expense.</p></div></div></div><div class="source-links"><div class="hn-link">💬 <a href="https://news.ycombinator.com/item?id=51131263" target="_blank">HN Discussion (2)</a></div><div class="source">🔗 <a href="https://fedia.io/m/fediverse@lemmy.world/t/4716636" target="_blank">https://fedia.io/m/fediverse@lemmy.world/t/4716636</a></div></div></div>
+
+        <footer>
+            <p>2026-12-31</p>
+        </footer>
+    </div>
+</body>
+</html>
